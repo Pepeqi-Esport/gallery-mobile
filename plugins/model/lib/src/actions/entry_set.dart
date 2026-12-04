@@ -52,7 +52,6 @@ class EntrySetActions {
     .selectAll,
     .selectNone,
     .settings,
-    .about,
     .debug,
   ];
 

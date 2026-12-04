@@ -7,11 +7,11 @@ import 'package:aves/services/common/services.dart';
 import 'package:aves/widgets/common/action_mixins/feedback.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/dialogs/add_shortcut_dialog.dart';
-import 'package:aves/widgets/dialogs/aves_dialog.dart';
+import 'package:aves/widgets/dialogs/app_dialog.dart';
 import 'package:aves/widgets/dialogs/map/style_selection_dialog.dart';
 import 'package:aves/widgets/map/map_page.dart';
-import 'package:aves_map/aves_map.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:map/map.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

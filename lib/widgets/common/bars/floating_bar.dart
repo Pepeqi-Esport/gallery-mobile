@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:aves/model/settings/settings.dart';
 import 'package:aves/theme/durations.dart';
 import 'package:aves/theme/themes.dart';
-import 'package:aves/widgets/aves_app.dart';
+import 'package:aves/widgets/gallery_app.dart';
 import 'package:aves/widgets/common/fx/blurred.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';

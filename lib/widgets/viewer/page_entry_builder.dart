@@ -1,7 +1,7 @@
 import 'package:aves/model/entry/entry.dart';
 import 'package:aves/model/multipage.dart';
 import 'package:aves/widgets/viewer/multipage/controller.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 import 'package:flutter/widgets.dart';
 
 class PageEntryBuilder extends StatelessWidget {

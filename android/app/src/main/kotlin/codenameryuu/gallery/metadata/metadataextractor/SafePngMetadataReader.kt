@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata.metadataextractor
+package codenameryuu.gallery.metadata.metadataextractor
 
 import android.util.Log
 import com.adobe.internal.xmp.options.ParseOptions
@@ -29,7 +29,7 @@ import com.drew.metadata.iptc.IptcReader
 import com.drew.metadata.png.PngChromaticitiesDirectory
 import com.drew.metadata.png.PngDirectory
 import com.drew.metadata.xmp.XmpReader
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.utils.LogUtils
 import java.io.ByteArrayInputStream
 import java.io.IOException
 import java.io.InputStream

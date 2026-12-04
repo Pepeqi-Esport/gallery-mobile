@@ -1,6 +1,6 @@
 import 'package:aves/model/grouping/common.dart';
 import 'package:aves/model/settings/settings.dart';
-import 'package:aves/widgets/common/identity/aves_expansion_tile.dart';
+import 'package:aves/widgets/common/identity/expansion_tile.dart';
 import 'package:aves/widgets/common/identity/highlight_title.dart';
 import 'package:aves/widgets/settings/language/locales.dart';
 import 'package:aves/widgets/viewer/info/common.dart';

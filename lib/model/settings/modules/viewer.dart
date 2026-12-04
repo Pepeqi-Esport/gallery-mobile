@@ -1,5 +1,5 @@
 import 'package:aves/model/settings/defaults.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 mixin ViewerSettings on SettingsAccess {
   List<EntryAction> get viewerQuickActions => getEnumListOrDefault(SettingKeys.viewerQuickActionsKey, SettingsDefaults.viewerQuickActions, EntryAction.values);

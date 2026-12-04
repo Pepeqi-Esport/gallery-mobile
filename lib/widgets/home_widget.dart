@@ -7,8 +7,8 @@ import 'package:aves/model/entry/extensions/images.dart';
 import 'package:aves/model/settings/enums/widget_shape.dart';
 import 'package:aves/services/common/services.dart';
 import 'package:aves/theme/colors.dart';
-import 'package:aves/widgets/common/identity/aves_filter_chip.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:aves/widgets/common/identity/filter_chip.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 
 class HomeWidgetPainter({

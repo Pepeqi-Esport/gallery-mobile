@@ -18,7 +18,7 @@ import 'package:aves/widgets/common/behaviour/pop/tv_navigation.dart';
 import 'package:aves/widgets/explorer/body.dart';
 import 'package:aves/widgets/explorer/notifications.dart';
 import 'package:aves/widgets/navigation/nav_bar/nav_bar.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';

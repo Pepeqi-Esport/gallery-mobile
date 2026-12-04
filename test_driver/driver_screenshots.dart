@@ -4,7 +4,7 @@ import 'package:aves/model/settings/defaults.dart';
 import 'package:aves/model/settings/settings.dart';
 import 'package:aves/widgets/collection/collection_page.dart';
 import 'package:aves/widgets/filter_grids/countries_page.dart';
-import 'package:aves_map/aves_map.dart';
+import 'package:map/map.dart';
 import 'package:flutter_driver/driver_extension.dart';
 
 void main() {

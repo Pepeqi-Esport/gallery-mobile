@@ -1,9 +1,9 @@
 import 'package:aves/model/settings/settings.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'aves_dialog.dart';
+import 'app_dialog.dart';
 
 Future<bool> showConfirmationDialog({
   required BuildContext context,

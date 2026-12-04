@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:aves_video_mpv/aves_video_mpv.dart';
+import 'package:video_mpv/video_mpv.dart';
 import 'package:flutter/foundation.dart';
 import 'package:media_kit/media_kit.dart';
 

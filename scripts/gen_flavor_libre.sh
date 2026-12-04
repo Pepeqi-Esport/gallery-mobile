@@ -5,8 +5,8 @@ fi
 
 ./flutterw clean
 
-sed -i 's|plugins/aves_services_.*|plugins/aves_services_none|g' "pubspec.yaml"
-sed -i 's|plugins/aves_report_.*|plugins/aves_report_console|g' "pubspec.yaml"
+sed -i 's|plugins/services_.*|plugins/services_none|g' "pubspec.yaml"
+sed -i 's|plugins/report_.*|plugins/report_console|g' "pubspec.yaml"
 
 ./flutterw pub get
 

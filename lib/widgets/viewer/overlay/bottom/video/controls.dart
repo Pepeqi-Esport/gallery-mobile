@@ -3,8 +3,8 @@ import 'package:aves/view/view.dart';
 import 'package:aves/widgets/common/action_controls/togglers/play.dart';
 import 'package:aves/widgets/common/identity/buttons/overlay_button.dart';
 import 'package:aves/widgets/viewer/overlay/bottom/bottom.dart';
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:model/model.dart';
+import 'package:video/video.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

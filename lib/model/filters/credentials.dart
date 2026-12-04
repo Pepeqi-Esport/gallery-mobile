@@ -1,7 +1,7 @@
 import 'package:aves/model/filters/filters.dart';
 import 'package:aves/services/media/enums.dart';
 import 'package:aves/view/view.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 import 'package:flutter/widgets.dart';
 
 class const ContentCredentialsFilter(

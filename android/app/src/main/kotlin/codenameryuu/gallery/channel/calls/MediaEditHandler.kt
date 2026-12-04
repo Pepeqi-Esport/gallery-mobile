@@ -1,16 +1,16 @@
-package deckers.thibault.aves.channel.calls
+package codenameryuu.gallery.channel.calls
 
 import android.content.Context
 import android.util.Log
 import androidx.core.net.toUri
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safe
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safeSuspend
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.model.NameConflictStrategy
-import deckers.thibault.aves.model.provider.ImageProvider.ImageOpCallback
-import deckers.thibault.aves.model.provider.ImageProviderFactory.getProvider
-import deckers.thibault.aves.storage.StorageUtils.ensureTrailingSeparator
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safe
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safeSuspend
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.model.NameConflictStrategy
+import codenameryuu.gallery.model.provider.ImageProvider.ImageOpCallback
+import codenameryuu.gallery.model.provider.ImageProviderFactory.getProvider
+import codenameryuu.gallery.storage.StorageUtils.ensureTrailingSeparator
+import codenameryuu.gallery.utils.LogUtils
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler

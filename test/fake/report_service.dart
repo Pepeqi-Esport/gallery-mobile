@@ -1,4 +1,4 @@
-import 'package:aves_report/aves_report.dart';
+import 'package:report/report.dart';
 import 'package:flutter/foundation.dart';
 
 class FakeReportService extends ReportService {

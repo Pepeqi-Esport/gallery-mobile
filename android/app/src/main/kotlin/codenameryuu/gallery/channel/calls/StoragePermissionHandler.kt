@@ -1,11 +1,11 @@
-package deckers.thibault.aves.channel.calls
+package codenameryuu.gallery.channel.calls
 
 import android.content.Context
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safe
-import deckers.thibault.aves.storage.PermissionManager
-import deckers.thibault.aves.storage.StorageUtils.ensureTrailingSeparator
-import deckers.thibault.aves.storage.apis.MediaStorePermissions
-import deckers.thibault.aves.storage.apis.SafPermissions
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safe
+import codenameryuu.gallery.storage.PermissionManager
+import codenameryuu.gallery.storage.StorageUtils.ensureTrailingSeparator
+import codenameryuu.gallery.storage.apis.MediaStorePermissions
+import codenameryuu.gallery.storage.apis.SafPermissions
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler

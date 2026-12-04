@@ -9,8 +9,8 @@ import 'package:aves/widgets/common/identity/empty.dart';
 import 'package:aves/widgets/viewer/controls/controller.dart';
 import 'package:aves/widgets/viewer/entry_viewer_stack.dart';
 import 'package:aves/widgets/viewer/providers.dart';
-import 'package:aves_magnifier/aves_magnifier.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:magnifier/magnifier.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

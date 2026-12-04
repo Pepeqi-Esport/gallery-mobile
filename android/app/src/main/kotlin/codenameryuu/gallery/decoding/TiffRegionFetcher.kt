@@ -1,13 +1,13 @@
-package deckers.thibault.aves.decoding
+package codenameryuu.gallery.decoding
 
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Rect
 import android.net.Uri
-import deckers.thibault.aves.channel.streams.darttoplatform.ByteSink
-import deckers.thibault.aves.glide.TiffFetcher
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.image.BitmapUtils
+import codenameryuu.gallery.channel.streams.darttoplatform.ByteSink
+import codenameryuu.gallery.glide.TiffFetcher
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.image.BitmapUtils
 import org.beyka.tiffbitmapfactory.DecodeArea
 import org.beyka.tiffbitmapfactory.TiffBitmapFactory
 import java.io.ByteArrayInputStream

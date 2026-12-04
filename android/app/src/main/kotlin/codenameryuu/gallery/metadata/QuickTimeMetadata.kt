@@ -1,6 +1,6 @@
-package deckers.thibault.aves.metadata
+package codenameryuu.gallery.metadata
 
-import deckers.thibault.aves.utils.toHex
+import codenameryuu.gallery.utils.toHex
 import java.math.BigInteger
 import java.nio.charset.Charset
 

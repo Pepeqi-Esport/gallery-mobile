@@ -3,7 +3,7 @@ import 'package:aves/view/view.dart';
 import 'package:aves/widgets/common/basic/scaffold.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/settings/common/quick_actions/editor_page.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CollectionActionEditorPage extends StatefulWidget {

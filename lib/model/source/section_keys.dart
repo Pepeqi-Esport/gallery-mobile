@@ -3,7 +3,7 @@ import 'package:aves/model/source/collection_source.dart';
 import 'package:aves/utils/android_file_utils.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/common/grid/header.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/widgets.dart';
 

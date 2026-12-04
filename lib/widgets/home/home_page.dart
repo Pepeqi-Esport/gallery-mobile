@@ -43,7 +43,7 @@ import 'package:aves/widgets/settings/settings_page.dart';
 import 'package:aves/widgets/viewer/entry_viewer_page.dart';
 import 'package:aves/widgets/viewer/screen_saver_page.dart';
 import 'package:aves/widgets/wallpaper_page.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:intl/intl.dart';
 import 'package:latlong2/latlong.dart';

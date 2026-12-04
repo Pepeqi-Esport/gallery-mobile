@@ -1,9 +1,9 @@
-package deckers.thibault.aves.metadata
+package codenameryuu.gallery.metadata
 
 import android.media.MediaFormat
 import android.media.MediaMetadataRetriever
 import android.os.Build
-import deckers.thibault.aves.utils.TimeZones
+import codenameryuu.gallery.utils.TimeZones
 import java.time.Duration
 import java.time.LocalTime
 import java.time.format.DateTimeFormatter

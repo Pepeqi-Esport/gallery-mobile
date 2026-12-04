@@ -8,9 +8,9 @@ import 'package:aves/utils/android_file_utils.dart';
 import 'package:aves/utils/file_utils.dart';
 import 'package:aves/view/view.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/dialogs/aves_dialog.dart';
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:aves/widgets/dialogs/app_dialog.dart';
+import 'package:model/model.dart';
+import 'package:utils/utils.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';
 

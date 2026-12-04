@@ -1,13 +1,13 @@
-package deckers.thibault.aves.channel.calls
+package codenameryuu.gallery.channel.calls
 
 import android.content.Context
 import android.os.Build
 import android.os.storage.StorageManager
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safe
-import deckers.thibault.aves.storage.MediaStoreUriHelper
-import deckers.thibault.aves.storage.PermissionManager
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.FileUtils.getFolderSize
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safe
+import codenameryuu.gallery.storage.MediaStoreUriHelper
+import codenameryuu.gallery.storage.PermissionManager
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.FileUtils.getFolderSize
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler

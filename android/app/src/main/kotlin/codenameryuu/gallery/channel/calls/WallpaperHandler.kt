@@ -1,10 +1,10 @@
-package deckers.thibault.aves.channel.calls
+package codenameryuu.gallery.channel.calls
 
 import android.app.WallpaperManager
 import android.app.WallpaperManager.FLAG_LOCK
 import android.app.WallpaperManager.FLAG_SYSTEM
 import android.content.Context
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safe
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safe
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler

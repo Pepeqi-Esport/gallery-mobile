@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:math';
 import 'dart:ui' as ui;
 
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 abstract class AvesVideoThumbnailFetcher {
   void init();

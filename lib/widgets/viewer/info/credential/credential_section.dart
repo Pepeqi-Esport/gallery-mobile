@@ -12,7 +12,7 @@ import 'package:aves/view/src/metadata/credentials.dart';
 import 'package:aves/widgets/common/identity/buttons/outlined_button.dart';
 import 'package:aves/widgets/viewer/info/common.dart';
 import 'package:aves/widgets/viewer/info/credential/manifest.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';

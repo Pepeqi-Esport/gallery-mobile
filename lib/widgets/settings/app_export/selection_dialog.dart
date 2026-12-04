@@ -1,6 +1,6 @@
 import 'package:aves/widgets/common/basic/text/fading_line.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/dialogs/aves_dialog.dart';
+import 'package:aves/widgets/dialogs/app_dialog.dart';
 import 'package:aves/widgets/settings/app_export/items.dart';
 import 'package:material_ui/material_ui.dart';
 

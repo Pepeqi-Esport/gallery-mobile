@@ -21,7 +21,7 @@ import 'package:aves/theme/icons.dart';
 import 'package:aves/theme/text.dart';
 import 'package:aves/utils/android_file_utils.dart';
 import 'package:aves/widgets/common/basic/text/fading_line.dart';
-import 'package:aves/widgets/common/identity/aves_filter_chip.dart';
+import 'package:aves/widgets/common/identity/filter_chip.dart';
 import 'package:aves/widgets/common/thumbnail/image.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';

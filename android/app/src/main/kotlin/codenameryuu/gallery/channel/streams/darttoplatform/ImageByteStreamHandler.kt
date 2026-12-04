@@ -1,25 +1,25 @@
-package deckers.thibault.aves.channel.streams.darttoplatform
+package codenameryuu.gallery.channel.streams.darttoplatform
 
 import android.content.Context
 import android.graphics.Rect
 import com.bumptech.glide.Glide
-import deckers.thibault.aves.channel.streams.BaseStreamHandler
-import deckers.thibault.aves.decoding.RegionFetcher
-import deckers.thibault.aves.decoding.SvgRegionFetcher
-import deckers.thibault.aves.decoding.ThumbnailFetcher
-import deckers.thibault.aves.decoding.TiffRegionFetcher
-import deckers.thibault.aves.glide.AvesAppGlideModule
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.EntryFields
-import deckers.thibault.aves.model.VideoThumbnailMethod
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.MimeTypes.handleEncodedBytesInFlutter
-import deckers.thibault.aves.utils.MimeTypes.isVideo
-import deckers.thibault.aves.utils.MimeTypes.needRotationAfterGlide
-import deckers.thibault.aves.utils.image.BitmapUtils
-import deckers.thibault.aves.utils.image.BitmapUtils.applyExifOrientation
+import codenameryuu.gallery.channel.streams.BaseStreamHandler
+import codenameryuu.gallery.decoding.RegionFetcher
+import codenameryuu.gallery.decoding.SvgRegionFetcher
+import codenameryuu.gallery.decoding.ThumbnailFetcher
+import codenameryuu.gallery.decoding.TiffRegionFetcher
+import codenameryuu.gallery.glide.AppGlideModule
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.EntryFields
+import codenameryuu.gallery.model.VideoThumbnailMethod
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.MimeTypes.handleEncodedBytesInFlutter
+import codenameryuu.gallery.utils.MimeTypes.isVideo
+import codenameryuu.gallery.utils.MimeTypes.needRotationAfterGlide
+import codenameryuu.gallery.utils.image.BitmapUtils
+import codenameryuu.gallery.utils.image.BitmapUtils.applyExifOrientation
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -124,8 +124,8 @@ class ImageByteStreamHandler(private val context: Context, private val arguments
 
         val target = Glide.with(context)
             .asBitmap()
-            .apply(AvesAppGlideModule.uncachedFullImageOptions)
-            .load(AvesAppGlideModule.getModel(context, contentAddress, sizeBytes))
+            .apply(AppGlideModule.uncachedFullImageOptions)
+            .load(AppGlideModule.getModel(context, contentAddress, sizeBytes))
             .submit()
         try {
             var bitmap = withContext(Dispatchers.IO) { target.get() }
@@ -155,8 +155,8 @@ class ImageByteStreamHandler(private val context: Context, private val arguments
         val mimeType = contentAddress.mimeType
         val target = Glide.with(context)
             .asBitmap()
-            .apply(AvesAppGlideModule.uncachedFullImageOptions)
-            .load(AvesAppGlideModule.getModel(context, contentAddress, sizeBytes, videoMethods = videoMethods))
+            .apply(AppGlideModule.uncachedFullImageOptions)
+            .load(AppGlideModule.getModel(context, contentAddress, sizeBytes, videoMethods = videoMethods))
             .submit()
         try {
             val bitmap = withContext(Dispatchers.IO) { target.get() }

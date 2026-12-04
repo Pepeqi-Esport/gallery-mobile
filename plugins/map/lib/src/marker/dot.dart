@@ -1,5 +1,5 @@
-import 'package:aves_map/src/theme.dart';
-import 'package:aves_ui/aves_ui.dart';
+import 'package:map/src/theme.dart';
+import 'package:ui/ui.dart';
 import 'package:material_ui/material_ui.dart';
 
 class DotMarker extends StatelessWidget {

@@ -1,4 +1,4 @@
-import 'package:aves_magnifier/src/controller/controller_delegate.dart';
+import 'package:magnifier/src/controller/controller_delegate.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';

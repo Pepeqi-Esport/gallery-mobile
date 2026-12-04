@@ -1,4 +1,4 @@
-package deckers.thibault.aves.storage.apis
+package codenameryuu.gallery.storage.apis
 
 import android.annotation.SuppressLint
 import android.app.Activity
@@ -10,12 +10,12 @@ import android.os.Build
 import android.os.Environment
 import android.provider.DocumentsContract
 import android.util.Log
-import deckers.thibault.aves.MainActivity
-import deckers.thibault.aves.PendingStorageAccessResultHandler
-import deckers.thibault.aves.storage.PathSegments
-import deckers.thibault.aves.storage.PermissionManager
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.MainActivity
+import codenameryuu.gallery.PendingStorageAccessResultHandler
+import codenameryuu.gallery.storage.PathSegments
+import codenameryuu.gallery.storage.PermissionManager
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.LogUtils
 import java.io.File
 import java.util.Locale
 

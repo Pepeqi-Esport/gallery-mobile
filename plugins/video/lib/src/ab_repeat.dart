@@ -1,4 +1,4 @@
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 

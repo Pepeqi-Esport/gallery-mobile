@@ -3,7 +3,7 @@ import 'package:aves/model/settings/defaults.dart';
 import 'package:aves/model/settings/modules/common_layout.dart';
 import 'package:aves/services/media/enums.dart';
 import 'package:aves/widgets/collection/collection_page.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 mixin CollectionSettings on SettingsAccess, CommonLayoutSettings {
   Set<String> get collectionBurstPatterns => getStringList(SettingKeys.collectionBurstPatternsKey)?.toSet() ?? {};

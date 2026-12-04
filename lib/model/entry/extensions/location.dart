@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:aves/geo/countries.dart';
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:aves/model/entry/entry.dart';
 import 'package:aves/model/metadata/address.dart';
 import 'package:aves/services/common/service_policy.dart';

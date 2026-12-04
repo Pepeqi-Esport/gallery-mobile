@@ -1,6 +1,6 @@
 import 'package:aves/model/settings/settings.dart';
 import 'package:aves/theme/durations.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:flutter/widgets.dart';
 
 extension ExtraAccessibilityAnimations on AccessibilityAnimations {

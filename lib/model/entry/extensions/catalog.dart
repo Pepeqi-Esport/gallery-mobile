@@ -9,7 +9,7 @@ import 'package:aves/model/metadata/catalog.dart';
 import 'package:aves/ref/mime_types.dart';
 import 'package:aves/services/common/services.dart';
 import 'package:aves/services/metadata/svg_metadata_service.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 
 extension ExtraAvesEntryCatalog on AvesEntry {
   static final _unreliableSourceFields = {

@@ -20,19 +20,19 @@ platforms:
   android:
 
 workspace:
-  - plugins/aves_magnifier
-  - plugins/aves_map
-  - plugins/aves_model
-  - plugins/aves_report
-  - plugins/aves_report_console
-  - plugins/aves_screen_state
-  - plugins/aves_services
-  - plugins/aves_services_none
-  - plugins/aves_ui
-  - plugins/aves_utils
-  - plugins/aves_video
-  - plugins/aves_video_exo
-  - plugins/aves_video_mpv
+  - plugins/magnifier
+  - plugins/map
+  - plugins/model
+  - plugins/report
+  - plugins/report_console
+  - plugins/screen_state
+  - plugins/services
+  - plugins/services_none
+  - plugins/ui
+  - plugins/utils
+  - plugins/video
+  - plugins/video_exo
+  - plugins/video_mpv
 
 # use `scripts/apply_flavor_{flavor}.sh` to set the right dependencies for the flavor
 dependencies:
@@ -40,32 +40,32 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  aves_magnifier:
-    path: plugins/aves_magnifier
-  aves_map:
-    path: plugins/aves_map
-  aves_model:
-    path: plugins/aves_model
-  aves_report:
-    path: plugins/aves_report
-  aves_report_platform:
-    path: plugins/aves_report_console
-  aves_screen_state:
-    path: plugins/aves_screen_state
-  aves_services:
-    path: plugins/aves_services
-  aves_services_platform:
-    path: plugins/aves_services_none
-  aves_video:
-    path: plugins/aves_video
-  #  aves_video_exo:
-  #    path: plugins/aves_video_exo
-  aves_video_mpv:
-    path: plugins/aves_video_mpv
-  aves_ui:
-    path: plugins/aves_ui
-  aves_utils:
-    path: plugins/aves_utils
+  magnifier:
+    path: plugins/magnifier
+  map:
+    path: plugins/map
+  model:
+    path: plugins/model
+  report:
+    path: plugins/report
+  report_platform:
+    path: plugins/report_console
+  screen_state:
+    path: plugins/screen_state
+  services:
+    path: plugins/services
+  services_platform:
+    path: plugins/services_none
+  video:
+    path: plugins/video
+  #  video_exo:
+  #    path: plugins/video_exo
+  video_mpv:
+    path: plugins/video_mpv
+  ui:
+    path: plugins/ui
+  utils:
+    path: plugins/utils
   collection:
   community_charts_flutter:
     git:
@@ -212,7 +212,7 @@ flutter:
 #  `Magnifier` in `/widgets/common/magnifier/magnifier.dart`
 #  adapts from package `photo_view` v0.9.2
 #
-#  `AvesHighlightView` in `/widgets/common/aves_highlight.dart`
+#  `AvesHighlightView` in `/widgets/common/highlight.dart`
 #  adapts from package `flutter_highlight` v0.7.0
 #
 #  `OutputBuffer` in `/services/common/output_buffer.dart`

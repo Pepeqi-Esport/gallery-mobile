@@ -1,14 +1,14 @@
-package deckers.thibault.aves.model.provider
+package codenameryuu.gallery.model.provider
 
 import android.content.Context
 import android.net.Uri
 import android.provider.MediaStore
 import android.provider.OpenableColumns
-import deckers.thibault.aves.metadata.metadataextractor.MetadataExtractorHelper
-import deckers.thibault.aves.model.ContentQueryException
-import deckers.thibault.aves.model.EntryFields
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.model.SourceEntry
+import codenameryuu.gallery.metadata.metadataextractor.MetadataExtractorHelper
+import codenameryuu.gallery.model.ContentQueryException
+import codenameryuu.gallery.model.EntryFields
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.model.SourceEntry
 
 open class UnknownContentProvider : ImageProvider() {
     open val reliableProviderMimeType: Boolean

@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata.metadataextractor
+package codenameryuu.gallery.metadata.metadataextractor
 
 import com.adobe.internal.xmp.options.ParseOptions
 import com.drew.imaging.mp4.Mp4Handler

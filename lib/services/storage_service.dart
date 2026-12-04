@@ -5,7 +5,7 @@ import 'package:aves/ref/mime_types.dart';
 import 'package:aves/services/common/channel.dart';
 import 'package:aves/services/common/output_buffer.dart';
 import 'package:aves/services/common/services.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:flutter/services.dart';
 
 abstract class StorageService {

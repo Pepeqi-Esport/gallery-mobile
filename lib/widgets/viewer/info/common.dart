@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:aves/widgets/common/basic/link_chip.dart';
-import 'package:aves/widgets/common/identity/aves_filter_chip.dart';
+import 'package:aves/widgets/common/identity/filter_chip.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';

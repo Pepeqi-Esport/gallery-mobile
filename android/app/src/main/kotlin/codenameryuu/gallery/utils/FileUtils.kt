@@ -1,7 +1,7 @@
-package deckers.thibault.aves.utils
+package codenameryuu.gallery.utils
 
 import android.os.Build
-import deckers.thibault.aves.model.PartialTransferException
+import codenameryuu.gallery.model.PartialTransferException
 import java.io.File
 import java.io.FileInputStream
 import java.io.FileOutputStream

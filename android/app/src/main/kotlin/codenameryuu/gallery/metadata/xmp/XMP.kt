@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata.xmp
+package codenameryuu.gallery.metadata.xmp
 
 import android.content.Context
 import android.os.Build
@@ -11,18 +11,18 @@ import com.adobe.internal.xmp.XMPMetaFactory
 import com.adobe.internal.xmp.options.ParseOptions
 import com.adobe.internal.xmp.properties.XMPProperty
 import com.drew.metadata.Directory
-import deckers.thibault.aves.metadata.Mp4ParserHelper
-import deckers.thibault.aves.metadata.Mp4ParserHelper.processBoxes
-import deckers.thibault.aves.metadata.Mp4ParserHelper.toBytes
-import deckers.thibault.aves.metadata.metadataextractor.SafeMp4UuidBoxHandler
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.storage.MediaStoreUriHelper
-import deckers.thibault.aves.utils.ContextUtils.queryContentPropValue
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MemoryUtils
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.MimeTypes.isIsoBMFFImage
-import deckers.thibault.aves.utils.TimeZones
+import codenameryuu.gallery.metadata.Mp4ParserHelper
+import codenameryuu.gallery.metadata.Mp4ParserHelper.processBoxes
+import codenameryuu.gallery.metadata.Mp4ParserHelper.toBytes
+import codenameryuu.gallery.metadata.metadataextractor.SafeMp4UuidBoxHandler
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.storage.MediaStoreUriHelper
+import codenameryuu.gallery.utils.ContextUtils.queryContentPropValue
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MemoryUtils
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.MimeTypes.isIsoBMFFImage
+import codenameryuu.gallery.utils.TimeZones
 import org.mp4parser.boxes.UserBox
 
 object XMP {

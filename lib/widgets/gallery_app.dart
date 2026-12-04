@@ -46,8 +46,8 @@ import 'package:aves/widgets/navigation/tv_rail.dart';
 import 'package:aves/widgets/settings/app_export/items.dart';
 import 'package:aves/widgets/settings/language/locales.dart';
 import 'package:aves/widgets/settings/settings_action_delegate.dart';
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:model/model.dart';
+import 'package:utils/utils.dart';
 import 'package:collection/collection.dart';
 import 'package:dynamic_color/dynamic_color.dart';
 import 'package:event_bus/event_bus.dart';
@@ -136,13 +136,14 @@ class const AvesApp({
     // or setting `android:windowTranslucentNavigation` in Android themes.
     final navBarColor = device.supportEdgeToEdgeUIMode ? Colors.transparent : backgroundColor;
 
-    // on Android >=15 (API >=35), setting colors here has no effect
+    // on Android >=15 (API >=35), opaque nav-bar colors are ignored in edge-to-edge;
+    // a contrast scrim (often white/light) appears unless contrast enforcement is off.
     return SystemUiOverlayStyle(
       systemNavigationBarColor: navBarColor,
       systemNavigationBarDividerColor: navBarColor,
       systemNavigationBarIconBrightness: barBrightness,
-      // shows background scrim when using navigation buttons, but not when using gesture navigation
-      systemNavigationBarContrastEnforced: true,
+      // keep transparent so the app theme (dark/light) shows through under the system nav bar
+      systemNavigationBarContrastEnforced: false,
       statusBarColor: statusBarColor,
       statusBarBrightness: barBrightness,
       statusBarIconBrightness: barBrightness,
@@ -885,7 +886,7 @@ class _AvesAppContentDecoratorState extends State<AvesAppContentDecorator> with 
           '${l10n.genericFailureFeedback}${AText.separator}${l10n.settingsAutoExportSettings}',
           SnackBarAction(
             label: 'FAQ',
-            onPressed: () => AvesApp.launchUrl('${AppReference.avesFaq}#why-is-auto-settings-export-failing'),
+            onPressed: () => AvesApp.launchUrl('${AppReference.faq}#why-is-auto-settings-export-failing'),
           ),
         );
       }

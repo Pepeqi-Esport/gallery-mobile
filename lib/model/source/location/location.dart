@@ -12,7 +12,7 @@ import 'package:aves/model/source/location/place.dart';
 import 'package:aves/model/source/location/state.dart';
 import 'package:aves/services/common/service_policy.dart';
 import 'package:aves/services/common/services.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 
 mixin LocationMixin on CountryMixin, StateMixin, PlaceMixin {

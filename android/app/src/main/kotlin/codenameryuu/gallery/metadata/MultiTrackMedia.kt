@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata
+package codenameryuu.gallery.metadata
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -8,10 +8,10 @@ import android.net.Uri
 import android.os.Build
 import android.util.Log
 import androidx.annotation.RequiresApi
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes
 
 object MultiTrackMedia {
     private val LOG_TAG = LogUtils.createTag<MultiTrackMedia>()

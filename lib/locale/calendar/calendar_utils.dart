@@ -1,4 +1,4 @@
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:aves/locale/calendar/ops/base.dart';
 import 'package:aves/locale/calendar/ops/gregorian.dart';
 import 'package:aves/locale/calendar/ops/hijri.dart';

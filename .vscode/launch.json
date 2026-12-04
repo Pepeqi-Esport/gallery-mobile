@@ -5,7 +5,7 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "aves (main play)",
+            "name": "gallery (main play)",
             "request": "launch",
             "type": "dart",
             "program": "lib/main_play.dart",
@@ -15,7 +15,7 @@
             ]
         },
         {
-            "name": "aves (main play) [profile]",
+            "name": "gallery (main play) [profile]",
             "request": "launch",
             "type": "dart",
             "program": "lib/main_play.dart",

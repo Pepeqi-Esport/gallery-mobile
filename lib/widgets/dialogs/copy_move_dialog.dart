@@ -1,7 +1,7 @@
 import 'package:aves/theme/themes.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/dialogs/aves_dialog.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:aves/widgets/dialogs/app_dialog.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 
 Future<MoveType?> showCopyMoveDialog({

@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:aves/locale/intl.dart';
 import 'package:aves/model/entry/entry.dart';
 import 'package:aves/model/entry/extensions/location.dart';
@@ -20,8 +20,8 @@ import 'package:aves/widgets/common/basic/text_dropdown_button.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/common/identity/buttons/outlined_button.dart';
 import 'package:aves/widgets/common/identity/highlight_title.dart';
-import 'package:aves/widgets/dialogs/aves_dialog.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:aves/widgets/dialogs/app_dialog.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:csv/csv.dart';
 import 'package:intl/intl.dart';

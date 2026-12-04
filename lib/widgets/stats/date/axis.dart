@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:aves/locale/calendar/calendar_utils.dart';
 import 'package:aves/locale/calendar/dateformat/base.dart';
 import 'package:aves/model/filters/date.dart';

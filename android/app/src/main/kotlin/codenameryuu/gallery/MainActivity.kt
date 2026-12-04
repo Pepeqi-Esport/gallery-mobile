@@ -1,4 +1,4 @@
-package deckers.thibault.aves
+package codenameryuu.gallery
 
 import android.app.Activity
 import android.app.KeyguardManager
@@ -26,46 +26,46 @@ import androidx.core.net.toUri
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import app.loup.streams_channel.StreamsChannel
-import deckers.thibault.aves.channel.calls.AccessibilityHandler
-import deckers.thibault.aves.channel.calls.AnalysisHandler
-import deckers.thibault.aves.channel.calls.AppAdapterHandler
-import deckers.thibault.aves.channel.calls.AppProfileHandler
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safe
-import deckers.thibault.aves.channel.calls.DebugHandler
-import deckers.thibault.aves.channel.calls.DeviceHandler
-import deckers.thibault.aves.channel.calls.EmbeddedDataHandler
-import deckers.thibault.aves.channel.calls.GeocodingHandler
-import deckers.thibault.aves.channel.calls.GlobalSearchHandler
-import deckers.thibault.aves.channel.calls.HomeWidgetHandler
-import deckers.thibault.aves.channel.calls.MediaEditHandler
-import deckers.thibault.aves.channel.calls.MediaFetchObjectHandler
-import deckers.thibault.aves.channel.calls.MediaSessionHandler
-import deckers.thibault.aves.channel.calls.MediaStoreHandler
-import deckers.thibault.aves.channel.calls.MetadataEditHandler
-import deckers.thibault.aves.channel.calls.MetadataFetchHandler
-import deckers.thibault.aves.channel.calls.SecurityHandler
-import deckers.thibault.aves.channel.calls.StorageHandler
-import deckers.thibault.aves.channel.calls.StoragePermissionHandler
-import deckers.thibault.aves.channel.calls.WallpaperHandler
-import deckers.thibault.aves.channel.calls.window.ActivityWindowHandler
-import deckers.thibault.aves.channel.calls.window.WindowHandler
-import deckers.thibault.aves.channel.streams.darttoplatform.ActivityResultStreamHandler
-import deckers.thibault.aves.channel.streams.darttoplatform.ImageByteStreamHandler
-import deckers.thibault.aves.channel.streams.darttoplatform.ImageOpStreamHandler
-import deckers.thibault.aves.channel.streams.darttoplatform.MediaStoreStreamHandler
-import deckers.thibault.aves.channel.streams.platformtodart.AnalysisStreamHandler
-import deckers.thibault.aves.channel.streams.platformtodart.IntentStreamHandler
-import deckers.thibault.aves.channel.streams.platformtodart.MediaCommandStreamHandler
-import deckers.thibault.aves.channel.streams.platformtodart.MediaStoreChangeStreamHandler
-import deckers.thibault.aves.channel.streams.platformtodart.MessageStreamHandler
-import deckers.thibault.aves.channel.streams.platformtodart.SettingsChangeStreamHandler
-import deckers.thibault.aves.channel.streams.platformtodart.WindowChangeStreamHandler
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.storage.apis.SafPermissions
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.UriUtils.isGeoScheme
-import deckers.thibault.aves.utils.anyCauseIs
-import deckers.thibault.aves.utils.getParcelableExtraCompat
+import codenameryuu.gallery.channel.calls.AccessibilityHandler
+import codenameryuu.gallery.channel.calls.AnalysisHandler
+import codenameryuu.gallery.channel.calls.AppAdapterHandler
+import codenameryuu.gallery.channel.calls.AppProfileHandler
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safe
+import codenameryuu.gallery.channel.calls.DebugHandler
+import codenameryuu.gallery.channel.calls.DeviceHandler
+import codenameryuu.gallery.channel.calls.EmbeddedDataHandler
+import codenameryuu.gallery.channel.calls.GeocodingHandler
+import codenameryuu.gallery.channel.calls.GlobalSearchHandler
+import codenameryuu.gallery.channel.calls.HomeWidgetHandler
+import codenameryuu.gallery.channel.calls.MediaEditHandler
+import codenameryuu.gallery.channel.calls.MediaFetchObjectHandler
+import codenameryuu.gallery.channel.calls.MediaSessionHandler
+import codenameryuu.gallery.channel.calls.MediaStoreHandler
+import codenameryuu.gallery.channel.calls.MetadataEditHandler
+import codenameryuu.gallery.channel.calls.MetadataFetchHandler
+import codenameryuu.gallery.channel.calls.SecurityHandler
+import codenameryuu.gallery.channel.calls.StorageHandler
+import codenameryuu.gallery.channel.calls.StoragePermissionHandler
+import codenameryuu.gallery.channel.calls.WallpaperHandler
+import codenameryuu.gallery.channel.calls.window.ActivityWindowHandler
+import codenameryuu.gallery.channel.calls.window.WindowHandler
+import codenameryuu.gallery.channel.streams.darttoplatform.ActivityResultStreamHandler
+import codenameryuu.gallery.channel.streams.darttoplatform.ImageByteStreamHandler
+import codenameryuu.gallery.channel.streams.darttoplatform.ImageOpStreamHandler
+import codenameryuu.gallery.channel.streams.darttoplatform.MediaStoreStreamHandler
+import codenameryuu.gallery.channel.streams.platformtodart.AnalysisStreamHandler
+import codenameryuu.gallery.channel.streams.platformtodart.IntentStreamHandler
+import codenameryuu.gallery.channel.streams.platformtodart.MediaCommandStreamHandler
+import codenameryuu.gallery.channel.streams.platformtodart.MediaStoreChangeStreamHandler
+import codenameryuu.gallery.channel.streams.platformtodart.MessageStreamHandler
+import codenameryuu.gallery.channel.streams.platformtodart.SettingsChangeStreamHandler
+import codenameryuu.gallery.channel.streams.platformtodart.WindowChangeStreamHandler
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.storage.apis.SafPermissions
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.UriUtils.isGeoScheme
+import codenameryuu.gallery.utils.anyCauseIs
+import codenameryuu.gallery.utils.getParcelableExtraCompat
 import io.flutter.embedding.android.FlutterFragmentActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.EventChannel
@@ -240,7 +240,7 @@ open class MainActivity : FlutterFragmentActivity() {
         } catch (e: Exception) {
             // on Android 11, app may crash as follows:
             // `Fatal Exception:`
-            // `java.lang.RuntimeException: Unable to destroy activity {deckers.thibault.aves/deckers.thibault.aves.MainActivity}:`
+            // `java.lang.RuntimeException: Unable to destroy activity {codenameryuu.gallery/codenameryuu.gallery.MainActivity}:`
             // `java.lang.IllegalArgumentException: NetworkCallback was not registered`
             // related to this error:
             // `Package android does not belong to 10162`

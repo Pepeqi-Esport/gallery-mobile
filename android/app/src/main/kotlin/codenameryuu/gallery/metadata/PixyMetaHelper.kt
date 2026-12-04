@@ -1,10 +1,10 @@
-package deckers.thibault.aves.metadata
+package codenameryuu.gallery.metadata
 
 import android.content.Context
 import android.net.Uri
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.MimeTypes
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.MimeTypes
 import pixy.meta.meta.MetadataEntry
 import pixy.meta.meta.MetadataType
 import pixy.meta.meta.iptc.IPTC
@@ -16,7 +16,7 @@ import pixy.meta.string.XMLUtils
 import java.io.File
 import java.io.InputStream
 import java.io.OutputStream
-import deckers.thibault.aves.metadata.Metadata as AvesMetadata
+import codenameryuu.gallery.metadata.Metadata as AvesMetadata
 import pixy.meta.meta.Metadata as PixyMetadata
 
 object PixyMetaHelper {

@@ -10,7 +10,7 @@ import 'package:aves/widgets/collection/grid/list_details_theme.dart';
 import 'package:aves/widgets/common/basic/text/icon_span.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/common/fx/borders.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

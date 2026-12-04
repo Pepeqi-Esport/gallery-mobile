@@ -13,10 +13,32 @@ import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/common/thumbnail/image.dart';
 import 'package:aves/widgets/dialogs/copy_move_dialog.dart';
 import 'package:aves/widgets/navigation/drawer/tile.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
+
+/// Imperative open/close for the album transfer rail (burger menu, etc.).
+class AlbumTransferActions extends InheritedWidget {
+  final VoidCallback open;
+  final VoidCallback close;
+  final VoidCallback toggle;
+
+  const new({
+    super.key,
+    required this.open,
+    required this.close,
+    required this.toggle,
+    required super.child,
+  });
+
+  static AlbumTransferActions? maybeOf(BuildContext context) {
+    return context.dependOnInheritedWidgetOfExactType<AlbumTransferActions>();
+  }
+
+  @override
+  bool updateShouldNotify(AlbumTransferActions oldWidget) => false;
+}
 
 /// Host that adds a Samsung Gallery-style album rail: opening it **pushes**
 /// the collection aside (grid shrinks) instead of covering it, so selected
@@ -26,7 +48,7 @@ class AlbumTransferHost extends StatefulWidget {
   final bool enabled;
   final Widget child;
 
-  const AlbumTransferHost({
+  const new({
     super.key,
     required this.currentCollection,
     required this.enabled,
@@ -72,6 +94,14 @@ class _AlbumTransferHostState extends State<AlbumTransferHost> with SingleTicker
   void _close() {
     if (_controller.value == 0.0) return;
     _controller.animateTo(0, curve: Curves.easeOutCubic);
+  }
+
+  void _toggle() {
+    if (_controller.value >= _openThreshold) {
+      _close();
+    } else {
+      _open();
+    }
   }
 
   void _onDragStart() {
@@ -126,7 +156,11 @@ class _AlbumTransferHostState extends State<AlbumTransferHost> with SingleTicker
       return isRtl ? -velocity : velocity;
     }
 
-    return AnimatedBuilder(
+    return AlbumTransferActions(
+      open: _open,
+      close: _close,
+      toggle: _toggle,
+      child: AnimatedBuilder(
       animation: _controller,
       child: widget.child,
       builder: (context, child) {
@@ -206,6 +240,7 @@ class _AlbumTransferHostState extends State<AlbumTransferHost> with SingleTicker
           ],
         );
       },
+    ),
     );
   }
 }
@@ -215,7 +250,7 @@ class AlbumTransferPanel extends StatefulWidget {
   final CollectionLens? currentCollection;
   final VoidCallback? onRequestClose;
 
-  const AlbumTransferPanel({
+  const new({
     super.key,
     this.currentCollection,
     this.onRequestClose,
@@ -349,7 +384,7 @@ class _AlbumTransferTile extends StatelessWidget {
   final VoidCallback onTap;
   final Future<void> Function(Set<AvesEntry> entries) onAcceptEntries;
 
-  const _AlbumTransferTile({
+  const new({
     required this.filter,
     required this.coverEntry,
     required this.entryCount,

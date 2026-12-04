@@ -1,4 +1,4 @@
-package deckers.thibault.aves.utils
+package codenameryuu.gallery.utils
 
 object TimeUtils {
     const val DAYS_PER_YEAR: Int = 365

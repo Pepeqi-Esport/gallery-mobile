@@ -1,7 +1,7 @@
-package deckers.thibault.aves
+package codenameryuu.gallery
 
 import android.content.Intent
-import deckers.thibault.aves.model.FieldMap
+import codenameryuu.gallery.model.FieldMap
 
 class ScreenSaverSettingsActivity : MainActivity() {
     override fun extractIntentData(intent: Intent?): FieldMap {

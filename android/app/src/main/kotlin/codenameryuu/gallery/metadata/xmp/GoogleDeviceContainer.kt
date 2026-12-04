@@ -1,12 +1,12 @@
-package deckers.thibault.aves.metadata.xmp
+package codenameryuu.gallery.metadata.xmp
 
 import android.content.Context
 import com.adobe.internal.xmp.XMPMeta
-import deckers.thibault.aves.metadata.Metadata
-import deckers.thibault.aves.metadata.xmp.XMP.countPropPathArrayItems
-import deckers.thibault.aves.metadata.xmp.XMP.getSafeStructField
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.utils.indexOfBytes
+import codenameryuu.gallery.metadata.Metadata
+import codenameryuu.gallery.metadata.xmp.XMP.countPropPathArrayItems
+import codenameryuu.gallery.metadata.xmp.XMP.getSafeStructField
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.utils.indexOfBytes
 import java.io.DataInputStream
 
 class GoogleDeviceContainer {

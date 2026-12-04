@@ -7,7 +7,7 @@ import 'package:aves/widgets/common/identity/empty.dart';
 import 'package:aves/widgets/common/thumbnail/scroller.dart';
 import 'package:aves/widgets/map/info_row.dart';
 import 'package:aves/widgets/viewer/hero.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 class MapEntryScroller extends StatefulWidget {

@@ -1,5 +1,5 @@
-import 'package:aves_map/src/geo_entry.dart';
-import 'package:aves_map/src/marker/key.dart';
+import 'package:map/src/geo_entry.dart';
+import 'package:map/src/marker/key.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:material_ui/material_ui.dart';
 

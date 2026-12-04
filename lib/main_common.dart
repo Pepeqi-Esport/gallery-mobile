@@ -2,7 +2,7 @@ import 'dart:isolate';
 
 import 'package:aves/app_flavor.dart';
 import 'package:aves/services/common/services.dart';
-import 'package:aves/widgets/aves_app.dart';
+import 'package:aves/widgets/gallery_app.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';

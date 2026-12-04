@@ -3,7 +3,7 @@ import 'dart:ui';
 
 import 'package:aves/widgets/editor/transform/crop_region.dart';
 import 'package:aves/widgets/editor/transform/transformation.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:flutter/foundation.dart';
 import 'package:leak_tracker/leak_tracker.dart';
 

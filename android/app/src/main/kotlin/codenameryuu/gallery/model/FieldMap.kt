@@ -1,3 +1,3 @@
-package deckers.thibault.aves.model
+package codenameryuu.gallery.model
 
 typealias FieldMap = MutableMap<String, Any?>

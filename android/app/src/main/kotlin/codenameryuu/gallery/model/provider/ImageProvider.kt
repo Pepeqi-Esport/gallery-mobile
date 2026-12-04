@@ -1,4 +1,4 @@
-package deckers.thibault.aves.model.provider
+package codenameryuu.gallery.model.provider
 
 import android.app.Activity
 import android.app.RecoverableSecurityException
@@ -15,70 +15,70 @@ import androidx.core.net.toUri
 import com.bumptech.glide.Glide
 import com.bumptech.glide.request.FutureTarget
 import com.commonsware.cwac.document.DocumentFileCompat
-import deckers.thibault.aves.MainActivity
-import deckers.thibault.aves.MainActivity.Companion.SCOPED_STORAGE_PERMISSION_REQUEST
-import deckers.thibault.aves.glide.AvesAppGlideModule
-import deckers.thibault.aves.metadata.ExifInterfaceHelper
-import deckers.thibault.aves.metadata.ExifInterfaceHelper.getSafeDateMillis
-import deckers.thibault.aves.metadata.MediaMetadataRetrieverHelper.getSafeInt
-import deckers.thibault.aves.metadata.Metadata
-import deckers.thibault.aves.metadata.Metadata.TYPE_EXIF
-import deckers.thibault.aves.metadata.Metadata.TYPE_IPTC
-import deckers.thibault.aves.metadata.Metadata.TYPE_MP4
-import deckers.thibault.aves.metadata.Metadata.TYPE_XMP
-import deckers.thibault.aves.metadata.Mp4ParserHelper
-import deckers.thibault.aves.metadata.Mp4ParserHelper.updateLocation
-import deckers.thibault.aves.metadata.Mp4ParserHelper.updateRotation
-import deckers.thibault.aves.metadata.Mp4ParserHelper.updateXmp
-import deckers.thibault.aves.metadata.MultiPage
-import deckers.thibault.aves.metadata.PixyMetaHelper
-import deckers.thibault.aves.metadata.PixyMetaHelper.extendedXmpDocString
-import deckers.thibault.aves.metadata.PixyMetaHelper.xmpDocString
-import deckers.thibault.aves.metadata.c2pa.C2paReading
-import deckers.thibault.aves.metadata.c2pa.C2paSigning
-import deckers.thibault.aves.metadata.c2pa.C2paValidity
-import deckers.thibault.aves.metadata.metadataextractor.MetadataExtractorHelper
-import deckers.thibault.aves.metadata.metadataextractor.SafeXmpReader
-import deckers.thibault.aves.metadata.xmp.GoogleXMP
-import deckers.thibault.aves.model.AvesEntry
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.ContentProviderCrash
-import deckers.thibault.aves.model.EntryFields
-import deckers.thibault.aves.model.ExifInterfaceException
-import deckers.thibault.aves.model.ExifOrientationOp
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.model.FileDescriptorException
-import deckers.thibault.aves.model.NameConflictResolution
-import deckers.thibault.aves.model.NameConflictStrategy
-import deckers.thibault.aves.model.SourceEntry
-import deckers.thibault.aves.model.UndecodableContentException
-import deckers.thibault.aves.model.UndecodableCopyException
-import deckers.thibault.aves.storage.MediaStoreUriHelper
-import deckers.thibault.aves.storage.PermissionManager
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.storage.StorageUtils.ensureTrailingSeparator
-import deckers.thibault.aves.storage.StorageUtils.getVolumePath
-import deckers.thibault.aves.storage.apis.MediaStorePermissions
-import deckers.thibault.aves.storage.apis.StorageApi
-import deckers.thibault.aves.utils.ContextUtils.queryContentPropValue
-import deckers.thibault.aves.utils.FileUtils
-import deckers.thibault.aves.utils.FileUtils.copyTo
-import deckers.thibault.aves.utils.FileUtils.getFileSize
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.MimeTypes.canEditExif
-import deckers.thibault.aves.utils.MimeTypes.canEditIptc
-import deckers.thibault.aves.utils.MimeTypes.canEditXmp
-import deckers.thibault.aves.utils.MimeTypes.canReadWithExifInterface
-import deckers.thibault.aves.utils.MimeTypes.canReadWithMetadataExtractor
-import deckers.thibault.aves.utils.MimeTypes.canRemoveMetadata
-import deckers.thibault.aves.utils.MimeTypes.extensionFor
-import deckers.thibault.aves.utils.MimeTypes.isVideo
-import deckers.thibault.aves.utils.TimeZones
-import deckers.thibault.aves.utils.UriUtils.isContentScheme
-import deckers.thibault.aves.utils.UriUtils.isFileScheme
-import deckers.thibault.aves.utils.image.BitmapUtils
-import deckers.thibault.aves.utils.image.BmpWriter
+import codenameryuu.gallery.MainActivity
+import codenameryuu.gallery.MainActivity.Companion.SCOPED_STORAGE_PERMISSION_REQUEST
+import codenameryuu.gallery.glide.AppGlideModule
+import codenameryuu.gallery.metadata.ExifInterfaceHelper
+import codenameryuu.gallery.metadata.ExifInterfaceHelper.getSafeDateMillis
+import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeInt
+import codenameryuu.gallery.metadata.Metadata
+import codenameryuu.gallery.metadata.Metadata.TYPE_EXIF
+import codenameryuu.gallery.metadata.Metadata.TYPE_IPTC
+import codenameryuu.gallery.metadata.Metadata.TYPE_MP4
+import codenameryuu.gallery.metadata.Metadata.TYPE_XMP
+import codenameryuu.gallery.metadata.Mp4ParserHelper
+import codenameryuu.gallery.metadata.Mp4ParserHelper.updateLocation
+import codenameryuu.gallery.metadata.Mp4ParserHelper.updateRotation
+import codenameryuu.gallery.metadata.Mp4ParserHelper.updateXmp
+import codenameryuu.gallery.metadata.MultiPage
+import codenameryuu.gallery.metadata.PixyMetaHelper
+import codenameryuu.gallery.metadata.PixyMetaHelper.extendedXmpDocString
+import codenameryuu.gallery.metadata.PixyMetaHelper.xmpDocString
+import codenameryuu.gallery.metadata.c2pa.C2paReading
+import codenameryuu.gallery.metadata.c2pa.C2paSigning
+import codenameryuu.gallery.metadata.c2pa.C2paValidity
+import codenameryuu.gallery.metadata.metadataextractor.MetadataExtractorHelper
+import codenameryuu.gallery.metadata.metadataextractor.SafeXmpReader
+import codenameryuu.gallery.metadata.xmp.GoogleXMP
+import codenameryuu.gallery.model.GalleryEntry
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.ContentProviderCrash
+import codenameryuu.gallery.model.EntryFields
+import codenameryuu.gallery.model.ExifInterfaceException
+import codenameryuu.gallery.model.ExifOrientationOp
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.model.FileDescriptorException
+import codenameryuu.gallery.model.NameConflictResolution
+import codenameryuu.gallery.model.NameConflictStrategy
+import codenameryuu.gallery.model.SourceEntry
+import codenameryuu.gallery.model.UndecodableContentException
+import codenameryuu.gallery.model.UndecodableCopyException
+import codenameryuu.gallery.storage.MediaStoreUriHelper
+import codenameryuu.gallery.storage.PermissionManager
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.storage.StorageUtils.ensureTrailingSeparator
+import codenameryuu.gallery.storage.StorageUtils.getVolumePath
+import codenameryuu.gallery.storage.apis.MediaStorePermissions
+import codenameryuu.gallery.storage.apis.StorageApi
+import codenameryuu.gallery.utils.ContextUtils.queryContentPropValue
+import codenameryuu.gallery.utils.FileUtils
+import codenameryuu.gallery.utils.FileUtils.copyTo
+import codenameryuu.gallery.utils.FileUtils.getFileSize
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.MimeTypes.canEditExif
+import codenameryuu.gallery.utils.MimeTypes.canEditIptc
+import codenameryuu.gallery.utils.MimeTypes.canEditXmp
+import codenameryuu.gallery.utils.MimeTypes.canReadWithExifInterface
+import codenameryuu.gallery.utils.MimeTypes.canReadWithMetadataExtractor
+import codenameryuu.gallery.utils.MimeTypes.canRemoveMetadata
+import codenameryuu.gallery.utils.MimeTypes.extensionFor
+import codenameryuu.gallery.utils.MimeTypes.isVideo
+import codenameryuu.gallery.utils.TimeZones
+import codenameryuu.gallery.utils.UriUtils.isContentScheme
+import codenameryuu.gallery.utils.UriUtils.isFileScheme
+import codenameryuu.gallery.utils.image.BitmapUtils
+import codenameryuu.gallery.utils.image.BmpWriter
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.ByteArrayOutputStream
@@ -321,7 +321,7 @@ abstract class ImageProvider {
         context: Context,
         copy: Boolean,
         nameConflictStrategy: NameConflictStrategy,
-        entriesByTargetDir: Map<String, List<AvesEntry>>,
+        entriesByTargetDir: Map<String, List<GalleryEntry>>,
         isCancelledOp: CancelCheck,
         callback: ImageOpCallback,
     ) {
@@ -573,7 +573,7 @@ abstract class ImageProvider {
 
     suspend fun renameMultiple(
         context: Context,
-        entriesToNewName: Map<AvesEntry, String>,
+        entriesToNewName: Map<GalleryEntry, String>,
         isCancelledOp: CancelCheck,
         callback: ImageOpCallback,
     ) {
@@ -645,7 +645,7 @@ abstract class ImageProvider {
         context: Context,
         exportMimeType: String,
         targetDir: String,
-        entries: List<AvesEntry>,
+        entries: List<GalleryEntry>,
         targetDimension: String,
         lengthUnit: String,
         width: Int?,
@@ -715,7 +715,7 @@ abstract class ImageProvider {
 
     private suspend fun convertSingle(
         context: Context,
-        sourceEntry: AvesEntry,
+        sourceEntry: GalleryEntry,
         targetDir: String,
         quality: Int,
         lengthUnit: String,
@@ -795,8 +795,8 @@ abstract class ImageProvider {
 
                 target = Glide.with(context.applicationContext)
                     .asBitmap()
-                    .apply(AvesAppGlideModule.uncachedFullImageOptions)
-                    .load(AvesAppGlideModule.getModel(context, contentAddress, sourceEntry.sizeBytes))
+                    .apply(AppGlideModule.uncachedFullImageOptions)
+                    .load(AppGlideModule.getModel(context, contentAddress, sourceEntry.sizeBytes))
                     .submit(targetWidthPx, targetHeightPx)
 
                 var bitmap = withContext(Dispatchers.IO) { target.get() }

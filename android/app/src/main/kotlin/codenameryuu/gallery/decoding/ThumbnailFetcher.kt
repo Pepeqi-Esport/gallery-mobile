@@ -1,4 +1,4 @@
-package deckers.thibault.aves.decoding
+package codenameryuu.gallery.decoding
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -13,20 +13,20 @@ import com.bumptech.glide.load.DecodeFormat
 import com.bumptech.glide.load.engine.DiskCacheStrategy
 import com.bumptech.glide.request.RequestOptions
 import com.bumptech.glide.signature.ObjectKey
-import deckers.thibault.aves.channel.streams.darttoplatform.ByteSink
-import deckers.thibault.aves.glide.AvesAppGlideModule
-import deckers.thibault.aves.glide.MultiPageImage
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.VideoThumbnailMethod
-import deckers.thibault.aves.storage.MediaStoreUriHelper
-import deckers.thibault.aves.utils.ContextUtils.devicePixelRatio
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.MimeTypes.isVideo
-import deckers.thibault.aves.utils.MimeTypes.needRotationAfterContentResolverThumbnail
-import deckers.thibault.aves.utils.MimeTypes.needRotationAfterGlide
-import deckers.thibault.aves.utils.image.BitmapUtils
-import deckers.thibault.aves.utils.image.BitmapUtils.applyExifOrientation
+import codenameryuu.gallery.channel.streams.darttoplatform.ByteSink
+import codenameryuu.gallery.glide.AppGlideModule
+import codenameryuu.gallery.glide.MultiPageImage
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.VideoThumbnailMethod
+import codenameryuu.gallery.storage.MediaStoreUriHelper
+import codenameryuu.gallery.utils.ContextUtils.devicePixelRatio
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.MimeTypes.isVideo
+import codenameryuu.gallery.utils.MimeTypes.needRotationAfterContentResolverThumbnail
+import codenameryuu.gallery.utils.MimeTypes.needRotationAfterGlide
+import codenameryuu.gallery.utils.image.BitmapUtils
+import codenameryuu.gallery.utils.image.BitmapUtils.applyExifOrientation
 import java.io.ByteArrayInputStream
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -170,7 +170,7 @@ class ThumbnailFetcher internal constructor(
         val target = Glide.with(context)
             .asBitmap()
             .apply(options)
-            .load(AvesAppGlideModule.getModel(context, contentAddress, videoMethods = videoMethods))
+            .load(AppGlideModule.getModel(context, contentAddress, videoMethods = videoMethods))
             .submit(width, height)
 
         return try {

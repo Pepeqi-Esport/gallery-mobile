@@ -1,5 +1,5 @@
 import 'package:aves/model/entry/entry.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:video/video.dart';
 import 'package:material_ui/material_ui.dart';
 
 class VideoView extends StatefulWidget {

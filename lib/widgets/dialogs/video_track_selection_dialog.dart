@@ -4,11 +4,11 @@ import 'package:aves/theme/text.dart';
 import 'package:aves/theme/themes.dart';
 import 'package:aves/widgets/common/basic/text_dropdown_button.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:video/video.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'aves_dialog.dart';
+import 'app_dialog.dart';
 
 class VideoTrackSelectionDialog extends StatefulWidget {
   static const routeName = '/dialog/select_video_track';

@@ -6,8 +6,8 @@ import 'package:aves/theme/themes.dart';
 import 'package:aves/widgets/common/fx/blurred.dart';
 import 'package:aves/widgets/common/fx/borders.dart';
 import 'package:aves/widgets/viewer/overlay/bottom/video/progress_bar.dart';
-import 'package:aves_utils/aves_utils.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:utils/utils.dart';
+import 'package:video/video.dart';
 import 'package:material_ui/material_ui.dart';
 
 class const SlowMotionBar({

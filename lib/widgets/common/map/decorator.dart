@@ -1,7 +1,7 @@
 import 'package:aves/model/settings/settings.dart';
 import 'package:aves/widgets/common/fx/borders.dart';
 import 'package:aves/widgets/common/providers/map_theme_provider.dart';
-import 'package:aves_map/aves_map.dart';
+import 'package:map/map.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

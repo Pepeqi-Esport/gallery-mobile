@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'dart:typed_data';
 
-import 'package:aves_map/aves_map.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:map/map.dart';
+import 'package:utils/utils.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:latlong2/latlong.dart' as ll;
 import 'package:material_ui/material_ui.dart';

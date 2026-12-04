@@ -1,4 +1,4 @@
-name: aves_magnifier
+name: magnifier
 version: 0.0.1
 publish_to: none
 
@@ -9,8 +9,8 @@ resolution: workspace
 dependencies:
   flutter:
     sdk: flutter
-  aves_utils:
-    path: ../aves_utils
+  utils:
+    path: ../utils
   equatable:
   leak_tracker:
   provider:

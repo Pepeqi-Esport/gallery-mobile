@@ -8,8 +8,8 @@ import 'package:aves/widgets/editor/transform/painter.dart';
 import 'package:aves/widgets/editor/transform/transformation.dart';
 import 'package:aves/widgets/viewer/visual/error.dart';
 import 'package:aves/widgets/viewer/visual/raster.dart';
-import 'package:aves_magnifier/aves_magnifier.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:magnifier/magnifier.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

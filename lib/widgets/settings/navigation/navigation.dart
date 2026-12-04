@@ -16,7 +16,7 @@ import 'package:aves/widgets/settings/navigation/bottom_nav_actions_editor_page.
 import 'package:aves/widgets/settings/navigation/confirmation_dialog_page.dart';
 import 'package:aves/widgets/settings/navigation/drawer_editor_page.dart';
 import 'package:aves/widgets/settings/settings_definition.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';

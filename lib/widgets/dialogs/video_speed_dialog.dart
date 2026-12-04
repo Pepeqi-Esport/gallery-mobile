@@ -1,7 +1,7 @@
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'aves_dialog.dart';
+import 'app_dialog.dart';
 
 class VideoSpeedDialog extends StatefulWidget {
   static const routeName = '/dialog/select_video_speed';

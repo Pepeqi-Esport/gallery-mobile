@@ -1,4 +1,4 @@
-package deckers.thibault.aves.glide
+package codenameryuu.gallery.glide
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -16,7 +16,7 @@ import com.bumptech.glide.load.model.ModelLoaderFactory
 import com.bumptech.glide.load.model.MultiModelLoaderFactory
 import com.bumptech.glide.module.LibraryGlideModule
 import com.bumptech.glide.signature.ObjectKey
-import deckers.thibault.aves.model.ContentAddress
+import codenameryuu.gallery.model.ContentAddress
 import org.beyka.tiffbitmapfactory.TiffBitmapFactory
 
 @GlideModule

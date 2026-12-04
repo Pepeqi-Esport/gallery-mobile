@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:aves/widgets/viewer/controls/transitions.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/widgets.dart';
 

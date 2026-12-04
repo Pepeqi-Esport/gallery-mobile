@@ -1,14 +1,14 @@
 import 'dart:math';
 
-import 'package:aves_magnifier/src/controller/controller.dart';
-import 'package:aves_magnifier/src/controller/controller_delegate.dart';
-import 'package:aves_magnifier/src/controller/state.dart';
-import 'package:aves_magnifier/src/core/gesture_detector.dart';
-import 'package:aves_magnifier/src/pan/edge_hit_detector.dart';
-import 'package:aves_magnifier/src/scale/scale_boundaries.dart';
-import 'package:aves_magnifier/src/scale/scale_level.dart';
-import 'package:aves_magnifier/src/scale/state.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:magnifier/src/controller/controller.dart';
+import 'package:magnifier/src/controller/controller_delegate.dart';
+import 'package:magnifier/src/controller/state.dart';
+import 'package:magnifier/src/core/gesture_detector.dart';
+import 'package:magnifier/src/pan/edge_hit_detector.dart';
+import 'package:magnifier/src/scale/scale_boundaries.dart';
+import 'package:magnifier/src/scale/scale_level.dart';
+import 'package:magnifier/src/scale/state.dart';
+import 'package:utils/utils.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/widgets.dart';

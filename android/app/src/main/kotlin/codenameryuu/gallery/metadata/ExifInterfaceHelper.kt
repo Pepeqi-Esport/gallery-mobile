@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata
+package codenameryuu.gallery.metadata
 
 import android.util.Log
 import com.drew.lang.Rational
@@ -11,8 +11,8 @@ import com.drew.metadata.exif.PanasonicRawIFD0Directory
 import com.drew.metadata.exif.makernotes.OlympusCameraSettingsMakernoteDirectory
 import com.drew.metadata.exif.makernotes.OlympusImageProcessingMakernoteDirectory
 import com.drew.metadata.exif.makernotes.OlympusMakernoteDirectory
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.TimeZones
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.TimeZones
 import java.text.DateFormat
 import java.text.ParseException
 import java.text.SimpleDateFormat

@@ -2,7 +2,7 @@ import 'package:aves/widgets/common/basic/time_shift_selector.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'aves_dialog.dart';
+import 'app_dialog.dart';
 
 class TimeShiftDialog extends StatefulWidget {
   static const routeName = '/dialog/time_shift';

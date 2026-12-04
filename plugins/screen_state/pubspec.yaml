@@ -1,4 +1,4 @@
-name: aves_screen_state
+name: screen_state
 version: 0.0.1
 publish_to: none
 
@@ -18,5 +18,5 @@ flutter:
   plugin:
     platforms:
       android:
-        package: deckers.thibault.aves.aves_screen_state
-        pluginClass: AvesScreenStatePlugin
+        package: codenameryuu.gallery.screen_state
+        pluginClass: ScreenStatePlugin

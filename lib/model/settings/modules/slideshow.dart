@@ -1,5 +1,5 @@
 import 'package:aves/model/settings/defaults.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 mixin SlideshowSettings on SettingsAccess {
   bool get slideshowRepeat => getBool(SettingKeys.slideshowRepeatKey) ?? SettingsDefaults.slideshowRepeat;

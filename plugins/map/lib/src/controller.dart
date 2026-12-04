@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:aves_map/src/zoomed_bounds.dart';
+import 'package:map/src/zoomed_bounds.dart';
 import 'package:flutter/foundation.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:leak_tracker/leak_tracker.dart';

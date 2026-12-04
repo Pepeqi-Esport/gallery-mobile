@@ -1,4 +1,4 @@
-package deckers.thibault.aves.utils
+package codenameryuu.gallery.utils
 
 inline fun <reified T : Throwable> Exception.anyCauseIs(): Boolean {
     var cause: Throwable? = this

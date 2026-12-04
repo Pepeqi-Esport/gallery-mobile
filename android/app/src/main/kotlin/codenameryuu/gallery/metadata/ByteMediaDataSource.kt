@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata
+package codenameryuu.gallery.metadata
 
 import android.media.MediaDataSource
 

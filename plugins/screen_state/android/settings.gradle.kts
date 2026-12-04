@@ -1,1 +1,1 @@
-rootProject.name = "aves_screen_state"
+rootProject.name = "screen_state"

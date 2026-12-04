@@ -1,4 +1,4 @@
-package deckers.thibault.aves.utils
+package codenameryuu.gallery.utils
 
 import android.app.ActivityManager
 import android.content.Context

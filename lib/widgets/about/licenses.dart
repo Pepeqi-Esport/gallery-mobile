@@ -6,7 +6,7 @@ import 'package:aves/theme/themes.dart';
 import 'package:aves/widgets/about/title.dart';
 import 'package:aves/widgets/common/basic/link_chip.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/common/identity/aves_expansion_tile.dart';
+import 'package:aves/widgets/common/identity/expansion_tile.dart';
 import 'package:aves/widgets/common/identity/buttons/outlined_button.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';

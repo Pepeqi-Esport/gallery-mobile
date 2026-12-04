@@ -1,4 +1,4 @@
-package deckers.thibault.aves.model
+package codenameryuu.gallery.model
 
 enum class VideoThumbnailMethod {
     EMBEDDED, PREVIEW, FIRST;

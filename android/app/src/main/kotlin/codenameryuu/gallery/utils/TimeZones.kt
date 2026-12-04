@@ -1,4 +1,4 @@
-package deckers.thibault.aves.utils
+package codenameryuu.gallery.utils
 
 import java.time.LocalDateTime
 import java.util.TimeZone

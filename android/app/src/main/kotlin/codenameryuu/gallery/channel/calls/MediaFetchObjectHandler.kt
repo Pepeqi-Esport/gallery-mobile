@@ -1,16 +1,16 @@
-package deckers.thibault.aves.channel.calls
+package codenameryuu.gallery.channel.calls
 
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
 import androidx.core.net.toUri
 import com.bumptech.glide.Glide
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safe
-import deckers.thibault.aves.decoding.RegionFetcher
-import deckers.thibault.aves.model.ContentQueryException
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.model.provider.ImageProvider.ImageOpCallback
-import deckers.thibault.aves.model.provider.ImageProviderFactory.getProvider
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safe
+import codenameryuu.gallery.decoding.RegionFetcher
+import codenameryuu.gallery.model.ContentQueryException
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.model.provider.ImageProvider.ImageOpCallback
+import codenameryuu.gallery.model.provider.ImageProviderFactory.getProvider
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler

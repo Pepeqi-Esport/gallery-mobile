@@ -1,6 +1,6 @@
 import 'package:aves/theme/text.dart';
 import 'package:aves/widgets/about/title.dart';
-import 'package:aves/widgets/aves_app.dart';
+import 'package:aves/widgets/gallery_app.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
 import 'package:material_ui/material_ui.dart';

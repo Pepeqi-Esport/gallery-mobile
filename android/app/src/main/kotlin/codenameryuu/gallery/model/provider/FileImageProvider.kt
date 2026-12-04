@@ -1,17 +1,17 @@
-package deckers.thibault.aves.model.provider
+package codenameryuu.gallery.model.provider
 
 import android.content.Context
 import android.net.Uri
 import android.util.Log
 import android.webkit.MimeTypeMap
-import deckers.thibault.aves.metadata.metadataextractor.MetadataExtractorHelper
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.EntryFields
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.model.SourceEntry
-import deckers.thibault.aves.utils.FileUtils
-import deckers.thibault.aves.utils.FileUtils.getFileSize
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.metadata.metadataextractor.MetadataExtractorHelper
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.EntryFields
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.model.SourceEntry
+import codenameryuu.gallery.utils.FileUtils
+import codenameryuu.gallery.utils.FileUtils.getFileSize
+import codenameryuu.gallery.utils.LogUtils
 import java.io.File
 import java.io.FileOutputStream
 import java.io.OutputStream

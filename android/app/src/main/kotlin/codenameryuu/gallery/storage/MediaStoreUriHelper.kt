@@ -1,4 +1,4 @@
-package deckers.thibault.aves.storage
+package codenameryuu.gallery.storage
 
 import android.Manifest
 import android.content.ContentUris
@@ -10,12 +10,12 @@ import android.os.storage.StorageManager
 import android.provider.MediaStore
 import android.util.Log
 import androidx.annotation.RequiresApi
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.storage.StorageUtils.isInDownloadPath
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes.isImage
-import deckers.thibault.aves.utils.MimeTypes.isVideo
-import deckers.thibault.aves.utils.UriUtils.isContentScheme
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.storage.StorageUtils.isInDownloadPath
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes.isImage
+import codenameryuu.gallery.utils.MimeTypes.isVideo
+import codenameryuu.gallery.utils.UriUtils.isContentScheme
 import java.io.File
 import java.util.Locale
 

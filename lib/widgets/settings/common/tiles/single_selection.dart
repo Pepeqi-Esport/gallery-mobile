@@ -1,7 +1,7 @@
 import 'package:aves/model/settings/settings.dart';
 import 'package:aves/theme/text.dart';
 import 'package:aves/widgets/common/basic/list_tiles/common.dart';
-import 'package:aves/widgets/common/identity/aves_list_subtitle.dart';
+import 'package:aves/widgets/common/identity/list_subtitle.dart';
 import 'package:aves/widgets/dialogs/selection_dialogs/common.dart';
 import 'package:aves/widgets/dialogs/selection_dialogs/single_selection.dart';
 import 'package:material_ui/material_ui.dart';

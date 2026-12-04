@@ -1,11 +1,11 @@
-package deckers.thibault.aves.metadata.metadataextractor
+package codenameryuu.gallery.metadata.metadataextractor
 
 import com.adobe.internal.xmp.options.ParseOptions
 import com.drew.imaging.mp4.Mp4Handler
 import com.drew.metadata.Metadata
 import com.drew.metadata.mp4.Mp4Context
 import com.drew.metadata.mp4.media.Mp4UuidBoxHandler
-import deckers.thibault.aves.metadata.xmp.XMP
+import codenameryuu.gallery.metadata.xmp.XMP
 
 class SafeMp4UuidBoxHandler(metadata: Metadata, val xmpParseOptions: ParseOptions) : Mp4UuidBoxHandler(metadata) {
     override fun processBox(type: String?, payload: ByteArray?, boxSize: Long, context: Mp4Context?): Mp4Handler<*> {

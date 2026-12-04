@@ -1,7 +1,7 @@
-package deckers.thibault.aves.utils
+package codenameryuu.gallery.utils
 
 import android.webkit.MimeTypeMap
-import deckers.thibault.aves.glide.MultiPageImage
+import codenameryuu.gallery.glide.MultiPageImage
 import androidx.exifinterface.media.ExifInterfaceFork as ExifInterface
 
 object MimeTypes {

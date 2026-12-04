@@ -1,4 +1,4 @@
-import 'package:aves_video/aves_video.dart';
+import 'package:video/video.dart';
 import 'package:media_kit/media_kit.dart';
 
 extension ExtraVideoTrack on VideoTrack {

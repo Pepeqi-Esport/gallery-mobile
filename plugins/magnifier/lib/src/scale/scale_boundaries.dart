@@ -1,8 +1,8 @@
 import 'dart:math';
 
-import 'package:aves_magnifier/src/controller/controller.dart';
-import 'package:aves_magnifier/src/controller/range.dart';
-import 'package:aves_magnifier/src/scale/scale_level.dart';
+import 'package:magnifier/src/controller/controller.dart';
+import 'package:magnifier/src/controller/range.dart';
+import 'package:magnifier/src/scale/scale_level.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/widgets.dart';
 

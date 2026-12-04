@@ -1,9 +1,9 @@
-package deckers.thibault.aves.model.provider
+package codenameryuu.gallery.model.provider
 
 import android.content.ContentResolver
 import android.content.Context
 import android.net.Uri
-import deckers.thibault.aves.storage.MediaStoreUriHelper
+import codenameryuu.gallery.storage.MediaStoreUriHelper
 import java.util.Locale
 
 object ImageProviderFactory {
@@ -12,8 +12,8 @@ object ImageProviderFactory {
             ContentResolver.SCHEME_CONTENT -> {
                 if (MediaStoreUriHelper.isMediaStoreContentUri(uri)) {
                     MediaStoreImageProvider()
-                } else if (AvesEmbeddedMediaProvider.provides(context, uri)) {
-                    AvesEmbeddedMediaProvider()
+                } else if (EmbeddedMediaProvider.provides(context, uri)) {
+                    EmbeddedMediaProvider()
                 } else {
                     UnknownContentProvider()
                 }

@@ -1,8 +1,8 @@
-package deckers.thibault.aves.storage.apis
+package codenameryuu.gallery.storage.apis
 
 import android.content.Context
 import android.os.Build
-import deckers.thibault.aves.storage.StorageUtils
+import codenameryuu.gallery.storage.StorageUtils
 
 object FilePermissions : StoragePermissions {
     fun getAccessibleDirectories(context: Context): Set<String> {

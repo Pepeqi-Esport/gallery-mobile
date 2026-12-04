@@ -1,7 +1,7 @@
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves_map/aves_map.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:map/map.dart';
+import 'package:model/model.dart';
 import 'package:flutter/widgets.dart';
 
 extension ExtraAccessibilityAnimationsView on AccessibilityAnimations {

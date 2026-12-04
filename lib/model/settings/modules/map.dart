@@ -2,8 +2,8 @@ import 'dart:convert';
 
 import 'package:aves/model/settings/defaults.dart';
 import 'package:aves/services/common/services.dart';
-import 'package:aves_map/aves_map.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:map/map.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:latlong2/latlong.dart';
 

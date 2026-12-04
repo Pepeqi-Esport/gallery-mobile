@@ -1,4 +1,4 @@
-name: aves_video
+name: video
 version: 0.0.1
 publish_to: none
 
@@ -9,10 +9,10 @@ resolution: workspace
 dependencies:
   flutter:
     sdk: flutter
-  aves_model:
-    path: ../aves_model
-  aves_utils:
-    path: ../aves_utils
+  model:
+    path: ../model
+  utils:
+    path: ../utils
   leak_tracker:
 
 dev_dependencies:

@@ -1,9 +1,9 @@
-package deckers.thibault.aves.storage
+package codenameryuu.gallery.storage
 
 import android.content.Context
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.storage.StorageUtils.ensureTrailingSeparator
-import deckers.thibault.aves.storage.StorageUtils.getVolumePath
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.storage.StorageUtils.ensureTrailingSeparator
+import codenameryuu.gallery.storage.StorageUtils.getVolumePath
 import java.io.File
 
 // `fullPath` should match "volumePath + relativeDir + fileName"

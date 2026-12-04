@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:aves_magnifier/src/controller/controller.dart';
-import 'package:aves_magnifier/src/controller/state.dart';
-import 'package:aves_magnifier/src/core/core.dart';
-import 'package:aves_magnifier/src/scale/scale_boundaries.dart';
-import 'package:aves_magnifier/src/scale/state.dart';
+import 'package:magnifier/src/controller/controller.dart';
+import 'package:magnifier/src/controller/state.dart';
+import 'package:magnifier/src/core/core.dart';
+import 'package:magnifier/src/scale/scale_boundaries.dart';
+import 'package:magnifier/src/scale/state.dart';
 import 'package:flutter/widgets.dart';
 
 /// A  class to hold internal layout logic to sync both controller states

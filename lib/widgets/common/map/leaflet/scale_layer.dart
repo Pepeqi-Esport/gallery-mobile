@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:aves/widgets/common/basic/text/outlined.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:material_ui/material_ui.dart';

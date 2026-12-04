@@ -1,4 +1,4 @@
-package deckers.thibault.aves.decoding
+package codenameryuu.gallery.decoding
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -11,18 +11,18 @@ import android.os.Build
 import android.util.Log
 import androidx.core.graphics.createBitmap
 import com.bumptech.glide.Glide
-import deckers.thibault.aves.channel.streams.darttoplatform.ByteSink
-import deckers.thibault.aves.glide.AvesAppGlideModule
-import deckers.thibault.aves.glide.MultiPageImage
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.BitmapRegionDecoderCompat
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MathUtils
-import deckers.thibault.aves.utils.MemoryUtils
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.image.BitmapUtils
-import deckers.thibault.aves.utils.image.BitmapUtils.describe
+import codenameryuu.gallery.channel.streams.darttoplatform.ByteSink
+import codenameryuu.gallery.glide.AppGlideModule
+import codenameryuu.gallery.glide.MultiPageImage
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.BitmapRegionDecoderCompat
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MathUtils
+import codenameryuu.gallery.utils.MemoryUtils
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.image.BitmapUtils
+import codenameryuu.gallery.utils.image.BitmapUtils.describe
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.ByteArrayInputStream
@@ -171,8 +171,8 @@ class RegionFetcher internal constructor(
 
         val target = Glide.with(context)
             .asBitmap()
-            .apply(AvesAppGlideModule.uncachedFullImageOptions)
-            .load(AvesAppGlideModule.getModel(context, contentAddress))
+            .apply(AppGlideModule.uncachedFullImageOptions)
+            .load(AppGlideModule.getModel(context, contentAddress))
             .submit()
 
         try {

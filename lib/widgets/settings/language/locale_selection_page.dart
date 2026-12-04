@@ -2,7 +2,7 @@ import 'dart:collection';
 import 'dart:ui' as ui;
 
 import 'package:aves/model/settings/settings.dart';
-import 'package:aves/widgets/aves_app.dart';
+import 'package:aves/widgets/gallery_app.dart';
 import 'package:aves/widgets/common/basic/list_tiles/reselectable_radio.dart';
 import 'package:aves/widgets/common/basic/query_bar.dart';
 import 'package:aves/widgets/common/basic/scaffold.dart';

@@ -1,4 +1,4 @@
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 extension ExtraDateFieldSourceConvert on DateFieldSource {
   MetadataField? toMetadataField() {

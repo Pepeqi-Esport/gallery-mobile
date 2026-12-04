@@ -1,10 +1,10 @@
-package deckers.thibault.aves.model.provider
+package codenameryuu.gallery.model.provider
 
 import android.content.Context
 import android.net.Uri
-import deckers.thibault.aves.utils.UriUtils.isContentScheme
+import codenameryuu.gallery.utils.UriUtils.isContentScheme
 
-class AvesEmbeddedMediaProvider : UnknownContentProvider() {
+class EmbeddedMediaProvider : UnknownContentProvider() {
     override val reliableProviderMimeType: Boolean
         get() = true
 

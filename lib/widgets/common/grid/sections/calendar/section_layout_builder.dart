@@ -11,7 +11,7 @@ import 'package:aves/widgets/common/grid/sections/layout/variable_extent_section
 import 'package:aves/widgets/common/grid/sections/list_layout.dart';
 import 'package:aves/widgets/common/grid/sections/section_layout.dart';
 import 'package:aves/widgets/common/grid/sections/section_layout_builder.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';
 

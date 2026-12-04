@@ -1,5 +1,5 @@
 import 'package:aves/services/common/services.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 extension ExtraKeepScreenOn on KeepScreenOn {
   void apply() {

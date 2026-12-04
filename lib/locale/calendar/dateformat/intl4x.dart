@@ -1,5 +1,5 @@
 // ignore_for_file: non_constant_identifier_names
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:aves/locale/calendar/dateformat/base.dart';
 import 'package:aves/locale/intl4x.dart';
 import 'package:intl4x/datetime_format.dart';

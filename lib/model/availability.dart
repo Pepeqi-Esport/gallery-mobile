@@ -1,6 +1,6 @@
 import 'package:aves/model/device.dart';
 import 'package:aves/services/common/services.dart';
-import 'package:aves_map/aves_map.dart';
+import 'package:map/map.dart';
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter/foundation.dart';
 

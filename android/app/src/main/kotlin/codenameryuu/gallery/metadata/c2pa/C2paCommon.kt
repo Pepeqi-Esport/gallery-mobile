@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata.c2pa
+package codenameryuu.gallery.metadata.c2pa
 
 import android.content.Context
 import java.io.InputStreamReader

@@ -1,6 +1,6 @@
 import 'dart:ui' as ui;
 
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 
 class const FixedExtentGridPainter({

@@ -1,4 +1,4 @@
-package deckers.thibault.aves.storage.apis
+package codenameryuu.gallery.storage.apis
 
 enum class StorageApi {
     FILE, MEDIA_STORE, SAF;

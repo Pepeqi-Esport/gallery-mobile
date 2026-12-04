@@ -1,4 +1,4 @@
-name: aves_report_platform
+name: report_platform
 version: 0.0.1
 publish_to: none
 
@@ -9,8 +9,8 @@ resolution: workspace
 dependencies:
   flutter:
     sdk: flutter
-  aves_report:
-    path: ../aves_report
+  report:
+    path: ../report
 
 dev_dependencies:
   flutter_lints:

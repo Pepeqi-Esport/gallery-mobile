@@ -1,4 +1,4 @@
-package deckers.thibault.aves.model
+package codenameryuu.gallery.model
 
 import android.content.Context
 import android.graphics.BitmapFactory
@@ -11,23 +11,23 @@ import com.drew.metadata.jpeg.JpegDirectory
 import com.drew.metadata.mp4.Mp4Directory
 import com.drew.metadata.mp4.media.Mp4VideoDirectory
 import com.drew.metadata.photoshop.PsdHeaderDirectory
-import deckers.thibault.aves.glide.TiffFetcher
-import deckers.thibault.aves.metadata.ExifInterfaceHelper.getSafeDateMillis
-import deckers.thibault.aves.metadata.ExifInterfaceHelper.getSafeInt
-import deckers.thibault.aves.metadata.MediaMetadataRetrieverHelper.getSafeDateMillis
-import deckers.thibault.aves.metadata.MediaMetadataRetrieverHelper.getSafeInt
-import deckers.thibault.aves.metadata.MediaMetadataRetrieverHelper.getSafeLong
-import deckers.thibault.aves.metadata.MediaMetadataRetrieverHelper.getSafeString
-import deckers.thibault.aves.metadata.Metadata
-import deckers.thibault.aves.metadata.Metadata.getRotationDegreesForExifCode
-import deckers.thibault.aves.metadata.metadataextractor.MetadataExtractorHelper
-import deckers.thibault.aves.metadata.metadataextractor.MetadataExtractorHelper.getSafeDateMillis
-import deckers.thibault.aves.metadata.metadataextractor.MetadataExtractorHelper.getSafeInt
-import deckers.thibault.aves.metadata.metadataextractor.MetadataExtractorHelper.getSafeLong
-import deckers.thibault.aves.metadata.metadataextractor.SafeXmpReader
-import deckers.thibault.aves.storage.MediaStoreUriHelper
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.MimeTypes
+import codenameryuu.gallery.glide.TiffFetcher
+import codenameryuu.gallery.metadata.ExifInterfaceHelper.getSafeDateMillis
+import codenameryuu.gallery.metadata.ExifInterfaceHelper.getSafeInt
+import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeDateMillis
+import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeInt
+import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeLong
+import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeString
+import codenameryuu.gallery.metadata.Metadata
+import codenameryuu.gallery.metadata.Metadata.getRotationDegreesForExifCode
+import codenameryuu.gallery.metadata.metadataextractor.MetadataExtractorHelper
+import codenameryuu.gallery.metadata.metadataextractor.MetadataExtractorHelper.getSafeDateMillis
+import codenameryuu.gallery.metadata.metadataextractor.MetadataExtractorHelper.getSafeInt
+import codenameryuu.gallery.metadata.metadataextractor.MetadataExtractorHelper.getSafeLong
+import codenameryuu.gallery.metadata.metadataextractor.SafeXmpReader
+import codenameryuu.gallery.storage.MediaStoreUriHelper
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.MimeTypes
 import org.beyka.tiffbitmapfactory.TiffBitmapFactory
 import java.io.IOException
 import androidx.exifinterface.media.ExifInterfaceFork as ExifInterface

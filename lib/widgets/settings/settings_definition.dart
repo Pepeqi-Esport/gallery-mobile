@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/common/identity/aves_expansion_tile.dart';
+import 'package:aves/widgets/common/identity/expansion_tile.dart';
 import 'package:flutter/widgets.dart';
 
 abstract class SettingsSection {

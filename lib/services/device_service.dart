@@ -2,7 +2,7 @@ import 'dart:ui' as ui;
 
 import 'package:aves/services/common/channel.dart';
 import 'package:aves/services/common/services.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:utils/utils.dart';
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter/services.dart';
 import 'package:local_auth/local_auth.dart';

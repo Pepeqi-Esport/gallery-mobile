@@ -6,8 +6,8 @@ import 'package:aves/model/entry/origins.dart';
 import 'package:aves/model/source/collection_source.dart';
 import 'package:aves/model/vaults/details.dart';
 import 'package:aves/services/common/services.dart';
-import 'package:aves_screen_state/aves_screen_state.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:screen_state/screen_state.dart';
+import 'package:utils/utils.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/widgets.dart';
 import 'package:provider/provider.dart';
@@ -29,7 +29,7 @@ class Vaults {
   Future<void> init() async {
     _rows = await localMediaDb.loadAllVaults();
     _vaultDirPaths = null;
-    final screenStateStream = Platform.isAndroid ? AvesScreenState().screenStateStream : null;
+    final screenStateStream = Platform.isAndroid ? ScreenState().screenStateStream : null;
     if (screenStateStream != null) {
       _subscriptions.add(screenStateStream.where((event) => event == ScreenStateEvent.off).listen((event) => _onScreenOff()));
     }

@@ -1,9 +1,9 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_video/aves_video.dart';
-import 'package:aves_video_mpv/src/background_player.dart';
+import 'package:model/model.dart';
+import 'package:video/video.dart';
+import 'package:video_mpv/src/background_player.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart';
 import 'package:media_kit/media_kit.dart';

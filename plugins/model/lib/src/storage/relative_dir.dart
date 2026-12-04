@@ -1,4 +1,4 @@
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:equatable/equatable.dart';
 import 'package:meta/meta.dart';
 

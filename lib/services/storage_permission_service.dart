@@ -4,8 +4,8 @@ import 'package:aves/services/app_service.dart';
 import 'package:aves/services/common/channel.dart';
 import 'package:aves/services/common/custom_exception.dart';
 import 'package:aves/services/common/services.dart';
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:model/model.dart';
+import 'package:utils/utils.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 

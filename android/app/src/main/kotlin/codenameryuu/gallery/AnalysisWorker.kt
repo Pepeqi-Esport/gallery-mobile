@@ -1,4 +1,4 @@
-package deckers.thibault.aves
+package codenameryuu.gallery
 
 import android.app.PendingIntent
 import android.content.Context
@@ -15,17 +15,17 @@ import androidx.work.WorkInfo
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import app.loup.streams_channel.StreamsChannel
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safeSuspend
-import deckers.thibault.aves.channel.calls.DeviceHandler
-import deckers.thibault.aves.channel.calls.GeocodingHandler
-import deckers.thibault.aves.channel.calls.MediaFetchObjectHandler
-import deckers.thibault.aves.channel.calls.MediaStoreHandler
-import deckers.thibault.aves.channel.calls.MetadataFetchHandler
-import deckers.thibault.aves.channel.calls.StorageHandler
-import deckers.thibault.aves.channel.streams.darttoplatform.ImageByteStreamHandler
-import deckers.thibault.aves.channel.streams.darttoplatform.MediaStoreStreamHandler
-import deckers.thibault.aves.utils.FlutterUtils
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safeSuspend
+import codenameryuu.gallery.channel.calls.DeviceHandler
+import codenameryuu.gallery.channel.calls.GeocodingHandler
+import codenameryuu.gallery.channel.calls.MediaFetchObjectHandler
+import codenameryuu.gallery.channel.calls.MediaStoreHandler
+import codenameryuu.gallery.channel.calls.MetadataFetchHandler
+import codenameryuu.gallery.channel.calls.StorageHandler
+import codenameryuu.gallery.channel.streams.darttoplatform.ImageByteStreamHandler
+import codenameryuu.gallery.channel.streams.darttoplatform.MediaStoreStreamHandler
+import codenameryuu.gallery.utils.FlutterUtils
+import codenameryuu.gallery.utils.LogUtils
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel

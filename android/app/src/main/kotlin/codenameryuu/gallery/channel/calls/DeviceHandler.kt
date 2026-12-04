@@ -1,4 +1,4 @@
-package deckers.thibault.aves.channel.calls
+package codenameryuu.gallery.channel.calls
 
 import android.annotation.SuppressLint
 import android.app.KeyguardManager
@@ -16,12 +16,12 @@ import androidx.core.net.toUri
 import androidx.core.performance.DefaultDevicePerformance
 import androidx.core.text.util.LocalePreferences
 import com.google.android.material.color.DynamicColors
-import deckers.thibault.aves.channel.calls.Coresult.Companion.safe
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.storage.apis.MediaStorePermissions
-import deckers.thibault.aves.utils.DeviceFeatures
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MemoryUtils
+import codenameryuu.gallery.channel.calls.Coresult.Companion.safe
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.storage.apis.MediaStorePermissions
+import codenameryuu.gallery.utils.DeviceFeatures
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MemoryUtils
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler

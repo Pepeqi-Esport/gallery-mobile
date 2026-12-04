@@ -1,6 +1,6 @@
 import 'package:aves/ref/upnp.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/dialogs/aves_dialog.dart';
+import 'package:aves/widgets/dialogs/app_dialog.dart';
 import 'package:dlna_dart/dlna.dart';
 import 'package:material_ui/material_ui.dart';
 

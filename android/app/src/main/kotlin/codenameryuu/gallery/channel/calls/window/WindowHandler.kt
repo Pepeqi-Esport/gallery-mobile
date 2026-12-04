@@ -1,10 +1,10 @@
-package deckers.thibault.aves.channel.calls.window
+package codenameryuu.gallery.channel.calls.window
 
 import android.content.ContextWrapper
 import android.provider.Settings
 import android.util.Log
-import deckers.thibault.aves.channel.calls.Coresult
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.channel.calls.Coresult
+import codenameryuu.gallery.utils.LogUtils
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 

@@ -1,5 +1,5 @@
-import 'package:aves_map/aves_map.dart';
-import 'package:aves_map/src/marker/arrow_painter.dart';
+import 'package:map/map.dart';
+import 'package:map/src/marker/arrow_painter.dart';
 import 'package:collection/collection.dart';
 import 'package:custom_rounded_rectangle_border/custom_rounded_rectangle_border.dart';
 import 'package:flutter_map/flutter_map.dart';

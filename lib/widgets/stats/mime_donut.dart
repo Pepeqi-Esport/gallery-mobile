@@ -2,8 +2,8 @@ import 'package:aves/model/filters/mime.dart';
 import 'package:aves/model/settings/settings.dart';
 import 'package:aves/theme/colors.dart';
 import 'package:aves/utils/mime_utils.dart';
-import 'package:aves/widgets/common/identity/aves_donut.dart';
-import 'package:aves/widgets/common/identity/aves_filter_chip.dart';
+import 'package:aves/widgets/common/identity/donut.dart';
+import 'package:aves/widgets/common/identity/filter_chip.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

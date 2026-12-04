@@ -1,5 +1,5 @@
-import 'package:aves_magnifier/aves_magnifier.dart';
-import 'package:aves_magnifier/src/pan/edge_hit_detector.dart';
+import 'package:magnifier/magnifier.dart';
+import 'package:magnifier/src/pan/edge_hit_detector.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/widgets.dart';
 

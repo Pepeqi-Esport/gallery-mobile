@@ -1,5 +1,5 @@
 import 'package:aves/widgets/common/identity/buttons/overlay_button.dart';
-import 'package:aves_map/aves_map.dart';
+import 'package:map/map.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

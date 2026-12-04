@@ -1,11 +1,11 @@
-package deckers.thibault.aves.metadata.c2pa
+package codenameryuu.gallery.metadata.c2pa
 
 import android.content.Context
 import android.os.Build
 import android.util.Log
 import androidx.annotation.RequiresApi
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.utils.LogUtils
 import org.contentauth.c2pa.ByteArrayStream
 import org.contentauth.c2pa.C2PAContext
 import org.contentauth.c2pa.C2PAError

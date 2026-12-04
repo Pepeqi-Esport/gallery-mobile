@@ -1,20 +1,20 @@
-package deckers.thibault.aves.channel.streams.darttoplatform
+package codenameryuu.gallery.channel.streams.darttoplatform
 
 import android.content.Context
 import android.util.Log
 import androidx.core.net.toUri
-import deckers.thibault.aves.channel.calls.MediaEditHandler.Companion.cancelledOps
-import deckers.thibault.aves.channel.streams.BaseStreamHandler
-import deckers.thibault.aves.model.AvesEntry
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.model.NameConflictStrategy
-import deckers.thibault.aves.model.provider.ImageProvider.ImageOpCallback
-import deckers.thibault.aves.model.provider.ImageProviderFactory.getProvider
-import deckers.thibault.aves.model.provider.MediaStoreImageProvider
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.storage.StorageUtils.ensureTrailingSeparator
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.channel.calls.MediaEditHandler.Companion.cancelledOps
+import codenameryuu.gallery.channel.streams.BaseStreamHandler
+import codenameryuu.gallery.model.GalleryEntry
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.model.NameConflictStrategy
+import codenameryuu.gallery.model.provider.ImageProvider.ImageOpCallback
+import codenameryuu.gallery.model.provider.ImageProviderFactory.getProvider
+import codenameryuu.gallery.model.provider.MediaStoreImageProvider
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.storage.StorageUtils.ensureTrailingSeparator
+import codenameryuu.gallery.utils.LogUtils
 import kotlinx.coroutines.launch
 
 class ImageOpStreamHandler(private val context: Context, private val arguments: Any?) : BaseStreamHandler() {
@@ -54,7 +54,7 @@ class ImageOpStreamHandler(private val context: Context, private val arguments: 
     private fun isCancelledOp() = cancelledOps.contains(opId)
 
     private fun delete() {
-        val entries = entryMapList.map(::AvesEntry)
+        val entries = entryMapList.map(::GalleryEntry)
         for (entry in entries) {
             val contentAddress = ContentAddress(mimeType = entry.mimeType, uri = entry.uri, path = entry.storagePath, pageId = null)
             val uri = contentAddress.uri
@@ -109,7 +109,7 @@ class ImageOpStreamHandler(private val context: Context, private val arguments: 
         }
 
         destinationDir = ensureTrailingSeparator(destinationDir)
-        val entries = entryMapList.map(::AvesEntry)
+        val entries = entryMapList.map(::GalleryEntry)
         provider.convertMultiple(
             context = context,
             exportMimeType = exportMimeType,
@@ -144,7 +144,7 @@ class ImageOpStreamHandler(private val context: Context, private val arguments: 
             return
         }
 
-        val entriesByTargetDir = HashMap<String, List<AvesEntry>>()
+        val entriesByTargetDir = HashMap<String, List<GalleryEntry>>()
         rawEntryMap.forEach {
             var destinationDir = it.key as String
             if (destinationDir != StorageUtils.TRASH_PATH_PLACEHOLDER) {
@@ -152,7 +152,7 @@ class ImageOpStreamHandler(private val context: Context, private val arguments: 
             }
             @Suppress("unchecked_cast")
             val rawEntries = it.value as List<FieldMap>
-            entriesByTargetDir[destinationDir] = rawEntries.map(::AvesEntry)
+            entriesByTargetDir[destinationDir] = rawEntries.map(::GalleryEntry)
         }
 
         // always use Media Store (as we move from or to it)
@@ -184,12 +184,12 @@ class ImageOpStreamHandler(private val context: Context, private val arguments: 
             return
         }
 
-        val entriesToNewName = HashMap<AvesEntry, String>()
+        val entriesToNewName = HashMap<GalleryEntry, String>()
         rawEntryMap.forEach {
             @Suppress("unchecked_cast")
             val rawEntry = it.key as FieldMap
             val newName = it.value as String
-            entriesToNewName[AvesEntry(rawEntry)] = newName
+            entriesToNewName[GalleryEntry(rawEntry)] = newName
         }
 
         val byProvider = entriesToNewName.entries.groupBy { kv -> getProvider(context, kv.key.uri) }

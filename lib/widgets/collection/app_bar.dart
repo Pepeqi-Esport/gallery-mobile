@@ -15,7 +15,8 @@ import 'package:aves/model/source/collection_source.dart';
 import 'package:aves/theme/durations.dart';
 import 'package:aves/theme/icons.dart';
 import 'package:aves/view/view.dart';
-import 'package:aves/widgets/aves_app.dart';
+import 'package:aves/widgets/gallery_app.dart';
+import 'package:aves/widgets/collection/album_transfer_panel.dart';
 import 'package:aves/widgets/collection/entry_set_action_delegate.dart';
 import 'package:aves/widgets/collection/filter_bar.dart';
 import 'package:aves/widgets/collection/layout_bar.dart';
@@ -36,11 +37,11 @@ import 'package:aves/widgets/common/basic/text/fading_line.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/common/identity/buttons/captioned_button.dart';
 import 'package:aves/widgets/common/tile_extent_controller.dart';
-import 'package:aves/widgets/dialogs/aves_dialog.dart';
+import 'package:aves/widgets/dialogs/app_dialog.dart';
 import 'package:aves/widgets/dialogs/change_layout_dialog.dart';
 import 'package:aves/widgets/search/collection_search_page_route.dart';
 import 'package:aves/widgets/viewer/controls/notifications.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:material_ui/material_ui.dart';
@@ -313,8 +314,14 @@ class _CollectionAppBarState extends State<CollectionAppBar> with RouteAware, Si
       return const CloseButton();
     }
 
-    // browsing: no burger; album panel opens via left-edge swipe
-    return null;
+    final transfer = AlbumTransferActions.maybeOf(context);
+    return IconButton(
+      // key is expected by test driver
+      key: const Key('appbar-leading-button'),
+      icon: const Icon(Icons.menu),
+      onPressed: transfer?.toggle,
+      tooltip: MaterialLocalizations.of(context).openAppDrawerTooltip,
+    );
   }
 
   Widget _buildAppBarTitle(bool isSelecting) {

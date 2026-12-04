@@ -1,4 +1,4 @@
-package deckers.thibault.aves
+package codenameryuu.gallery
 
 import android.app.SearchManager
 import android.content.ContentProvider
@@ -10,12 +10,12 @@ import android.net.Uri
 import android.os.Build
 import android.text.format.DateFormat
 import android.util.Log
-import deckers.thibault.aves.channel.calls.DeviceHandler
-import deckers.thibault.aves.channel.calls.StorageHandler
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.utils.ContextUtils.resourceUri
-import deckers.thibault.aves.utils.FlutterUtils
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.channel.calls.DeviceHandler
+import codenameryuu.gallery.channel.calls.StorageHandler
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.utils.ContextUtils.resourceUri
+import codenameryuu.gallery.utils.FlutterUtils
+import codenameryuu.gallery.utils.LogUtils
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 import kotlinx.coroutines.CoroutineScope

@@ -19,13 +19,13 @@ import 'package:aves/widgets/common/basic/font_size_icon_theme.dart';
 import 'package:aves/widgets/common/basic/popup/menu_row.dart';
 import 'package:aves/widgets/common/basic/text/fading_line.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/common/identity/aves_filter_chip.dart';
-import 'package:aves/widgets/dialogs/aves_dialog.dart';
+import 'package:aves/widgets/common/identity/filter_chip.dart';
+import 'package:aves/widgets/dialogs/app_dialog.dart';
 import 'package:aves/widgets/dialogs/select_storage_dialog.dart';
 import 'package:aves/widgets/explorer/action_delegate.dart';
 import 'package:aves/widgets/explorer/crumb_line.dart';
 import 'package:aves/widgets/search/collection_search_page_route.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/scheduler.dart';
@@ -139,7 +139,6 @@ class _ExplorerAppBarState extends State<ExplorerAppBar> with WidgetsBindingObse
             null,
             ExplorerAction.stats,
             ExplorerAction.settings,
-            ExplorerAction.about,
             if (!kReleaseMode) ExplorerAction.debug,
           ].map<PopupMenuEntry<ExplorerAction>>((v) {
             if (v == null) return const PopupMenuDivider();

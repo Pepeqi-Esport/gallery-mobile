@@ -1,7 +1,7 @@
 import 'dart:ui';
 
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_utils/aves_utils.dart';
+import 'package:model/model.dart';
+import 'package:utils/utils.dart';
 
 class SettingsDefaults {
   // video

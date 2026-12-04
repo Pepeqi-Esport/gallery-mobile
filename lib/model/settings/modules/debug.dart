@@ -1,4 +1,4 @@
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 mixin DebugSettings on SettingsAccess {
   int get debugCatalogConcurrentTaskMax => getInt(SettingKeys.debugCatalogConcurrentTaskMaxKey) ?? 1;

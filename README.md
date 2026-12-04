@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deckerst/aves/develop/aves_logo.svg" alt='Aves logo' width="200" />
+<img src="https://raw.githubusercontent.com/deckerst/aves/develop/gallery_logo.svg" alt='Aves logo' width="200" />
 
 ## Aves
 

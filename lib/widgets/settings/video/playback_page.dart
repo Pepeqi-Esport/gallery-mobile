@@ -3,11 +3,11 @@ import 'package:aves/model/settings/settings.dart';
 import 'package:aves/theme/icons.dart';
 import 'package:aves/view/view.dart';
 import 'package:aves/widgets/about/app_ref.dart';
-import 'package:aves/widgets/aves_app.dart';
+import 'package:aves/widgets/gallery_app.dart';
 import 'package:aves/widgets/common/basic/scaffold.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/settings/common/tiles/single_selection.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 
 class const VideoPlaybackPage({super.key}) extends StatelessWidget {
@@ -71,7 +71,7 @@ class const VideoPlaybackPage({super.key}) extends StatelessWidget {
               tileTitle: (_) => l10n.settingsVideoEnableHardwareAcceleration,
               trailingBuilder: (context) => IconButton(
                 icon: const Icon(AIcons.help),
-                onPressed: () => AvesApp.launchUrl('${AppReference.avesFaq}#should-i-enable-hardware-acceleration-to-play-videos'),
+                onPressed: () => AvesApp.launchUrl('${AppReference.faq}#should-i-enable-hardware-acceleration-to-play-videos'),
                 tooltip: 'FAQ',
               ),
             ),

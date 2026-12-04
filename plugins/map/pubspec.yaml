@@ -1,4 +1,4 @@
-name: aves_map
+name: map
 version: 0.0.1
 publish_to: none
 
@@ -9,8 +9,8 @@ resolution: workspace
 dependencies:
   flutter:
     sdk: flutter
-  aves_ui:
-    path: ../aves_ui
+  ui:
+    path: ../ui
   collection:
   custom_rounded_rectangle_border:
   equatable:

@@ -3,7 +3,7 @@ import 'package:aves/model/filters/filters.dart';
 import 'package:aves/model/settings/defaults.dart';
 import 'package:aves/model/source/collection_source.dart';
 import 'package:aves/model/vaults/vaults.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 mixin HistorySettings on SettingsAccess {
   static const int recentFilterHistoryMax = 20;

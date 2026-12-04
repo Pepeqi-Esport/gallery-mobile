@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:aves_magnifier/src/controller/state.dart';
-import 'package:aves_magnifier/src/scale/scale_boundaries.dart';
-import 'package:aves_magnifier/src/scale/scale_level.dart';
-import 'package:aves_magnifier/src/scale/state.dart';
+import 'package:magnifier/src/controller/state.dart';
+import 'package:magnifier/src/scale/scale_boundaries.dart';
+import 'package:magnifier/src/scale/scale_level.dart';
+import 'package:magnifier/src/scale/state.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:leak_tracker/leak_tracker.dart';

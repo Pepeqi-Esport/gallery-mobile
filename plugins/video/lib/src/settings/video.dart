@@ -1,5 +1,5 @@
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_video/src/settings/defaults.dart';
+import 'package:model/model.dart';
+import 'package:video/src/settings/defaults.dart';
 
 mixin VideoSettings on SettingsAccess {
   VideoAutoPlayMode get videoAutoPlayMode => getEnumOrDefault(SettingKeys.videoAutoPlayModeKey, SettingsDefaults.videoAutoPlayMode, VideoAutoPlayMode.values);

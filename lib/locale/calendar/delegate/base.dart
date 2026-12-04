@@ -1,4 +1,4 @@
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:material_ui/material_ui.dart';
 
 abstract class const AvesCalendarDelegate<T extends DateTime>(final AvesLocale locale) extends CalendarDelegate<T> {

@@ -1,4 +1,4 @@
-package deckers.thibault.aves.utils.image
+package codenameryuu.gallery.utils.image
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -7,10 +7,10 @@ import android.os.Build
 import android.util.Log
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.resource.bitmap.TransformationUtils
-import deckers.thibault.aves.metadata.Metadata.getExifCode
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MemoryUtils
-import deckers.thibault.aves.utils.MimeTypes
+import codenameryuu.gallery.metadata.Metadata.getExifCode
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MemoryUtils
+import codenameryuu.gallery.utils.MimeTypes
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import java.io.ByteArrayOutputStream

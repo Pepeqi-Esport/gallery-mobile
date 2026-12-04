@@ -2,7 +2,7 @@ import 'package:aves/model/entry/entry.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/map/address_row.dart';
 import 'package:aves/widgets/map/date_row.dart';
-import 'package:aves_map/aves_map.dart';
+import 'package:map/map.dart';
 import 'package:material_ui/material_ui.dart';
 
 class MapInfoRow extends StatelessWidget {

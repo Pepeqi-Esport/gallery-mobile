@@ -18,7 +18,7 @@ import 'package:aves/widgets/viewer/overlay/top/details/position_title.dart';
 import 'package:aves/widgets/viewer/overlay/top/details/rating_tags.dart';
 import 'package:aves/widgets/viewer/overlay/top/details/shooting.dart';
 import 'package:aves/widgets/viewer/page_entry_builder.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

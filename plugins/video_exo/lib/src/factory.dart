@@ -1,6 +1,6 @@
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_video/aves_video.dart';
-import 'package:aves_video_exo/aves_video_exo.dart';
+import 'package:model/model.dart';
+import 'package:video/video.dart';
+import 'package:video_exo/video_exo.dart';
 
 class ExoVideoControllerFactory extends AvesVideoControllerFactory {
   @override

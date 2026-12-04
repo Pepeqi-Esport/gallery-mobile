@@ -1,6 +1,6 @@
-package deckers.thibault.aves.channel.calls
+package codenameryuu.gallery.channel.calls
 
-import deckers.thibault.aves.MainActivity
+import codenameryuu.gallery.MainActivity
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import kotlinx.coroutines.CoroutineScope

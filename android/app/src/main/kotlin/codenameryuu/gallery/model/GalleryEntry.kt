@@ -1,10 +1,10 @@
-package deckers.thibault.aves.model
+package codenameryuu.gallery.model
 
 import android.net.Uri
 import androidx.core.net.toUri
-import deckers.thibault.aves.utils.UriUtils.isFileScheme
+import codenameryuu.gallery.utils.UriUtils.isFileScheme
 
-class AvesEntry(map: FieldMap) {
+class GalleryEntry(map: FieldMap) {
     val uri: Uri = (map[EntryFields.URI] as String).toUri() // content or file URI
     val path = map[EntryFields.PATH] as String? // best effort to get local path
     val pageId = map[EntryFields.PAGE_ID] as Int? // null means the main entry
@@ -43,7 +43,7 @@ class AvesEntry(map: FieldMap) {
             return if (isRotated) height.toDouble() / width else width.toDouble() / height
         }
 
-    override fun toString(): String = "AvesEntry#${hashCode()}{uri=$uri path=$path pageId=$pageId mimeType=$mimeType width=$width height=$height rotationDegrees=$rotationDegrees isFlipped=$isFlipped sizeBytes=$sizeBytes trashed=$trashed trashPath=$trashPath}"
+    override fun toString(): String = "GalleryEntry#${hashCode()}{uri=$uri path=$path pageId=$pageId mimeType=$mimeType width=$width height=$height rotationDegrees=$rotationDegrees isFlipped=$isFlipped sizeBytes=$sizeBytes trashed=$trashed trashPath=$trashPath}"
 
     companion object {
         // convenience method

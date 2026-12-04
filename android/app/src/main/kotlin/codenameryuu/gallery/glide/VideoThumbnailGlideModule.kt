@@ -1,4 +1,4 @@
-package deckers.thibault.aves.glide
+package codenameryuu.gallery.glide
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -21,15 +21,15 @@ import com.bumptech.glide.load.model.ModelLoaderFactory
 import com.bumptech.glide.load.model.MultiModelLoaderFactory
 import com.bumptech.glide.module.LibraryGlideModule
 import com.bumptech.glide.signature.ObjectKey
-import deckers.thibault.aves.metadata.MediaMetadataRetrieverHelper.getSafeFloat
-import deckers.thibault.aves.metadata.MediaMetadataRetrieverHelper.getSafeInt
-import deckers.thibault.aves.metadata.MediaMetadataRetrieverHelper.getSafeLong
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.VideoThumbnailMethod
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MemoryUtils
-import deckers.thibault.aves.utils.image.BitmapUtils
+import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeFloat
+import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeInt
+import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeLong
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.VideoThumbnailMethod
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MemoryUtils
+import codenameryuu.gallery.utils.image.BitmapUtils
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

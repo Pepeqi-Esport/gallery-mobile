@@ -1,4 +1,4 @@
-package deckers.thibault.aves.utils
+package codenameryuu.gallery.utils
 
 import android.content.ContentResolver
 import android.content.ContentUris
@@ -7,8 +7,8 @@ import android.database.Cursor
 import android.net.Uri
 import android.provider.MediaStore
 import android.util.Log
-import deckers.thibault.aves.storage.MediaStoreUriHelper
-import deckers.thibault.aves.storage.StorageUtils
+import codenameryuu.gallery.storage.MediaStoreUriHelper
+import codenameryuu.gallery.storage.StorageUtils
 
 object ContextUtils {
     private val LOG_TAG = LogUtils.createTag<ContextUtils>()

@@ -10,7 +10,7 @@ plugins {
 }
 
 // Kotlin/Java source package (activities, etc.) — keep stable to avoid mass file moves.
-val packageName = "deckers.thibault.aves"
+val packageName = "codenameryuu.gallery"
 // Play Store / install identity — distinct from upstream Aves so updates do not overwrite this app.
 val applicationIdBase = "codenameryuu.gallery"
 
@@ -41,7 +41,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "deckers.thibault.aves"
+    namespace = "codenameryuu.gallery"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
@@ -136,10 +136,12 @@ android {
         }
 
         getByName("release") {
+            // Same default as a new Flutter project: debug signing until a release keystore exists.
             if (signingConfigs.names.contains("release")) {
                 signingConfig = signingConfigs.getByName("release")
             } else {
-                println("Skip release signing as it is not configured")
+                println("Release signing not configured; using debug signing")
+                signingConfig = signingConfigs.getByName("debug")
             }
             isMinifyEnabled = true
             isShrinkResources = true

@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata.metadataextractor
+package codenameryuu.gallery.metadata.metadataextractor
 
 import android.content.Context
 import android.net.Uri
@@ -26,16 +26,16 @@ import com.drew.metadata.file.FileTypeDirectory
 import com.drew.metadata.iptc.IptcReader
 import com.drew.metadata.png.PngDirectory
 import com.drew.metadata.xmp.XmpReader
-import deckers.thibault.aves.metadata.DngTags
-import deckers.thibault.aves.metadata.ExifTags
-import deckers.thibault.aves.metadata.Metadata
-import deckers.thibault.aves.metadata.metadataextractor.mpf.MpfReader
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MathUtils.round
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.MimeTypes.TIFF_EXTENSION_PATTERN
-import deckers.thibault.aves.utils.TimeZones
+import codenameryuu.gallery.metadata.DngTags
+import codenameryuu.gallery.metadata.ExifTags
+import codenameryuu.gallery.metadata.Metadata
+import codenameryuu.gallery.metadata.metadataextractor.mpf.MpfReader
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MathUtils.round
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.MimeTypes.TIFF_EXTENSION_PATTERN
+import codenameryuu.gallery.utils.TimeZones
 import java.io.BufferedInputStream
 import java.io.IOException
 import java.io.InputStream

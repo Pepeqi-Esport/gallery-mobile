@@ -2,7 +2,7 @@ import 'package:aves/theme/durations.dart';
 import 'package:aves/theme/styles.dart';
 import 'package:aves/theme/themes.dart';
 import 'package:aves/widgets/common/extensions/theme.dart';
-import 'package:aves/widgets/common/identity/aves_filter_chip.dart';
+import 'package:aves/widgets/common/identity/filter_chip.dart';
 import 'package:material_ui/material_ui.dart';
 
 class const SettingsTileLeading({

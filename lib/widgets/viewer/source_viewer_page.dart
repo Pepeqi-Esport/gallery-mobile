@@ -1,4 +1,4 @@
-import 'package:aves/widgets/common/aves_highlight.dart';
+import 'package:aves/widgets/common/highlight.dart';
 import 'package:aves/widgets/common/basic/scaffold.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:flutter_highlight/themes/darcula.dart';

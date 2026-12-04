@@ -1,4 +1,4 @@
-package deckers.thibault.aves.metadata.metadataextractor
+package codenameryuu.gallery.metadata.metadataextractor
 
 import com.drew.imaging.png.PngChunkType
 import com.drew.metadata.png.PngDirectory

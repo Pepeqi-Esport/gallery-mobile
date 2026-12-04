@@ -1,4 +1,4 @@
-package deckers.thibault.aves
+package codenameryuu.gallery
 
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
@@ -17,16 +17,16 @@ import android.widget.RemoteViews
 import androidx.core.graphics.createBitmap
 import androidx.core.net.toUri
 import app.loup.streams_channel.StreamsChannel
-import deckers.thibault.aves.channel.calls.DeviceHandler
-import deckers.thibault.aves.channel.calls.MediaFetchObjectHandler
-import deckers.thibault.aves.channel.calls.MediaStoreHandler
-import deckers.thibault.aves.channel.calls.StorageHandler
-import deckers.thibault.aves.channel.streams.darttoplatform.ImageByteStreamHandler
-import deckers.thibault.aves.channel.streams.darttoplatform.MediaStoreStreamHandler
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.utils.ContextUtils.devicePixelRatio
-import deckers.thibault.aves.utils.FlutterUtils
-import deckers.thibault.aves.utils.LogUtils
+import codenameryuu.gallery.channel.calls.DeviceHandler
+import codenameryuu.gallery.channel.calls.MediaFetchObjectHandler
+import codenameryuu.gallery.channel.calls.MediaStoreHandler
+import codenameryuu.gallery.channel.calls.StorageHandler
+import codenameryuu.gallery.channel.streams.darttoplatform.ImageByteStreamHandler
+import codenameryuu.gallery.channel.streams.darttoplatform.MediaStoreStreamHandler
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.utils.ContextUtils.devicePixelRatio
+import codenameryuu.gallery.utils.FlutterUtils
+import codenameryuu.gallery.utils.LogUtils
 import io.flutter.FlutterInjector
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.embedding.engine.dart.DartExecutor

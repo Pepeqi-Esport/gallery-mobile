@@ -1,4 +1,4 @@
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:aves/theme/text.dart';
 
 String formatDay(DateTime date, AvesLocale locale) {

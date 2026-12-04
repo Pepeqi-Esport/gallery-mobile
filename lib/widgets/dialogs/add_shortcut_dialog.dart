@@ -9,7 +9,7 @@ import 'package:aves/widgets/dialogs/pick_dialogs/item_pick_page.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'aves_dialog.dart';
+import 'app_dialog.dart';
 
 class AddShortcutDialog extends StatefulWidget {
   static const routeName = '/dialog/add_shortcut';

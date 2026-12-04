@@ -2,8 +2,8 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 
-class AvesScreenState {
-  final EventChannel _eventChannel = const EventChannel('deckers.thibault/aves_screen_state/events');
+class ScreenState {
+  final EventChannel _eventChannel = const EventChannel('deckers.thibault/screen_state/events');
   Stream<ScreenStateEvent>? _screenStateStream;
 
   Stream<ScreenStateEvent>? get screenStateStream {

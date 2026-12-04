@@ -1,4 +1,4 @@
-package deckers.thibault.aves.glide
+package codenameryuu.gallery.glide
 
 import android.content.Context
 import android.text.format.Formatter
@@ -20,15 +20,15 @@ import com.bumptech.glide.load.engine.cache.MemorySizeCalculator
 import com.bumptech.glide.load.resource.bitmap.ExifInterfaceImageHeaderParser
 import com.bumptech.glide.module.AppGlideModule
 import com.bumptech.glide.request.RequestOptions
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.VideoThumbnailMethod
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.MimeTypes.isVideo
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.VideoThumbnailMethod
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.MimeTypes.isVideo
 
 @GlideModule
-class AvesAppGlideModule : AppGlideModule() {
+class GalleryGlideModule : AppGlideModule() {
     override fun applyOptions(context: Context, builder: GlideBuilder) {
         // hide noisy warning (e.g. for images that can't be decoded)
         builder.setLogLevel(Log.ERROR)
@@ -79,7 +79,7 @@ class AvesAppGlideModule : AppGlideModule() {
     override fun isManifestParsingEnabled(): Boolean = false
 
     companion object {
-        private val LOG_TAG = LogUtils.createTag<AvesAppGlideModule>()
+        private val LOG_TAG = LogUtils.createTag<AppGlideModule>()
 
         // request a fresh image with the highest quality format
         val uncachedFullImageOptions = RequestOptions()

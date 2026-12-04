@@ -1,5 +1,5 @@
 import 'package:aves/model/settings/defaults.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 
 mixin CommonLayoutSettings on SettingsAccess {
   double getTileExtent(String routeName) => getDouble(SettingKeys.tileExtentPrefixKey + routeName) ?? 0;

@@ -1,7 +1,7 @@
 import 'package:aves/ref/unicode.dart';
 import 'package:aves/theme/icons.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:flutter/widgets.dart';
 
 extension ExtraEditorActionView on EditorAction {

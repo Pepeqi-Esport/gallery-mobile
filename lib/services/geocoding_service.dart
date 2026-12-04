@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:aves/locale/aves_locale.dart';
+import 'package:aves/locale/app_locale.dart';
 import 'package:aves/services/common/channel.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart';

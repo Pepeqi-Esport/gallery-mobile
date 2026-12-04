@@ -3,8 +3,8 @@ import 'dart:ui' as ui;
 
 import 'package:aves/services/common/services.dart';
 import 'package:aves/services/media/media_fetch_service.dart';
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_report/aves_report.dart';
+import 'package:model/model.dart';
+import 'package:report/report.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';

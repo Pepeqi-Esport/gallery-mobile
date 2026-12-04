@@ -1,4 +1,4 @@
-package deckers.thibault.aves.model
+package codenameryuu.gallery.model
 
 import java.io.File
 

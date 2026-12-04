@@ -40,7 +40,6 @@ class ChipSetActions {
     .selectAll,
     .selectNone,
     .settings,
-    .about,
     .debug,
   ];
 

@@ -1,19 +1,19 @@
-package deckers.thibault.aves.metadata.xmp
+package codenameryuu.gallery.metadata.xmp
 
 import android.util.Log
 import com.adobe.internal.xmp.XMPError
 import com.adobe.internal.xmp.XMPException
 import com.adobe.internal.xmp.XMPMeta
-import deckers.thibault.aves.metadata.xmp.XMP.countPropArrayItems
-import deckers.thibault.aves.metadata.xmp.XMP.doesPropExist
-import deckers.thibault.aves.metadata.xmp.XMP.doesPropPathExist
-import deckers.thibault.aves.metadata.xmp.XMP.getSafeInt
-import deckers.thibault.aves.metadata.xmp.XMP.getSafeLong
-import deckers.thibault.aves.metadata.xmp.XMP.getSafeString
-import deckers.thibault.aves.metadata.xmp.XMP.getSafeStructField
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes
+import codenameryuu.gallery.metadata.xmp.XMP.countPropArrayItems
+import codenameryuu.gallery.metadata.xmp.XMP.doesPropExist
+import codenameryuu.gallery.metadata.xmp.XMP.doesPropPathExist
+import codenameryuu.gallery.metadata.xmp.XMP.getSafeInt
+import codenameryuu.gallery.metadata.xmp.XMP.getSafeLong
+import codenameryuu.gallery.metadata.xmp.XMP.getSafeString
+import codenameryuu.gallery.metadata.xmp.XMP.getSafeStructField
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes
 
 object GoogleXMP {
     private val LOG_TAG = LogUtils.createTag<GoogleXMP>()

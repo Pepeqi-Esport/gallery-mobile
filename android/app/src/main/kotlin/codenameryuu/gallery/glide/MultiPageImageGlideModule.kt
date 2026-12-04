@@ -1,4 +1,4 @@
-package deckers.thibault.aves.glide
+package codenameryuu.gallery.glide
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -16,11 +16,11 @@ import com.bumptech.glide.load.model.ModelLoaderFactory
 import com.bumptech.glide.load.model.MultiModelLoaderFactory
 import com.bumptech.glide.module.LibraryGlideModule
 import com.bumptech.glide.signature.ObjectKey
-import deckers.thibault.aves.metadata.MultiPage
-import deckers.thibault.aves.metadata.MultiTrackMedia
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.MimeTypes.isIsoBMFFImage
+import codenameryuu.gallery.metadata.MultiPage
+import codenameryuu.gallery.metadata.MultiTrackMedia
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.MimeTypes.isIsoBMFFImage
 
 @GlideModule
 class MultiPageImageGlideModule : LibraryGlideModule() {

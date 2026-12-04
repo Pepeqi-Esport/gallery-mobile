@@ -1,9 +1,9 @@
-package deckers.thibault.aves.metadata.c2pa
+package codenameryuu.gallery.metadata.c2pa
 
 import android.os.Build
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
-import deckers.thibault.aves.utils.TimeUtils
+import codenameryuu.gallery.utils.TimeUtils
 import org.bouncycastle.asn1.x500.X500Name
 import org.bouncycastle.asn1.x509.BasicConstraints
 import org.bouncycastle.asn1.x509.ExtendedKeyUsage

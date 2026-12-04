@@ -1,4 +1,4 @@
-package deckers.thibault.aves.aves_screen_state
+package codenameryuu.gallery.screen_state
 
 import android.content.BroadcastReceiver
 import android.content.Context

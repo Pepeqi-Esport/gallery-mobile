@@ -1,4 +1,4 @@
-import 'package:aves_map/aves_map.dart';
+import 'package:map/map.dart';
 import 'package:flutter/widgets.dart';
 import 'package:latlong2/latlong.dart';
 

@@ -1,4 +1,4 @@
-package deckers.thibault.aves.model.provider
+package codenameryuu.gallery.model.provider
 
 import android.annotation.SuppressLint
 import android.app.Activity
@@ -11,22 +11,22 @@ import android.net.Uri
 import android.os.Build
 import android.provider.MediaStore
 import android.util.Log
-import deckers.thibault.aves.MainActivity
-import deckers.thibault.aves.MainActivity.Companion.SCOPED_STORAGE_PERMISSION_REQUEST
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.EntryFields
-import deckers.thibault.aves.model.FieldMap
-import deckers.thibault.aves.model.SourceEntry
-import deckers.thibault.aves.storage.MediaStoreUriHelper
-import deckers.thibault.aves.storage.PathSegments
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.storage.StorageUtils.ensureTrailingSeparator
-import deckers.thibault.aves.storage.StorageUtils.removeTrailingSeparator
-import deckers.thibault.aves.storage.apis.FilePermissions
-import deckers.thibault.aves.storage.apis.MediaStorePermissions
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes.isImage
-import deckers.thibault.aves.utils.MimeTypes.isVideo
+import codenameryuu.gallery.MainActivity
+import codenameryuu.gallery.MainActivity.Companion.SCOPED_STORAGE_PERMISSION_REQUEST
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.EntryFields
+import codenameryuu.gallery.model.FieldMap
+import codenameryuu.gallery.model.SourceEntry
+import codenameryuu.gallery.storage.MediaStoreUriHelper
+import codenameryuu.gallery.storage.PathSegments
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.storage.StorageUtils.ensureTrailingSeparator
+import codenameryuu.gallery.storage.StorageUtils.removeTrailingSeparator
+import codenameryuu.gallery.storage.apis.FilePermissions
+import codenameryuu.gallery.storage.apis.MediaStorePermissions
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes.isImage
+import codenameryuu.gallery.utils.MimeTypes.isVideo
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.suspendCancellableCoroutine
@@ -672,7 +672,7 @@ class MediaStoreImageProvider : ImageProvider() {
 
             * Using query URI = `content://media/0aea-a1a6/images/media/6083`
             throws:
-            "RecoverableSecurityException: deckers.thibault.aves.debug has no access to content://media/0aea-a1a6/images/media/6083"
+            "RecoverableSecurityException: codenameryuu.gallery.debug has no access to content://media/0aea-a1a6/images/media/6083"
             which can be handled without additional user interaction when the media management permission is granted
 
             returns whether to retry following recovery from a security exception

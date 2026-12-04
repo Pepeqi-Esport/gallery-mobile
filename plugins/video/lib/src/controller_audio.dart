@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_utils/aves_utils.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:model/model.dart';
+import 'package:utils/utils.dart';
+import 'package:video/video.dart';
 import 'package:flutter/foundation.dart';
 import 'package:leak_tracker/leak_tracker.dart';
 

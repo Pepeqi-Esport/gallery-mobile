@@ -9,8 +9,8 @@ import 'package:aves/widgets/viewer/overlay/bottom/video/ab_repeat.dart';
 import 'package:aves/widgets/viewer/overlay/bottom/video/controls.dart';
 import 'package:aves/widgets/viewer/overlay/bottom/video/progress_bar.dart';
 import 'package:aves/widgets/viewer/overlay/bottom/video/slow_motion_bar.dart';
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:model/model.dart';
+import 'package:video/video.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

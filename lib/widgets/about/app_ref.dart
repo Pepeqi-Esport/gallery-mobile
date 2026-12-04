@@ -4,12 +4,13 @@ import 'package:aves/theme/styles.dart';
 import 'package:aves/widgets/about/policy_page.dart';
 import 'package:aves/widgets/common/basic/link_chip.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/common/identity/aves_logo.dart';
+import 'package:aves/widgets/common/identity/logo.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AppReference extends StatelessWidget {
-  static const avesGithub = 'https://github.com/deckerst/aves';
-  static const avesFaq = '$avesGithub/wiki/FAQ';
+  /// Upstream docs still useful for FAQ / troubleshooting (this fork is Gallery).
+  static const docsBase = 'https://github.com/deckerst/aves';
+  static const faq = '$docsBase/wiki/FAQ';
 
   const new({super.key});
 
@@ -18,7 +19,7 @@ class AppReference extends StatelessWidget {
     return Center(
       child: Column(
         children: [
-          _buildAvesLine(context),
+          _buildAppLine(context),
           const SizedBox(height: 16),
           Wrap(
             alignment: .center,
@@ -31,7 +32,7 @@ class AppReference extends StatelessWidget {
     );
   }
 
-  Widget _buildAvesLine(BuildContext context) {
+  Widget _buildAppLine(BuildContext context) {
     final textScaler = MediaQuery.textScalerOf(context);
     final appName = context.l10n.appName;
     const fontSize = 20.0;
@@ -62,22 +63,6 @@ class AppReference extends StatelessWidget {
   static List<Widget> buildLinks(BuildContext context) {
     final l10n = context.l10n;
     return [
-      const LinkChip(
-        leading: Icon(
-          AIcons.github,
-          size: 24,
-        ),
-        text: 'GitHub',
-        urlString: AppReference.avesGithub,
-      ),
-      LinkChip(
-        leading: const Icon(
-          AIcons.legal,
-          size: 22,
-        ),
-        text: l10n.aboutLinkLicense,
-        urlString: '${AppReference.avesGithub}/blob/main/LICENSE',
-      ),
       LinkChip(
         leading: const Icon(
           AIcons.privacy,

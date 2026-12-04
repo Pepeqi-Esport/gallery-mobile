@@ -1,4 +1,4 @@
-import 'package:aves_map/src/overlay/tile.dart';
+import 'package:map/src/overlay/tile.dart';
 import 'package:flutter/painting.dart';
 import 'package:latlong2/latlong.dart';
 

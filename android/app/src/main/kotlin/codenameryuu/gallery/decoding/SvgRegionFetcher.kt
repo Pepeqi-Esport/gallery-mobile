@@ -1,4 +1,4 @@
-package deckers.thibault.aves.decoding
+package codenameryuu.gallery.decoding
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -12,14 +12,14 @@ import com.caverock.androidsvg.RenderOptions
 import com.caverock.androidsvg.SVG
 import com.caverock.androidsvg.SVGParseException
 import com.caverock.androidsvg.utils.SVGAndroidRenderer
-import deckers.thibault.aves.channel.streams.darttoplatform.ByteSink
-import deckers.thibault.aves.metadata.SVGParserBufferedInputStream
-import deckers.thibault.aves.metadata.SvgHelper.IMAGE_BASE64_SIZE_DANGER_THRESHOLD
-import deckers.thibault.aves.metadata.SvgHelper.normalizeSize
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.utils.MemoryUtils
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.image.BitmapUtils
+import codenameryuu.gallery.channel.streams.darttoplatform.ByteSink
+import codenameryuu.gallery.metadata.SVGParserBufferedInputStream
+import codenameryuu.gallery.metadata.SvgHelper.IMAGE_BASE64_SIZE_DANGER_THRESHOLD
+import codenameryuu.gallery.metadata.SvgHelper.normalizeSize
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.utils.MemoryUtils
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.image.BitmapUtils
 import java.io.ByteArrayInputStream
 import java.util.concurrent.locks.ReentrantLock
 import kotlin.concurrent.withLock

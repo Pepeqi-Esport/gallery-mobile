@@ -1,7 +1,7 @@
-import 'package:aves_model/aves_model.dart';
-import 'package:aves_video/aves_video.dart';
-import 'package:aves_video_mpv/aves_video_mpv.dart';
-import 'package:aves_video_mpv/src/controller_audio.dart';
+import 'package:model/model.dart';
+import 'package:video/video.dart';
+import 'package:video_mpv/video_mpv.dart';
+import 'package:video_mpv/src/controller_audio.dart';
 import 'package:media_kit/media_kit.dart';
 
 class MpvAudioControllerFactory extends AvesAudioControllerFactory {

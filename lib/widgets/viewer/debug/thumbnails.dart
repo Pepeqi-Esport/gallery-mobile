@@ -7,7 +7,7 @@ import 'package:aves/model/entry/extensions/props.dart';
 import 'package:aves/model/settings/settings.dart';
 import 'package:aves/services/android_debug_service.dart';
 import 'package:aves/widgets/common/basic/keep_alive.dart';
-import 'package:aves/widgets/common/identity/aves_expansion_tile.dart';
+import 'package:aves/widgets/common/identity/expansion_tile.dart';
 import 'package:aves/widgets/settings/language/locales.dart';
 import 'package:material_ui/material_ui.dart';
 

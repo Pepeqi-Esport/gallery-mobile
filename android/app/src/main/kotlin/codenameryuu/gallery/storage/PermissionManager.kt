@@ -1,10 +1,10 @@
-package deckers.thibault.aves.storage
+package codenameryuu.gallery.storage
 
 import android.content.Context
-import deckers.thibault.aves.storage.apis.FilePermissions
-import deckers.thibault.aves.storage.apis.MediaStorePermissions
-import deckers.thibault.aves.storage.apis.SafPermissions
-import deckers.thibault.aves.storage.apis.StorageApi
+import codenameryuu.gallery.storage.apis.FilePermissions
+import codenameryuu.gallery.storage.apis.MediaStorePermissions
+import codenameryuu.gallery.storage.apis.SafPermissions
+import codenameryuu.gallery.storage.apis.StorageApi
 import java.util.regex.Pattern
 
 object PermissionManager {

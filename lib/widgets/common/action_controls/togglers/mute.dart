@@ -4,8 +4,8 @@ import 'package:aves/theme/icons.dart';
 import 'package:aves/widgets/common/basic/popup/menu_row.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/common/identity/buttons/captioned_button.dart';
-import 'package:aves_utils/aves_utils.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:utils/utils.dart';
+import 'package:video/video.dart';
 import 'package:material_ui/material_ui.dart';
 
 class const MuteToggler({

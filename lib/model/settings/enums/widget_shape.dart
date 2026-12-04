@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:aves/model/entry/entry.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:model/model.dart';
 import 'package:flutter/painting.dart';
 
 extension ExtraWidgetShape on WidgetShape {

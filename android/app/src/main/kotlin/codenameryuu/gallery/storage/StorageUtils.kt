@@ -1,4 +1,4 @@
-package deckers.thibault.aves.storage
+package codenameryuu.gallery.storage
 
 import android.content.ContentResolver
 import android.content.Context
@@ -14,18 +14,18 @@ import android.text.TextUtils
 import android.util.Log
 import androidx.core.text.isDigitsOnly
 import com.commonsware.cwac.document.DocumentFileCompat
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.model.ContentProviderCrash
-import deckers.thibault.aves.model.FileDescriptorException
-import deckers.thibault.aves.model.OutputStreamException
-import deckers.thibault.aves.model.ReadOnlyFileSystemException
-import deckers.thibault.aves.storage.apis.FilePermissions
-import deckers.thibault.aves.storage.apis.MediaStorePermissions
-import deckers.thibault.aves.storage.apis.SafPermissions
-import deckers.thibault.aves.utils.FileUtils.copyFrom
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.UriUtils.isDataScheme
-import deckers.thibault.aves.utils.UriUtils.isFileScheme
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.model.ContentProviderCrash
+import codenameryuu.gallery.model.FileDescriptorException
+import codenameryuu.gallery.model.OutputStreamException
+import codenameryuu.gallery.model.ReadOnlyFileSystemException
+import codenameryuu.gallery.storage.apis.FilePermissions
+import codenameryuu.gallery.storage.apis.MediaStorePermissions
+import codenameryuu.gallery.storage.apis.SafPermissions
+import codenameryuu.gallery.utils.FileUtils.copyFrom
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.UriUtils.isDataScheme
+import codenameryuu.gallery.utils.UriUtils.isFileScheme
 import java.io.ByteArrayInputStream
 import java.io.File
 import java.io.FileInputStream

@@ -1,4 +1,4 @@
-package deckers.thibault.aves
+package codenameryuu.gallery
 
 object RouteNames {
     const val COLLECTION_PAGE = "/collection"

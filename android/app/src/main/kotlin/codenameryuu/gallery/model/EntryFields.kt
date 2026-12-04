@@ -1,4 +1,4 @@
-package deckers.thibault.aves.model
+package codenameryuu.gallery.model
 
 // entry fields exported and imported from/to the platform side
 // should match `EntryFields` on Dart side

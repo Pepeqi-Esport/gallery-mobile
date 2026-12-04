@@ -9,8 +9,8 @@ import 'package:aves/widgets/editor/image.dart';
 import 'package:aves/widgets/editor/transform/controller.dart';
 import 'package:aves/widgets/editor/transform/cropper.dart';
 import 'package:aves/widgets/viewer/overlay/top/minimap.dart';
-import 'package:aves_magnifier/aves_magnifier.dart';
-import 'package:aves_model/aves_model.dart';
+import 'package:magnifier/magnifier.dart';
+import 'package:model/model.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

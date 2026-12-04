@@ -3,7 +3,7 @@ import 'package:aves/services/intent_service.dart';
 import 'package:aves/theme/icons.dart';
 import 'package:aves/widgets/collection/filter_bar.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/common/identity/aves_list_subtitle.dart';
+import 'package:aves/widgets/common/identity/list_subtitle.dart';
 import 'package:material_ui/material_ui.dart';
 
 class const SettingsCollectionTile({

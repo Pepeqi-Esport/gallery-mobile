@@ -5,8 +5,8 @@ import 'package:aves/model/viewer/video_playback.dart';
 import 'package:aves/services/common/services.dart';
 import 'package:aves/theme/format.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
-import 'package:aves/widgets/dialogs/aves_confirmation_dialog.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:aves/widgets/dialogs/confirmation_dialog.dart';
+import 'package:video/video.dart';
 import 'package:material_ui/material_ui.dart';
 
 class DatabasePlaybackStateHandler extends PlaybackStateHandler {

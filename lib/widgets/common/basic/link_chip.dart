@@ -1,5 +1,5 @@
 import 'package:aves/theme/icons.dart';
-import 'package:aves/widgets/aves_app.dart';
+import 'package:aves/widgets/gallery_app.dart';
 import 'package:aves/widgets/common/basic/text/fading_line.dart';
 import 'package:material_ui/material_ui.dart';
 

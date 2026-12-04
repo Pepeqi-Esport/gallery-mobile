@@ -1,7 +1,7 @@
 import 'package:aves/theme/icons.dart';
 import 'package:aves/widgets/common/extensions/build_context.dart';
 import 'package:aves/widgets/common/identity/buttons/overlay_button.dart';
-import 'package:aves_video/aves_video.dart';
+import 'package:video/video.dart';
 import 'package:material_ui/material_ui.dart';
 
 class const VideoABRepeatOverlay({

@@ -1,9 +1,9 @@
-package deckers.thibault.aves
+package codenameryuu.gallery
 
 import android.appwidget.AppWidgetManager
 import android.content.Intent
 import android.os.Bundle
-import deckers.thibault.aves.model.FieldMap
+import codenameryuu.gallery.model.FieldMap
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 

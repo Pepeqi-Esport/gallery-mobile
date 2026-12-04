@@ -1,4 +1,4 @@
-package deckers.thibault.aves.aves_screen_state
+package codenameryuu.gallery.screen_state
 
 import android.content.Context
 import android.content.Intent
@@ -7,7 +7,7 @@ import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.plugin.common.EventChannel
 import io.flutter.plugin.common.EventChannel.EventSink
 
-class AvesScreenStatePlugin : FlutterPlugin, EventChannel.StreamHandler {
+class ScreenStatePlugin : FlutterPlugin, EventChannel.StreamHandler {
     private lateinit var eventChannel: EventChannel
     private var context: Context? = null
     private var screenReceiver: ScreenReceiver? = null
@@ -15,7 +15,7 @@ class AvesScreenStatePlugin : FlutterPlugin, EventChannel.StreamHandler {
     override fun onAttachedToEngine(flutterPluginBinding: FlutterPlugin.FlutterPluginBinding) {
         eventChannel = EventChannel(
             flutterPluginBinding.binaryMessenger,
-            "deckers.thibault/aves_screen_state/events"
+            "deckers.thibault/screen_state/events"
         )
         context = flutterPluginBinding.applicationContext
         eventChannel.setStreamHandler(this)

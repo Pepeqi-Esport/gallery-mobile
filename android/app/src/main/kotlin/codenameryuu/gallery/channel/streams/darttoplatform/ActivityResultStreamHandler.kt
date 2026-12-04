@@ -1,4 +1,4 @@
-package deckers.thibault.aves.channel.streams.darttoplatform
+package codenameryuu.gallery.channel.streams.darttoplatform
 
 import android.app.Activity
 import android.content.Intent
@@ -8,19 +8,19 @@ import android.os.Build
 import android.os.TransactionTooLargeException
 import android.util.Log
 import androidx.core.net.toUri
-import deckers.thibault.aves.MainActivity
-import deckers.thibault.aves.PendingStorageAccessResultHandler
-import deckers.thibault.aves.channel.calls.AppAdapterHandler
-import deckers.thibault.aves.channel.streams.BaseStreamHandler
-import deckers.thibault.aves.model.ContentAddress
-import deckers.thibault.aves.storage.MediaStoreUriHelper
-import deckers.thibault.aves.storage.StorageUtils
-import deckers.thibault.aves.storage.StorageUtils.ensureTrailingSeparator
-import deckers.thibault.aves.storage.apis.MediaStorePermissions
-import deckers.thibault.aves.storage.apis.SafPermissions
-import deckers.thibault.aves.utils.LogUtils
-import deckers.thibault.aves.utils.MimeTypes
-import deckers.thibault.aves.utils.anyCauseIs
+import codenameryuu.gallery.MainActivity
+import codenameryuu.gallery.PendingStorageAccessResultHandler
+import codenameryuu.gallery.channel.calls.AppAdapterHandler
+import codenameryuu.gallery.channel.streams.BaseStreamHandler
+import codenameryuu.gallery.model.ContentAddress
+import codenameryuu.gallery.storage.MediaStoreUriHelper
+import codenameryuu.gallery.storage.StorageUtils
+import codenameryuu.gallery.storage.StorageUtils.ensureTrailingSeparator
+import codenameryuu.gallery.storage.apis.MediaStorePermissions
+import codenameryuu.gallery.storage.apis.SafPermissions
+import codenameryuu.gallery.utils.LogUtils
+import codenameryuu.gallery.utils.MimeTypes
+import codenameryuu.gallery.utils.anyCauseIs
 import kotlinx.coroutines.launch
 
 // starting activity to get a result (e.g. storage access via native dialog)
