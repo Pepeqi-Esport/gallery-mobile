@@ -17,7 +17,7 @@ import com.bumptech.glide.request.FutureTarget
 import com.commonsware.cwac.document.DocumentFileCompat
 import codenameryuu.gallery.MainActivity
 import codenameryuu.gallery.MainActivity.Companion.SCOPED_STORAGE_PERMISSION_REQUEST
-import codenameryuu.gallery.glide.AppGlideModule
+import codenameryuu.gallery.glide.GalleryGlideModule
 import codenameryuu.gallery.metadata.ExifInterfaceHelper
 import codenameryuu.gallery.metadata.ExifInterfaceHelper.getSafeDateMillis
 import codenameryuu.gallery.metadata.MediaMetadataRetrieverHelper.getSafeInt
@@ -795,8 +795,8 @@ abstract class ImageProvider {
 
                 target = Glide.with(context.applicationContext)
                     .asBitmap()
-                    .apply(AppGlideModule.uncachedFullImageOptions)
-                    .load(AppGlideModule.getModel(context, contentAddress, sourceEntry.sizeBytes))
+                    .apply(GalleryGlideModule.uncachedFullImageOptions)
+                    .load(GalleryGlideModule.getModel(context, contentAddress, sourceEntry.sizeBytes))
                     .submit(targetWidthPx, targetHeightPx)
 
                 var bitmap = withContext(Dispatchers.IO) { target.get() }

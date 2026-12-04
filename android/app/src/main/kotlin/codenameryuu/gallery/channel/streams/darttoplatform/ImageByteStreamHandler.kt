@@ -8,7 +8,7 @@ import codenameryuu.gallery.decoding.RegionFetcher
 import codenameryuu.gallery.decoding.SvgRegionFetcher
 import codenameryuu.gallery.decoding.ThumbnailFetcher
 import codenameryuu.gallery.decoding.TiffRegionFetcher
-import codenameryuu.gallery.glide.AppGlideModule
+import codenameryuu.gallery.glide.GalleryGlideModule
 import codenameryuu.gallery.model.ContentAddress
 import codenameryuu.gallery.model.EntryFields
 import codenameryuu.gallery.model.VideoThumbnailMethod
@@ -124,8 +124,8 @@ class ImageByteStreamHandler(private val context: Context, private val arguments
 
         val target = Glide.with(context)
             .asBitmap()
-            .apply(AppGlideModule.uncachedFullImageOptions)
-            .load(AppGlideModule.getModel(context, contentAddress, sizeBytes))
+            .apply(GalleryGlideModule.uncachedFullImageOptions)
+            .load(GalleryGlideModule.getModel(context, contentAddress, sizeBytes))
             .submit()
         try {
             var bitmap = withContext(Dispatchers.IO) { target.get() }
@@ -155,8 +155,8 @@ class ImageByteStreamHandler(private val context: Context, private val arguments
         val mimeType = contentAddress.mimeType
         val target = Glide.with(context)
             .asBitmap()
-            .apply(AppGlideModule.uncachedFullImageOptions)
-            .load(AppGlideModule.getModel(context, contentAddress, sizeBytes, videoMethods = videoMethods))
+            .apply(GalleryGlideModule.uncachedFullImageOptions)
+            .load(GalleryGlideModule.getModel(context, contentAddress, sizeBytes, videoMethods = videoMethods))
             .submit()
         try {
             val bitmap = withContext(Dispatchers.IO) { target.get() }

@@ -12,7 +12,7 @@ import android.util.Log
 import androidx.core.graphics.createBitmap
 import com.bumptech.glide.Glide
 import codenameryuu.gallery.channel.streams.darttoplatform.ByteSink
-import codenameryuu.gallery.glide.AppGlideModule
+import codenameryuu.gallery.glide.GalleryGlideModule
 import codenameryuu.gallery.glide.MultiPageImage
 import codenameryuu.gallery.model.ContentAddress
 import codenameryuu.gallery.storage.StorageUtils
@@ -171,8 +171,8 @@ class RegionFetcher internal constructor(
 
         val target = Glide.with(context)
             .asBitmap()
-            .apply(AppGlideModule.uncachedFullImageOptions)
-            .load(AppGlideModule.getModel(context, contentAddress))
+            .apply(GalleryGlideModule.uncachedFullImageOptions)
+            .load(GalleryGlideModule.getModel(context, contentAddress))
             .submit()
 
         try {

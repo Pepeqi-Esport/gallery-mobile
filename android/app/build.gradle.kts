@@ -97,29 +97,8 @@ android {
         }
     }
 
-    flavorDimensions += "store"
-
-    productFlavors {
-        create("play") {
-            // Google Play
-            dimension = "store"
-        }
-
-        create("izzy") {
-            // IzzyOnDroid
-            // check offending libraries with `scanapk`
-            // cf https://android.izzysoft.de/articles/named/app-modules-2
-            dimension = "store"
-        }
-
-        create("libre") {
-            // F-Droid
-            // check offending libraries with `fdroidserver`
-            // cf https://f-droid.org/en/docs/Submitting_to_F-Droid_Quick_Start_Guide/
-            dimension = "store"
-            applicationIdSuffix = ".libre"
-        }
-    }
+    // Single variant (Google Play). Former play/izzy/libre product flavors removed
+    // so `flutter build apk --release` works without `--flavor`.
 
     buildFeatures {
         buildConfig = true

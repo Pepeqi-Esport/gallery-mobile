@@ -14,7 +14,7 @@ import com.bumptech.glide.load.engine.DiskCacheStrategy
 import com.bumptech.glide.request.RequestOptions
 import com.bumptech.glide.signature.ObjectKey
 import codenameryuu.gallery.channel.streams.darttoplatform.ByteSink
-import codenameryuu.gallery.glide.AppGlideModule
+import codenameryuu.gallery.glide.GalleryGlideModule
 import codenameryuu.gallery.glide.MultiPageImage
 import codenameryuu.gallery.model.ContentAddress
 import codenameryuu.gallery.model.VideoThumbnailMethod
@@ -170,7 +170,7 @@ class ThumbnailFetcher internal constructor(
         val target = Glide.with(context)
             .asBitmap()
             .apply(options)
-            .load(AppGlideModule.getModel(context, contentAddress, videoMethods = videoMethods))
+            .load(GalleryGlideModule.getModel(context, contentAddress, videoMethods = videoMethods))
             .submit(width, height)
 
         return try {

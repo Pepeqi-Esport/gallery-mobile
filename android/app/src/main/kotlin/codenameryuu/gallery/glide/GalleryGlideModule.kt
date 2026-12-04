@@ -79,7 +79,7 @@ class GalleryGlideModule : AppGlideModule() {
     override fun isManifestParsingEnabled(): Boolean = false
 
     companion object {
-        private val LOG_TAG = LogUtils.createTag<AppGlideModule>()
+        private val LOG_TAG = LogUtils.createTag<GalleryGlideModule>()
 
         // request a fresh image with the highest quality format
         val uncachedFullImageOptions = RequestOptions()

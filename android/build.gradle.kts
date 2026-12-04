@@ -1,5 +1,6 @@
 buildscript {
-    extra["aves_useCrashlytics"] = gradle.startParameter.taskNames.any { it.contains("play", ignoreCase = true) }
+    // Always on: app ships as the former Google Play variant only.
+    extra["aves_useCrashlytics"] = true
 
     println("Tasks=${gradle.startParameter.taskNames}")
     println("Extra=\n${extra.properties.entries.map { kv -> "  ${kv.key}=${kv.value}" }.sorted().joinToString("\n")}")

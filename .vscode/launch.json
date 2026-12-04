@@ -5,24 +5,16 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "gallery (main play)",
+            "name": "gallery",
             "request": "launch",
             "type": "dart",
-            "program": "lib/main_play.dart",
-            "args": [
-                "--flavor",
-                "play"
-            ]
+            "program": "lib/main.dart"
         },
         {
-            "name": "gallery (main play) [profile]",
+            "name": "gallery [profile]",
             "request": "launch",
             "type": "dart",
-            "program": "lib/main_play.dart",
-            "args": [
-                "--flavor",
-                "play"
-            ],
+            "program": "lib/main.dart",
             "flutterMode": "profile"
         }
     ]

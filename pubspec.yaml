@@ -33,7 +33,8 @@ workspace:
   - plugins/video_exo
   - plugins/video_mpv
 
-# use `scripts/apply_flavor_{flavor}.sh` to set the right dependencies for the flavor
+# Dependencies match the former Google Play flavor (Crashlytics + Google services).
+# Izzy/Libre pubspecs remain under flavors/ for reference only.
 dependencies:
   flutter:
     sdk: flutter
