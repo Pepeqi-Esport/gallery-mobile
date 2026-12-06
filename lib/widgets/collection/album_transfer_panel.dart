@@ -63,13 +63,20 @@ class _AlbumTransferHostState extends State<AlbumTransferHost> with SingleTicker
   /// Samsung Gallery-like narrow album rail (~1/4–1/3 of the screen).
   static const double _panelWidthFraction = .30;
   static const double _panelMaxWidth = 128;
-  static const double _edgeWidth = 28;
-  static const double _splitterWidth = 16;
   static const double _openThreshold = .35;
   static const double _minFlingVelocity = 365;
+  static const double _horizontalSlop = 20;
 
   late final AnimationController _controller;
   bool _dragging = false;
+
+  // Raw pointer tracking so sidebar swipe is not stolen by grid/scale recognizers.
+  int? _activePointer;
+  Offset? _pointerStart;
+  Offset? _lastPosition;
+  int _lastTimestampMicros = 0;
+  double _velocityPxPerSec = 0;
+  bool _panelGestureActive = false;
 
   @override
   void initState() {
@@ -136,6 +143,15 @@ class _AlbumTransferHostState extends State<AlbumTransferHost> with SingleTicker
     }
   }
 
+  void _resetPointerTracking() {
+    _activePointer = null;
+    _pointerStart = null;
+    _lastPosition = null;
+    _lastTimestampMicros = 0;
+    _velocityPxPerSec = 0;
+    _panelGestureActive = false;
+  }
+
   @override
   Widget build(BuildContext context) {
     if (!widget.enabled) return widget.child;
@@ -144,56 +160,46 @@ class _AlbumTransferHostState extends State<AlbumTransferHost> with SingleTicker
     final panelWidth = min(width * _panelWidthFraction, _panelMaxWidth);
     final isRtl = Directionality.of(context) == TextDirection.rtl;
     final textDirection = Directionality.of(context);
-    final startPadding = MediaQuery.paddingOf(context).left;
-
-    double signedDelta(DragUpdateDetails d) {
-      final delta = d.primaryDelta ?? 0;
-      return isRtl ? -delta : delta;
-    }
-
-    double signedVelocity(DragEndDetails d) {
-      final velocity = d.primaryVelocity ?? 0;
-      return isRtl ? -velocity : velocity;
-    }
+    // Keep app bar / filter chips from accidentally opening the rail.
+    final appBarExcludeBottom = MediaQuery.paddingOf(context).top + 112;
 
     return AlbumTransferActions(
       open: _open,
       close: _close,
       toggle: _toggle,
       child: AnimatedBuilder(
-      animation: _controller,
-      child: widget.child,
-      builder: (context, child) {
-        final t = _controller.value;
-        final revealed = panelWidth * t;
-        final showEdgeCatcher = t == 0 || _dragging;
+        animation: _controller,
+        child: widget.child,
+        builder: (context, child) {
+          final t = _controller.value;
+          final revealed = panelWidth * t;
 
-        return Stack(
-          fit: StackFit.expand,
-          children: [
-            // Push layout: album rail | photo grid (grid shrinks as rail opens).
-            Row(
-              textDirection: textDirection,
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                ClipRect(
-                  child: SizedBox(
-                    width: revealed,
-                    child: OverflowBox(
-                      alignment: AlignmentDirectional.centerStart,
-                      minWidth: panelWidth,
-                      maxWidth: panelWidth,
-                      child: SizedBox(
-                        width: panelWidth,
-                        child: IgnorePointer(
-                          ignoring: t == 0 && !_dragging,
-                          child: PrimaryScrollController.none(
-                            child: Material(
-                              elevation: 0,
-                              color: Theme.of(context).colorScheme.surface,
-                              child: AlbumTransferPanel(
-                                currentCollection: widget.currentCollection,
-                                onRequestClose: _close,
+          return Stack(
+            fit: StackFit.expand,
+            children: [
+              Row(
+                textDirection: textDirection,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  ClipRect(
+                    child: SizedBox(
+                      width: revealed,
+                      child: OverflowBox(
+                        alignment: AlignmentDirectional.centerStart,
+                        minWidth: panelWidth,
+                        maxWidth: panelWidth,
+                        child: SizedBox(
+                          width: panelWidth,
+                          child: IgnorePointer(
+                            ignoring: t == 0 && !_dragging,
+                            child: PrimaryScrollController.none(
+                              child: Material(
+                                elevation: 0,
+                                color: Theme.of(context).colorScheme.surface,
+                                child: AlbumTransferPanel(
+                                  currentCollection: widget.currentCollection,
+                                  onRequestClose: _close,
+                                ),
                               ),
                             ),
                           ),
@@ -201,46 +207,74 @@ class _AlbumTransferHostState extends State<AlbumTransferHost> with SingleTicker
                       ),
                     ),
                   ),
-                ),
-                Expanded(child: child!),
-              ],
-            ),
-            // Closed: swipe from screen edge to open.
-            if (showEdgeCatcher)
-              Positioned.directional(
-                textDirection: textDirection,
-                start: 0,
-                top: 0,
-                bottom: 0,
-                width: _edgeWidth + startPadding,
-                child: GestureDetector(
+                  Expanded(child: child!),
+                ],
+              ),
+              // Translucent: grid still receives taps/scrolls; we only claim clear horizontal swipes.
+              Positioned.fill(
+                child: Listener(
                   behavior: HitTestBehavior.translucent,
-                  onHorizontalDragStart: (_) => _onDragStart(),
-                  onHorizontalDragUpdate: (d) => _onDragUpdate(signedDelta(d), panelWidth),
-                  onHorizontalDragEnd: (d) => _onDragEnd(signedVelocity(d), panelWidth),
-                  onHorizontalDragCancel: _onDragCancel,
+                  onPointerDown: (e) {
+                    if (_activePointer != null) return;
+                    _activePointer = e.pointer;
+                    _pointerStart = e.position;
+                    _lastPosition = e.position;
+                    _lastTimestampMicros = e.timeStamp.inMicroseconds;
+                    _velocityPxPerSec = 0;
+                    _panelGestureActive = false;
+                  },
+                  onPointerMove: (e) {
+                    if (e.pointer != _activePointer || _pointerStart == null) return;
+
+                    final totalDx = e.position.dx - _pointerStart!.dx;
+                    final totalDy = e.position.dy - _pointerStart!.dy;
+                    final signedTotalDx = isRtl ? -totalDx : totalDx;
+
+                    final now = e.timeStamp.inMicroseconds;
+                    final dtSec = (now - _lastTimestampMicros) / 1e6;
+                    if (dtSec > 0 && _lastPosition != null) {
+                      final stepDx = e.position.dx - _lastPosition!.dx;
+                      _velocityPxPerSec = (isRtl ? -stepDx : stepDx) / dtSec;
+                    }
+                    _lastPosition = e.position;
+                    _lastTimestampMicros = now;
+
+                    if (!_panelGestureActive) {
+                      if (totalDx.abs() < _horizontalSlop && totalDy.abs() < _horizontalSlop) return;
+                      if (totalDx.abs() <= totalDy.abs() * 1.15) return;
+                      if (t == 0) {
+                        if (signedTotalDx <= 0) return;
+                        if (_pointerStart!.dy < appBarExcludeBottom) return;
+                      }
+                      _panelGestureActive = true;
+                      _onDragStart();
+                      _onDragUpdate(signedTotalDx, panelWidth);
+                      return;
+                    }
+
+                    final stepDx = isRtl ? -e.delta.dx : e.delta.dx;
+                    _onDragUpdate(stepDx, panelWidth);
+                  },
+                  onPointerUp: (e) {
+                    if (e.pointer != _activePointer) return;
+                    if (_panelGestureActive) {
+                      _onDragEnd(_velocityPxPerSec, panelWidth);
+                    }
+                    _resetPointerTracking();
+                  },
+                  onPointerCancel: (e) {
+                    if (e.pointer != _activePointer) return;
+                    if (_panelGestureActive) {
+                      _onDragCancel();
+                    }
+                    _resetPointerTracking();
+                  },
                 ),
               ),
-            // Open: drag the seam between rail and grid to resize/close.
-            if (t > 0)
-              Positioned.directional(
-                textDirection: textDirection,
-                start: max(0.0, revealed - _splitterWidth / 2),
-                top: 0,
-                bottom: 0,
-                width: _splitterWidth,
-                child: GestureDetector(
-                  behavior: HitTestBehavior.translucent,
-                  onHorizontalDragStart: (_) => _onDragStart(),
-                  onHorizontalDragUpdate: (d) => _onDragUpdate(signedDelta(d), panelWidth),
-                  onHorizontalDragEnd: (d) => _onDragEnd(signedVelocity(d), panelWidth),
-                  onHorizontalDragCancel: _onDragCancel,
-                ),
-              ),
-          ],
-        );
-      },
-    ),
+            ],
+          );
+        },
+      ),
     );
   }
 }

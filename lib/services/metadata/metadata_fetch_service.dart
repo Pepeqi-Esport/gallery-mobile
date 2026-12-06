@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:aves/convert/convert.dart';
 import 'package:aves/model/entry/entry.dart';
 import 'package:aves/model/entry/extensions/keys.dart';
@@ -109,10 +111,18 @@ class PlatformMetadataFetchService implements MetadataFetchService {
         // 'xmpTitle': XMP title (string)
         final result = await _channel.invokeMethod('getCatalogMetadata', <String, Object?>{
           ...entry.toPlatformContentAddress(),
-        }) as Map;
+        }).timeout(
+          const Duration(seconds: 20),
+          onTimeout: () {
+            debugPrint('getCatalogMetadata timed out for mime=${entry.mimeType} path=${entry.path} uri=${entry.uri}');
+            throw TimeoutException('getCatalogMetadata');
+          },
+        ) as Map;
         result[EntryFields.id] = entry.id;
         AvesEntry.normalizeMimeTypeFields(result);
         return result;
+      } on TimeoutException {
+        return null;
       } on PlatformException catch (e, stack) {
         await _processPlatformException(entry, e, stack);
       }

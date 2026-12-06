@@ -12,10 +12,13 @@ import 'package:aves/services/common/service_policy.dart';
 import 'package:aves/services/common/services.dart';
 import 'package:model/model.dart';
 import 'package:collection/collection.dart';
+import 'package:flutter/foundation.dart';
 
 mixin TagMixin on SourceBase {
   static const commitCountThreshold = 500;
   static const _stopCheckCountThreshold = 50;
+  /// Skip a single hung file so cataloguing cannot stall forever on one bad item.
+  static const _catalogTimeout = Duration(seconds: 25);
 
   List<String>? _sortedTags;
 
@@ -68,7 +71,16 @@ mixin TagMixin on SourceBase {
             if (controller.isStopping) return;
           }
 
-          await entry.catalog(background: true, force: force, persistSourceFields: true);
+          try {
+            await entry.catalog(background: true, force: force, persistSourceFields: true).timeout(_catalogTimeout);
+          } on TimeoutException {
+            debugPrint('Cataloguing timed out for id=${entry.id} mime=${entry.mimeType} path=${entry.path} uri=${entry.uri}');
+            // Persist empty catalog so the same file is not retried on every launch.
+            entry.catalogMetadata ??= CatalogMetadata(id: entry.id);
+          } catch (error, stack) {
+            debugPrint('Cataloguing failed for id=${entry.id} mime=${entry.mimeType} path=${entry.path}: $error\n$stack');
+            entry.catalogMetadata ??= CatalogMetadata(id: entry.id);
+          }
           if (entry.isCatalogued) {
             newMetadata.add(entry.catalogMetadata!);
             if (newMetadata.length >= commitCountThreshold) {

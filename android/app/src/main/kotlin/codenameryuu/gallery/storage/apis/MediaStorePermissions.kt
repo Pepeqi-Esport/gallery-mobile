@@ -142,10 +142,12 @@ object MediaStorePermissions : StoragePermissions {
         if (!canRequestBulkAccess()) return false
         if (StorageUtils.isInAvesAppStorage(context, dirPath)) return false
 
-        // items in app media storage directories can be edited or deleted via MediaStore,
-        // but moving them out yields an `IllegalArgumentException`:
-        // `Changing ownership from /storage/emulated/0/Android/media/{...} to {target directory} not allowed`
-        if (StorageUtils.isInAppMediaStorage(context, dirPath)) return false
+        // App media dirs (`Android/media/{package}/…`, e.g. WhatsApp) can be edited/deleted via
+        // MediaStore `createWriteRequest` (system sheet). Prefer that over SAF tree picking.
+        // Moving them out via MediaStore still fails with:
+        // `Changing ownership from …/Android/media/{…} to {target} not allowed`
+        // — `ImageProvider.moveSingle` skips MediaStore for those sources.
+        if (insertion && StorageUtils.isInAppMediaStorage(context, dirPath)) return false
 
         if (insertion) {
             val segments = PathSegments(context, dirPath)

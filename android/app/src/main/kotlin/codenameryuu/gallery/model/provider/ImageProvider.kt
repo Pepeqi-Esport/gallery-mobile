@@ -466,7 +466,10 @@ abstract class ImageProvider {
                     // when moving via the Media Store API, the primary directory of the target is constrained according to the content URI:
                     // - for `content://media/XXXX/images/media/`, allowed directories are [DCIM, Pictures]
                     // - for `content://media/XXXX/video/media/`, allowed directories are [DCIM, Movies, Pictures]
-                    if (MediaStorePermissions.canMoveToPath(context = context, mimeType = mimeType, targetDirPath = targetDirPath)) {
+                    // App-media sources (`Android/media/…`) cannot change ownership via MediaStore.
+                    if (!StorageUtils.isInAppMediaStorage(context, sourceDirPath) &&
+                        MediaStorePermissions.canMoveToPath(context = context, mimeType = mimeType, targetDirPath = targetDirPath)
+                    ) {
                         moveApi = StorageApi.MEDIA_STORE
                     }
                 }
