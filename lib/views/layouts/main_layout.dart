@@ -20,7 +20,6 @@ import 'package:gallery/app/models/source/media_store_source.dart';
 import 'package:gallery/config/ref/locale/usage.dart';
 import 'package:gallery/config/ref/mime_types.dart';
 import 'package:gallery/app/services/accessibility_service.dart';
-import 'package:gallery/app/services/app_update_service.dart';
 import 'package:gallery/config/env_config.dart';
 import 'package:gallery/app/services/common/services.dart';
 import 'package:gallery/config/theme/colors.dart';
@@ -214,7 +213,6 @@ class _GalleryAppState extends State<GalleryApp> with WidgetsBindingObserver {
     GalleryApp.lifecycleStateNotifier.value = WidgetsBinding.instance.lifecycleState ?? .detached;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       unawaited(EnvConfig.ensureLoaded());
-      unawaited(AppUpdateService.checkForUpdateOnStartup(navigatorKey));
     });
   }
 

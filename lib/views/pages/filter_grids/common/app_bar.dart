@@ -9,7 +9,6 @@ import 'package:gallery/app/models/selection.dart';
 import 'package:gallery/app/models/settings/enums/accessibility_animations.dart';
 import 'package:gallery/app/models/settings/settings.dart';
 import 'package:gallery/app/models/source/collection_source.dart';
-import 'package:gallery/app/services/app_update_service.dart';
 import 'package:gallery/config/theme/durations.dart';
 import 'package:gallery/app/helpers/view/view.dart';
 import 'package:gallery/views/layouts/main_layout.dart';
@@ -444,16 +443,6 @@ class _FilterGridAppBarState<T extends CollectionFilter, CSAD extends ChipSetAct
                 },
               ),
             ],
-            const PopupMenuDivider(),
-            PopupMenuItem<ChipSetAction>(
-              onTap: () {
-                unawaited(AppUpdateService.checkForUpdate(context, silent: false));
-              },
-              child: const MenuRow(
-                text: 'Check for update',
-                icon: Icon(Icons.system_update_outlined),
-              ),
-            ),
           ];
         },
         onSelected: (action) async {

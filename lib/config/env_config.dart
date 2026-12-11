@@ -1,8 +1,6 @@
 import 'package:flutter/services.dart';
 
 class EnvConfig {
-  static const String _defaultApiUpdateUrl = 'https://app-updater.fikrisabriansyah.my.id';
-  static const String _defaultApiUpdateCode = 'gallery_mobile';
   static const String _defaultGithubRepoUrl = 'https://github.com/Pepeqi-Esport/gallery-mobile';
 
   static final Map<String, String> _values = <String, String>{};
@@ -43,10 +41,6 @@ class EnvConfig {
     }
     return fallback;
   }
-
-  static String get apiUpdateUrl => _get('API_UPDATE_URL', _defaultApiUpdateUrl);
-
-  static String get apiUpdateCode => _get('API_UPDATE_CODE', _defaultApiUpdateCode);
 
   static String get githubRepoUrl => _get('GITHUB_REPO_URL', _defaultGithubRepoUrl);
 }
