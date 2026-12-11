@@ -10,13 +10,14 @@ class const GalleryScaffold({
   final Color? backgroundColor,
   final bool? resizeToAvoidBottomInset,
   final bool extendBody = false,
+  final bool safeAreaBottom = true,
 }) extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // prevent conflict between drawer drag gesture and Android navigation gestures
     final drawerEnableOpenDragGesture = MediaQuery.systemGestureInsetsOf(context).horizontal == 0;
 
-    return BackdropGroup(
+    Widget child = BackdropGroup(
       child: Scaffold(
         appBar: appBar,
         body: body,
@@ -29,5 +30,21 @@ class const GalleryScaffold({
         drawerEnableOpenDragGesture: drawerEnableOpenDragGesture,
       ),
     );
+
+    if (safeAreaBottom) {
+      final effectiveBackgroundColor = backgroundColor ?? Theme.of(context).scaffoldBackgroundColor;
+      child = ColoredBox(
+        color: effectiveBackgroundColor,
+        child: SafeArea(
+          top: false,
+          left: false,
+          right: false,
+          bottom: true,
+          child: child,
+        ),
+      );
+    }
+
+    return child;
   }
 }

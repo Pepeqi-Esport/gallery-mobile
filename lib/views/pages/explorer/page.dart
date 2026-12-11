@@ -17,7 +17,7 @@ import 'package:gallery/views/components/common/behaviour/pop/scope.dart';
 import 'package:gallery/views/components/common/behaviour/pop/tv_navigation.dart';
 import 'package:gallery/views/pages/explorer/body.dart';
 import 'package:gallery/views/pages/explorer/notifications.dart';
-import 'package:gallery/views/layouts/navigation/nav_bar/nav_bar.dart';
+import 'package:gallery/views/components/navigation/nav_bar/nav_bar.dart';
 import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:material_ui/material_ui.dart';

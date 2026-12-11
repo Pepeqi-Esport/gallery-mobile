@@ -3,7 +3,7 @@ import 'package:gallery/config/theme/icons.dart';
 import 'package:gallery/views/components/common/basic/scaffold.dart';
 import 'package:gallery/views/components/common/behaviour/intents.dart';
 import 'package:gallery/views/components/common/extensions/build_context.dart';
-import 'package:gallery/views/layouts/navigation/tv_rail.dart';
+import 'package:gallery/views/components/navigation/tv_rail.dart';
 import 'package:gallery/views/pages/viewer/info/metadata/dir_tiles/metadata.dart';
 import 'package:gallery/views/pages/viewer/info/metadata/model/metadata_dir.dart';
 import 'package:collection/collection.dart';

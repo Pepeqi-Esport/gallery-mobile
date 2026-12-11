@@ -10,7 +10,7 @@ import 'package:gallery/views/components/common/identity/filter_chip.dart';
 import 'package:gallery/views/components/common/identity/empty.dart';
 import 'package:gallery/views/pages/explorer/app_bar.dart';
 import 'package:gallery/views/pages/explorer/notifications.dart';
-import 'package:gallery/views/layouts/navigation/nav_bar/nav_bar.dart';
+import 'package:gallery/views/components/navigation/nav_bar/nav_bar.dart';
 import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart';

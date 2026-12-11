@@ -16,9 +16,6 @@ dependencies:
   utils:
     path: ../utils
   google_api_availability:
-  google_maps_flutter:
-  google_maps_flutter_android:
-  google_maps_flutter_platform_interface:
   latlong2:
   material_ui:
   provider:

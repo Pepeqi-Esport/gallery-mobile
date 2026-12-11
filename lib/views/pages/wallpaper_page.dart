@@ -40,7 +40,10 @@ class WallpaperPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final Widget bodyValue;
     if (entry != null) {
-      bodyValue = MultiProvider(providers: [ViewStateConductorProvider(), VideoConductorProvider(), MultiPageConductorProvider()], child: EntryEditor(entry: entry!));
+      bodyValue = MultiProvider(
+        providers: [ViewStateConductorProvider(), VideoConductorProvider(), MultiPageConductorProvider()],
+        child: EntryEditor(entry: entry!),
+      );
     } else {
       bodyValue = const SizedBox();
     }
@@ -208,7 +211,10 @@ class _EntryEditorState extends State<EntryEditor> with EntryViewControllerMixin
 
     final Widget? extraBottomOverlay;
     if (mainEntry.isMultiPage) {
-      extraBottomOverlay = PageEntryBuilder(multiPageController: multiPageController, builder: (pageEntry) => _buildExtraBottomOverlay(pageEntry: pageEntry) ?? const SizedBox());
+      extraBottomOverlay = PageEntryBuilder(
+        multiPageController: multiPageController,
+        builder: (pageEntry) => _buildExtraBottomOverlay(pageEntry: pageEntry) ?? const SizedBox(),
+      );
     } else {
       extraBottomOverlay = _buildExtraBottomOverlay();
     }

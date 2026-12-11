@@ -1,8 +1,6 @@
 import 'package:map/map.dart';
 import 'package:map/src/marker/arrow_painter.dart';
-import 'package:collection/collection.dart';
 import 'package:custom_rounded_rectangle_border/custom_rounded_rectangle_border.dart';
-import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -137,27 +135,7 @@ class const ImageMarker({
     );
   }
 
-  static const _crs = Epsg3857();
-
   static GeoEntry<T>? markerMatch<T>(LatLng position, double zoom, Set<GeoEntry<T>> markers) {
-    final pressOffset = _crs.latLngToOffset(position, zoom);
-
-    const double markerWidth = extent;
-    const double markerHeight = extent;
-
-    return markers.firstWhereOrNull((marker) {
-      final latitude = marker.latitude;
-      final longitude = marker.longitude;
-      if (latitude == null || longitude == null) return false;
-
-      final markerAnchorPoint = _crs.latLngToOffset(LatLng(latitude, longitude), zoom);
-      final bottom = markerAnchorPoint.dy;
-      final top = bottom - markerHeight;
-      final left = markerAnchorPoint.dx - markerWidth / 2;
-      final right = left + markerWidth;
-      final markerRect = Rect.fromLTRB(left, top, right, bottom);
-
-      return markerRect.contains(pressOffset);
-    });
+    return null;
   }
 }

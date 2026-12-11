@@ -12,7 +12,7 @@ import 'package:gallery/views/pages/collection/entry_set_action_delegate.dart';
 import 'package:gallery/views/components/common/extensions/build_context.dart';
 import 'package:gallery/views/components/common/thumbnail/image.dart';
 import 'package:gallery/views/components/dialogs/copy_move_dialog.dart';
-import 'package:gallery/views/layouts/navigation/drawer/tile.dart';
+import 'package:gallery/views/components/navigation/drawer/tile.dart';
 import 'package:flutter/foundation.dart';
 import 'package:model/model.dart';
 import 'package:collection/collection.dart';

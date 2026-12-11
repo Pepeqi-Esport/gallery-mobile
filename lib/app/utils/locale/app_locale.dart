@@ -1,17 +1,18 @@
 // ignore_for_file: non_constant_identifier_names
 import 'package:gallery/app/utils/locale/calendar/dateformat/base.dart';
 import 'package:gallery/app/utils/locale/calendar/dateformat/intl.dart';
-import 'package:gallery/app/utils/locale/calendar/dateformat/intl4x.dart';
-import 'package:gallery/app/utils/locale/calendar/delegate/hijri.dart';
-import 'package:gallery/app/utils/locale/calendar/delegate/persian.dart';
 import 'package:gallery/app/utils/locale/number.dart';
 import 'package:gallery/config/ref/locale/iso639_1.dart';
 import 'package:flutter/foundation.dart';
 import 'package:intl/intl.dart' as intl;
-import 'package:intl4x/calendar.dart' as date4x;
 import 'package:material_ui/material_ui.dart';
 
-typedef ACalendar = date4x.Calendar;
+enum ACalendar {
+  gregorian,
+  hijriTbla,
+  hijriUmalqura,
+  persian,
+}
 
 class GalleryLocale({
   required final String languageBcp47,
@@ -58,35 +59,11 @@ class GalleryLocale({
   // only use with `showDatePicker` / `DatePickerDialog`,
   // as delegates may rely on custom `DateTime` subclasses
   CalendarDelegate getDatePickerDelegate() {
-    switch (calendar) {
-      case .gregorian:
-        return const GregorianCalendarDelegate();
-      case .hijriTbla:
-        return HijriCalendarDelegate(this, .islamicTbla);
-      case .hijriUmalqura:
-        return HijriCalendarDelegate(this, .islamicUmalqura);
-      case .persian:
-        return PersianCalendarDelegate(this);
-      default:
-        throw UnimplementedError();
-    }
+    return const GregorianCalendarDelegate();
   }
 
   DateFormatDelegate _getDateFormatDelegate() {
-    switch (calendar) {
-      case .gregorian:
-        return IntlDateFormatDelegate(languageTag: languageBcp47);
-      case .hijriTbla:
-      case .hijriUmalqura:
-      case .persian:
-        return Intl4xDateFormatDelegate(
-          languageTag: languageBcp47,
-          calendar: calendar,
-          forceWesternArabicNumerals: forceWesternArabicNumerals,
-        );
-      default:
-        throw UnimplementedError();
-    }
+    return IntlDateFormatDelegate(languageTag: languageBcp47);
   }
 
   DateFormatter? _y;

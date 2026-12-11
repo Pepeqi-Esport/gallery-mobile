@@ -16,13 +16,13 @@ import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 class const MultiEntryScroller({
-    super.key,
-    required final CollectionLens collection,
-    required final ViewerController viewerController,
-    required final PageController pageController,
-    required final ValueChanged<int> onPageChanged,
-    required final void Function(GalleryEntry mainEntry, GalleryEntry? pageEntry) onViewDisposed,
-  }) extends StatefulWidget {
+  super.key,
+  required final CollectionLens collection,
+  required final ViewerController viewerController,
+  required final PageController pageController,
+  required final ValueChanged<int> onPageChanged,
+  required final void Function(GalleryEntry mainEntry, GalleryEntry? pageEntry) onViewDisposed,
+}) extends StatefulWidget {
   @override
   State<StatefulWidget> createState() => _MultiEntryScrollerState();
 }
@@ -63,7 +63,10 @@ class _MultiEntryScrollerState extends State<MultiEntryScroller> with AutomaticK
 
             final Widget child;
             if (mainEntry.isMultiPage) {
-              child = PageEntryBuilder(multiPageController: context.read<MultiPageConductor>().getController(mainEntry), builder: (pageEntry) => _buildViewer(mainEntry, pageEntry: pageEntry));
+              child = PageEntryBuilder(
+                multiPageController: context.read<MultiPageConductor>().getController(mainEntry),
+                builder: (pageEntry) => _buildViewer(mainEntry, pageEntry: pageEntry),
+              );
             } else {
               child = _buildViewer(mainEntry);
             }
@@ -166,7 +169,10 @@ class _SingleEntryScrollerState extends State<SingleEntryScroller> with Automati
 
     Widget child;
     if (mainEntry.isMultiPage) {
-      child = PageEntryBuilder(multiPageController: context.read<MultiPageConductor>().getController(mainEntry), builder: (pageEntry) => _buildViewer(pageEntry: pageEntry));
+      child = PageEntryBuilder(
+        multiPageController: context.read<MultiPageConductor>().getController(mainEntry),
+        builder: (pageEntry) => _buildViewer(pageEntry: pageEntry),
+      );
     } else {
       child = _buildViewer();
     }

@@ -48,7 +48,6 @@ enum EntrySetAction {
 class EntrySetActions {
   static const general = <EntrySetAction>[
     .changeLayout,
-    .select,
     .selectAll,
     .selectNone,
     .settings,
@@ -58,14 +57,7 @@ class EntrySetActions {
   // `null` items are converted to dividers
   static const pageBrowsing = <EntrySetAction?>[
     .searchCollection,
-    .toggleLayoutBar,
-    .toggleTitleSearch,
-    .addDynamicAlbum,
-    .addShortcut,
-    .setHome,
     null,
-    .map,
-    .slideshow,
     .stats,
     null,
     .rescan,
@@ -75,10 +67,6 @@ class EntrySetActions {
   // exclude bin related actions
   static const collectionEditorBrowsing = <EntrySetAction>[
     .searchCollection,
-    .toggleLayoutBar,
-    .toggleTitleSearch,
-    .map,
-    .slideshow,
     .stats,
     // only available as a quick action
     .selectAll,
@@ -94,8 +82,6 @@ class EntrySetActions {
     .rename,
     .toggleFavourite,
     null,
-    .map,
-    .slideshow,
     .stats,
     null,
     .rescan,
@@ -113,8 +99,6 @@ class EntrySetActions {
     .convert,
     .copyToClipboard,
     .exportGpx,
-    .map,
-    .slideshow,
     .stats,
     .selectAll,
     // editing actions are in their subsection

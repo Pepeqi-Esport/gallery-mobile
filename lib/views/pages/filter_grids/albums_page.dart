@@ -85,19 +85,28 @@ class AlbumListPage extends StatelessWidget {
                             return StreamBuilder<Set<CollectionFilter>?>(
                               // to update sections by tier
                               stream: covers.packageChangeStream,
-                              builder: (context, _) => FilterNavigationPage<AlbumBaseFilter, AlbumChipSetActionDelegate>(
-                                source: source,
-                                title: title,
-                                sortFactor: settings.albumSortFactor,
-                                showHeaders: settings.albumSectionFactor != ChipSectionFactor.none,
-                                actionDelegate: AlbumChipSetActionDelegate(gridItems),
-                                filterSections: groupToSections(context, source, gridItems),
-                                newFilters: source.getNewAlbumFilters(context),
-                                emptyBuilder: () => EmptyContent(
-                                  icon: AIcons.album,
-                                  text: context.l10n.albumEmpty,
-                                ),
-                              ),
+                              builder: (context, _) {
+                                final filterSections = groupToSections(context, source, gridItems);
+                                final bool showHeaders;
+                                if (settings.albumSectionFactor == ChipSectionFactor.none) {
+                                  showHeaders = false;
+                                } else {
+                                  showHeaders = filterSections.keys.any((key) => key.title.isNotEmpty);
+                                }
+                                return FilterNavigationPage<AlbumBaseFilter, AlbumChipSetActionDelegate>(
+                                  source: source,
+                                  title: title,
+                                  sortFactor: settings.albumSortFactor,
+                                  showHeaders: showHeaders,
+                                  actionDelegate: AlbumChipSetActionDelegate(gridItems),
+                                  filterSections: filterSections,
+                                  newFilters: source.getNewAlbumFilters(context),
+                                  emptyBuilder: () => EmptyContent(
+                                    icon: AIcons.album,
+                                    text: context.l10n.albumEmpty,
+                                  ),
+                                );
+                              },
                             );
                           },
                         ),
@@ -191,11 +200,10 @@ class AlbumListPage extends StatelessWidget {
     switch (settings.albumSectionFactor) {
       case .importance:
         final groupKey = ChipImportanceSectionKey.group(context);
-        final specialKey = ChipImportanceSectionKey.special(context);
         final appsKey = ChipImportanceSectionKey.apps(context);
         final vaultKey = ChipImportanceSectionKey.vault(context);
         final dynamicKey = ChipImportanceSectionKey.dynamic(context);
-        final regularKey = ChipImportanceSectionKey.regular(context, AIcons.album);
+        const regularKey = ChipSectionKey();
         sections = groupBy<FilterGridItem<AlbumBaseFilter>, ChipSectionKey>(unpinnedMapEntries, (kv) {
           final filter = kv.filter;
           switch (filter) {
@@ -205,24 +213,21 @@ class AlbumListPage extends StatelessWidget {
               return dynamicKey;
             case StoredAlbumFilter _:
               switch (covers.effectiveAlbumType(filter.album)) {
-                case .regular:
-                  return regularKey;
                 case .app:
                   return appsKey;
                 case .vault:
                   return vaultKey;
                 default:
-                  return specialKey;
+                  return regularKey;
               }
             default:
-              return specialKey;
+              return regularKey;
           }
         });
 
         sections = {
           // group ordering
           if (sections.containsKey(groupKey)) groupKey: sections[groupKey]!,
-          if (sections.containsKey(specialKey)) specialKey: sections[specialKey]!,
           if (sections.containsKey(appsKey)) appsKey: sections[appsKey]!,
           if (sections.containsKey(vaultKey)) vaultKey: sections[vaultKey]!,
           if (sections.containsKey(dynamicKey)) dynamicKey: sections[dynamicKey]!,

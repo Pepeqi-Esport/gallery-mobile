@@ -2,7 +2,7 @@ import 'package:gallery/config/app_mode.dart';
 import 'package:gallery/app/models/settings/settings.dart';
 import 'package:gallery/views/components/common/basic/scaffold.dart';
 import 'package:gallery/views/components/common/extensions/build_context.dart';
-import 'package:gallery/views/layouts/navigation/nav_bar/nav_bar.dart';
+import 'package:gallery/views/components/navigation/nav_bar/nav_bar.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 

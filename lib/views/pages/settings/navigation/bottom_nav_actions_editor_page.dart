@@ -12,7 +12,7 @@ import 'package:gallery/views/components/dialogs/pick_dialogs/album_pick_page.da
 import 'package:gallery/views/components/dialogs/pick_dialogs/tag_pick_page.dart';
 import 'package:gallery/views/pages/filter_grids/common/enums.dart';
 import 'package:gallery/views/pages/home/home_page.dart';
-import 'package:gallery/views/layouts/navigation/nav_item.dart';
+import 'package:gallery/views/components/navigation/nav_item.dart';
 import 'package:gallery/views/pages/settings/common/quick_actions/editor_page.dart';
 import 'package:gallery/views/pages/settings/navigation/drawer_editor_page.dart';
 import 'package:gallery/views/pages/settings/settings_page.dart';

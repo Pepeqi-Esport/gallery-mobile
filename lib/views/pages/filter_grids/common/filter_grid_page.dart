@@ -41,8 +41,8 @@ import 'package:gallery/views/pages/filter_grids/common/filter_tile.dart';
 import 'package:gallery/views/pages/filter_grids/common/list_details_theme.dart';
 import 'package:gallery/views/pages/filter_grids/common/section_keys.dart';
 import 'package:gallery/views/pages/filter_grids/common/section_layout.dart';
-import 'package:gallery/views/layouts/navigation/nav_bar/nav_bar.dart';
-import 'package:gallery/views/layouts/navigation/tv_rail.dart';
+import 'package:gallery/views/components/navigation/nav_bar/nav_bar.dart';
+import 'package:gallery/views/components/navigation/tv_rail.dart';
 import 'package:model/model.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
@@ -208,7 +208,7 @@ class _FilterGridState<T extends CollectionFilter> extends State<_FilterGrid<T>>
     if (settings.useTvLayout) {
       columnCountDefaultValue = 4;
     } else {
-      columnCountDefaultValue = 3;
+      columnCountDefaultValue = 2;
     }
     _tileExtentController ??= TileExtentController(
       settingsRouteKey: widget.settingsRouteKey ?? context.currentRouteName!,
@@ -216,7 +216,7 @@ class _FilterGridState<T extends CollectionFilter> extends State<_FilterGrid<T>>
       extentMin: 60,
       extentMax: 300,
       spacing: 8,
-      horizontalPadding: 2,
+      horizontalPadding: 12,
     );
     return GalleryPopScope(
       handlers: [

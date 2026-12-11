@@ -99,7 +99,7 @@ class TileExtentController({
     if (preferredExtent > 0) {
       targetExtent = preferredExtent;
     } else {
-      targetExtent = extentNotifier.value;
+      targetExtent = _defaultExtent;
     }
 
     final columnCount = _effectiveColumnCountForExtent(targetExtent);

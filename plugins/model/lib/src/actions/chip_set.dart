@@ -36,7 +36,6 @@ enum ChipSetAction {
 class ChipSetActions {
   static const general = <ChipSetAction>[
     .changeLayout,
-    .select,
     .selectAll,
     .selectNone,
     .settings,
@@ -46,10 +45,7 @@ class ChipSetActions {
   // `null` items are converted to dividers
   static const browsing = <ChipSetAction?>[
     .search,
-    .toggleTitleSearch,
     null,
-    .map,
-    .slideshow,
     .stats,
     null,
     .createAlbum,
@@ -69,8 +65,6 @@ class ChipSetActions {
     .group,
     null,
     .showCollection,
-    .map,
-    .slideshow,
     .stats,
     null,
     .configureVault,

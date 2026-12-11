@@ -49,22 +49,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.13.1"
-  barcode:
-    dependency: transitive
-    description:
-      name: barcode
-      sha256: "7b6729c37e3b7f34233e2318d866e8c48ddb46c1f7ad01ff7bb2a8de1da2b9f4"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.2.9"
-  bidi:
-    dependency: transitive
-    description:
-      name: bidi
-      sha256: "77f475165e94b261745cf1032c751e2032b8ed92ccb2bf5716036db79320637d"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.0.13"
   boolean_selector:
     dependency: transitive
     description:
@@ -183,14 +167,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.8"
-  csslib:
-    dependency: transitive
-    description:
-      name: csslib
-      sha256: "09bad715f418841f976c77db72d5398dc1253c21fb9c0c7f0b0b985860b2d58e"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.0.2"
   csv:
     dependency: "direct main"
     description:
@@ -215,22 +191,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.3.0"
-  dart_earcut:
-    dependency: transitive
-    description:
-      name: dart_earcut
-      sha256: e485001bfc05dcbc437d7bfb666316182e3522d4c3f9668048e004d0eb2ce43b
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.2.0"
-  dart_polylabel2:
-    dependency: transitive
-    description:
-      name: dart_polylabel2
-      sha256: "7eeab15ce72894e4bdba6a8765712231fc81be0bd95247de4ad9966abc57adc6"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.0.0"
   dbus:
     dependency: transitive
     description:
@@ -255,13 +215,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "8.1.0"
-  dlna_dart:
-    dependency: "direct main"
-    description:
-      path: "plugins/dlna_dart"
-      relative: true
-    source: path
-    version: "0.1.1"
   dynamic_color:
     dependency: "direct main"
     description:
@@ -286,14 +239,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.1"
-  executor_lib:
-    dependency: transitive
-    description:
-      name: executor_lib
-      sha256: "95ddf2957d9942d9702855b38dd49677f0ee6a8b77d7b16c0e509c7669d17386"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.2"
   expansion_tile_card:
     dependency: "direct main"
     description:
@@ -404,27 +349,11 @@ packages:
       relative: true
     source: path
     version: "6.0.0"
-  fluster:
-    dependency: "direct main"
-    description:
-      name: fluster
-      sha256: "3807f5d088b7798f0416b8578498046338af98bb4fb922a70e2810b8293963f6"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.2.0"
   flutter:
     dependency: "direct main"
     description: flutter
     source: sdk
     version: "0.0.0"
-  flutter_cube:
-    dependency: transitive
-    description:
-      name: flutter_cube
-      sha256: "71cf679a251166eb97f86751c56582b09abdbf859485fbf60524948813914c3b"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.1.1"
   flutter_displaymode:
     dependency: "direct main"
     description:
@@ -446,13 +375,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.7.0"
-  flutter_hijri_rrule:
-    dependency: "direct main"
-    description:
-      path: "plugins/flutter_hijri_rrule"
-      relative: true
-    source: path
-    version: "1.0.2"
   flutter_lints:
     dependency: "direct dev"
     description:
@@ -466,21 +388,6 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
-  flutter_localizations_plus:
-    dependency: "direct main"
-    description:
-      path: "plugins/flutter_localizations_plus"
-      relative: true
-    source: path
-    version: "0.0.1"
-  flutter_map:
-    dependency: "direct main"
-    description:
-      name: flutter_map
-      sha256: "9bbe5472f66ae648d2ca2efbce97fcaa04e71261fabd3e062f26728222d7f767"
-      url: "https://pub.dev"
-    source: hosted
-    version: "8.3.2"
   flutter_markdown_plus:
     dependency: "direct main"
     description:
@@ -575,54 +482,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.0"
-  google_maps:
-    dependency: transitive
-    description:
-      name: google_maps
-      sha256: "6811afff50dc410b860622ac89df125f5be1eada3ad69197e4c24dd18f2ef0e0"
-      url: "https://pub.dev"
-    source: hosted
-    version: "8.3.0"
-  google_maps_flutter:
-    dependency: transitive
-    description:
-      name: google_maps_flutter
-      sha256: fc084ddabc22645bebbe9df51baeec4949e5d14fc37492dce80501863425a82e
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.19.0"
-  google_maps_flutter_android:
-    dependency: transitive
-    description:
-      name: google_maps_flutter_android
-      sha256: "9247f703b646e85c72213007853908ad473eb85dac73747f5dc9d370b8250b5c"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.21.0"
-  google_maps_flutter_ios:
-    dependency: transitive
-    description:
-      name: google_maps_flutter_ios
-      sha256: fdfef49c2cb79fb74ca982ba47aa4eeff9847007073a753cd77f74908241ef4e
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.18.7"
-  google_maps_flutter_platform_interface:
-    dependency: transitive
-    description:
-      name: google_maps_flutter_platform_interface
-      sha256: "90939f1e1c18e93b7ef0475f9b310ddb31c385a8ad0bdcaef8d4527984937f6f"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.18.0"
-  google_maps_flutter_web:
-    dependency: transitive
-    description:
-      name: google_maps_flutter_web
-      sha256: "65911541b63c3ac7ae46c62a0bddaf130bb9e85b478d4650b0e69468ab6af7d6"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.6.5"
   gpx:
     dependency: "direct main"
     description:
@@ -647,14 +506,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.0"
-  html:
-    dependency: transitive
-    description:
-      name: html
-      sha256: "43b67b8f43321ab066817dfac5619596c98bb1b61624e77203bb4351785f9699"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.15.7"
   http:
     dependency: "direct main"
     description:
@@ -679,22 +530,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.1.2"
-  icu4x:
-    dependency: transitive
-    description:
-      name: icu4x
-      sha256: f674621a4b299f7747d9fbf347e9e1a19ff4af8d86d859944bfe9d87e258302b
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.3.2"
-  idb_shim:
-    dependency: transitive
-    description:
-      name: idb_shim
-      sha256: "507d8f3154fa4e41165941c5aa8509c6bf155bb30f76ba25a00d1e7ba1dd64c9"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.11.3"
   image:
     dependency: transitive
     description:
@@ -711,14 +546,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.20.3"
-  intl4x:
-    dependency: "direct main"
-    description:
-      name: intl4x
-      sha256: "8d6c5c5cda94d23ffade4fa716551512e46c79a3c92dd1983a94309749574bdd"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.0.1"
   io:
     dependency: transitive
     description:
@@ -735,14 +562,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.2.1"
-  jni_flutter:
-    dependency: transitive
-    description:
-      name: jni_flutter
-      sha256: "586594ad345b403bda8a794b0b8a9e34298238b86c2a7d7f15160b092fe9ef3d"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.0"
   jni_util:
     dependency: transitive
     description:
@@ -751,13 +570,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.0"
-  kurd_localization:
-    dependency: transitive
-    description:
-      path: "plugins/kurd_localization"
-      relative: true
-    source: path
-    version: "1.0.2"
   latlong2:
     dependency: "direct main"
     description:
@@ -941,21 +753,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.0"
-  motion_sensors:
-    dependency: transitive
-    description:
-      path: "plugins/motion_sensors"
-      relative: true
-    source: path
-    version: "0.1.0"
-  native_toolchain_c:
-    dependency: transitive
-    description:
-      name: native_toolchain_c
-      sha256: "120b6fc66acd8a5ddeaeb1e59b78836bb3ec9919bd9d9dfb1e2401985710c2c0"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.19.6"
   nested:
     dependency: transitive
     description:
@@ -1035,13 +832,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.1.0"
-  panorama:
-    dependency: "direct main"
-    description:
-      path: "plugins/panorama"
-      relative: true
-    source: path
-    version: "0.4.1"
   path:
     dependency: "direct main"
     description:
@@ -1050,38 +840,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.9.1"
-  path_parsing:
-    dependency: transitive
-    description:
-      name: path_parsing
-      sha256: "883402936929eac138ee0a45da5b0f2c80f89913e6dc3bf77eb65b84b409c6ca"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.0"
-  path_provider:
-    dependency: transitive
-    description:
-      name: path_provider
-      sha256: a7f4874f987173da295a61c181b8ee71dab59b332a486b391babf26a1b884825
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.1.6"
-  path_provider_android:
-    dependency: transitive
-    description:
-      name: path_provider_android
-      sha256: "69cbd515a62b94d32a7944f086b2f82b4ac40a1d45bebfc00813a430ab2dabcd"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.3.1"
-  path_provider_foundation:
-    dependency: transitive
-    description:
-      name: path_provider_foundation
-      sha256: "2a376b7d6392d80cd3705782d2caa734ca4727776db0b6ec36ef3f1855197699"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.6.0"
   path_provider_linux:
     dependency: transitive
     description:
@@ -1114,22 +872,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.0"
-  pdf:
-    dependency: "direct main"
-    description:
-      name: pdf
-      sha256: "6e40827f370d196e97c6611724d923a3d86c431ce8e2ce1e59edd03a67a1a6e6"
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.13.1"
-  pdf_widget_wrapper:
-    dependency: transitive
-    description:
-      name: pdf_widget_wrapper
-      sha256: c930860d987213a3d58c7ec3b7ecf8085c3897f773e8dc23da9cae60a5d6d0f5
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.0.4"
   percent_indicator:
     dependency: "direct main"
     description:
@@ -1233,14 +975,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.5.4"
-  printing:
-    dependency: "direct main"
-    description:
-      name: printing
-      sha256: "0f72f29f2e08b8453b7a45b6c7781eb792b1da3468bf0910be0eb3b1d6781f49"
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.15.1"
   process:
     dependency: transitive
     description:
@@ -1257,14 +991,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.0"
-  protobuf:
-    dependency: transitive
-    description:
-      name: protobuf
-      sha256: "68645b24e0716782e58948f8467fd42a880f255096a821f9e7d0ec625b00c84d"
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.1.0"
   provider:
     dependency: "direct main"
     description:
@@ -1281,14 +1007,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.1"
-  qr:
-    dependency: transitive
-    description:
-      name: qr
-      sha256: "2c0189dca64a3ab08dda7acd7911c89af2374f08eb4eaded3e8ef4609f3b9c8b"
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.0.3"
   record_use:
     dependency: transitive
     description:
@@ -1305,14 +1023,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.7"
-  sanitize_html:
-    dependency: transitive
-    description:
-      name: sanitize_html
-      sha256: "60257e2b8fd8b13b7c755065c2639a6c800031bb5bd3e30a007fc6739c77b2e1"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.2.0"
   screen_brightness:
     dependency: "direct main"
     description:
@@ -1369,22 +1079,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.2"
-  sembast:
-    dependency: transitive
-    description:
-      name: sembast
-      sha256: "4f71f8c95105918fa207065429c913f38d0fb05fec9f3a745bbf4c113f5d482b"
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.10.1"
-  shamsi_date:
-    dependency: "direct main"
-    description:
-      name: shamsi_date
-      sha256: "0383fddc9bce91e9e08de0c909faf93c3ab3a0e532abd271fb0dcf5d0617487b"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.1"
   shared_preferences:
     dependency: "direct main"
     description:
@@ -1574,14 +1268,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.4"
-  stream_transform:
-    dependency: transitive
-    description:
-      name: stream_transform
-      sha256: a00e5f18bffc764f923e7dec1038527f7fe7a1791361a7117f0358193f13d53a
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.1.2"
   streams_channel:
     dependency: "direct main"
     description:
@@ -1645,14 +1331,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.6.20"
-  timezone:
-    dependency: transitive
-    description:
-      name: timezone
-      sha256: "9f4e5a1a0e4fef7dd3424842c0575db01bfb7a11730e8d55753fcd5c5c98767b"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.11.2"
   typed_data:
     dependency: transitive
     description:
@@ -1757,14 +1435,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.6.0"
-  vector_map_tiles:
-    dependency: "direct main"
-    description:
-      name: vector_map_tiles
-      sha256: "42dce00e0f69352663f4c9c78fe5cc900704f6dd46019640ebda0d84cc14ce68"
-      url: "https://pub.dev"
-    source: hosted
-    version: "9.0.0-beta.13"
   vector_math:
     dependency: "direct main"
     description:
@@ -1773,22 +1443,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.4.4"
-  vector_tile:
-    dependency: transitive
-    description:
-      name: vector_tile
-      sha256: "7ae290246e3a8734422672dbe791d3f7b8ab631734489fc6d405f1cc2080e38c"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.0.1"
-  vector_tile_renderer:
-    dependency: "direct main"
-    description:
-      name: vector_tile_renderer
-      sha256: "982ae5d8f0ab285463a4cd62e711c8f9a36b9b3112b5a471ae8d4f4838f31537"
-      url: "https://pub.dev"
-    source: hosted
-    version: "6.1.0"
   vm_service:
     dependency: transitive
     description:

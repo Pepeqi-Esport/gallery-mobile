@@ -36,7 +36,6 @@ import 'package:gallery/views/pages/map/map_page.dart';
 import 'package:map/map.dart';
 import 'package:model/model.dart';
 import 'package:collection/collection.dart';
-import 'package:flutter_map/flutter_map.dart';
 import 'package:gpx/gpx.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:material_ui/material_ui.dart';
@@ -69,7 +68,6 @@ class _EditEntryLocationDialogState extends State<EditEntryLocationDialog> with 
   late ANumberParser coordinateParser;
 
   static const _coordinatePattern = '0.000000';
-  static const _gpxProjection = SphericalMercator();
   static const _minDurationToGpxPoint = Duration(hours: 1);
 
   @override
@@ -467,13 +465,10 @@ class _EditEntryLocationDialogState extends State<EditEntryLocationDialog> with 
             final secondsToEnd = getDurationToPoint(entry, to).inSeconds;
             final t = (secondsFromStart.toDouble()) / (secondsFromStart + secondsToEnd);
 
-            final fromXY = _gpxProjection.projectXY(LatLng(from.lat!, from.lon!));
-            final toXY = _gpxProjection.projectXY(LatLng(to.lat!, to.lon!));
-            final entryXY = (
-              lerpDouble(fromXY.$1, toXY.$1, t)!,
-              lerpDouble(fromXY.$2, toXY.$2, t)!,
+            _gpxMap[entry] = LatLng(
+              lerpDouble(from.lat!, to.lat!, t)!,
+              lerpDouble(from.lon!, to.lon!, t)!,
             );
-            _gpxMap[entry] = _gpxProjection.unprojectXY(entryXY.$1, entryXY.$2);
           }
           entryIndex++;
         }

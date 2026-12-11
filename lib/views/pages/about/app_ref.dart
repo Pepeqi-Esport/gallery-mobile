@@ -1,4 +1,5 @@
 import 'package:gallery/app/models/device.dart';
+import 'package:gallery/config/env_config.dart';
 import 'package:gallery/config/theme/icons.dart';
 import 'package:gallery/config/theme/styles.dart';
 import 'package:gallery/views/pages/about/policy_page.dart';
@@ -8,9 +9,8 @@ import 'package:gallery/views/components/common/identity/logo.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AppReference extends StatelessWidget {
-  /// Upstream docs still useful for FAQ / troubleshooting (this fork is Gallery).
-  static const docsBase = 'https://github.com/deckerst/aves';
-  static const faq = '$docsBase/wiki/FAQ';
+  static String get docsBase => EnvConfig.githubRepoUrl;
+  static String get faq => '$docsBase/wiki/FAQ';
 
   const new({super.key});
 

@@ -4,7 +4,6 @@ import 'dart:ui';
 import 'package:map/src/geo_utils.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 
 @immutable
@@ -14,18 +13,12 @@ class const ZoomedBounds({
   required final double zoom,
   required final double rotation,
 }) extends Equatable {
-  // returns [southwestLng, southwestLat, northeastLng, northeastLat], as expected by Fluster
+  // returns [southwestLng, southwestLat, northeastLng, northeastLat]
   List<double> get boundingBox => [sw.longitude, sw.latitude, ne.longitude, ne.latitude];
-
-  // Map services (Google Maps, OpenStreetMap) use the spherical Mercator projection (EPSG 3857).
-  static const _crs = Epsg3857();
 
   // The projected center appears visually in the middle of the bounds.
   LatLng get projectedCenter {
-    final swPoint = _crs.latLngToOffset(sw, zoom);
-    final nePoint = _crs.latLngToOffset(ne, zoom);
-    // assume no padding around bounds
-    return _crs.offsetToLatLng((swPoint + nePoint) / 2, zoom);
+    return LatLng((sw.latitude + ne.latitude) / 2, (sw.longitude + ne.longitude) / 2);
   }
 
   @override
@@ -86,15 +79,10 @@ class const ZoomedBounds({
   bool contains(LatLng location) => GeoUtils.contains(sw, ne, location);
 
   Size toDisplaySize() {
-    final swPoint = _crs.latLngToOffset(sw, zoom);
-    final nePoint = _crs.latLngToOffset(ne, zoom);
-    return Size((swPoint.dx - nePoint.dx).abs(), (swPoint.dy - nePoint.dy).abs());
+    return Size.zero;
   }
 
   Offset offset(LatLng location) {
-    final swPoint = _crs.latLngToOffset(sw, zoom);
-    final nePoint = _crs.latLngToOffset(ne, zoom);
-    final point = _crs.latLngToOffset(location, zoom);
-    return Offset(point.dx - swPoint.dx, point.dy - nePoint.dy);
+    return Offset.zero;
   }
 }

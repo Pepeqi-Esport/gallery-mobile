@@ -2,7 +2,7 @@ name: gallery
 description: Gallery — a visual media gallery and metadata explorer app.
 publish_to: none
 
-version: 1.15.13+187
+version: 1.0.0+1
 
 environment:
   flutter: 3.50.1
@@ -64,8 +64,6 @@ dependencies:
   csv: ^8.0.0
   custom_rounded_rectangle_border: ^0.3.0
   device_info_plus: ^13.3.0
-  dlna_dart:
-    path: plugins/dlna_dart
   dynamic_color: ^2.1.0
   equatable: ^3.0.0
   event_bus: ^2.0.1
@@ -74,14 +72,8 @@ dependencies:
   flex_color_picker: ^4.0.0
   floating:
     path: plugins/floating
-  fluster: ^1.2.0
   flutter_displaymode: ^0.7.0
   flutter_highlight: ^0.7.0
-  flutter_hijri_rrule:
-    path: plugins/flutter_hijri_rrule
-  flutter_localizations_plus:
-    path: plugins/flutter_localizations_plus
-  flutter_map: ^8.3.2
   flutter_markdown_plus: ^1.0.12
   flutter_staggered_animations:
     path: plugins/flutter_staggered_animations
@@ -90,7 +82,6 @@ dependencies:
   highlight: ^0.7.0
   http: ^1.6.0
   intl: ^0.20.3
-  intl4x: ^1.0.1
   latlong2: ^0.10.1
   leak_tracker: ^11.0.2
   local_auth: ^3.0.2
@@ -102,20 +93,15 @@ dependencies:
   overlay_support:
     path: plugins/overlay_support
   package_info_plus: ^10.2.2
-  panorama:
-    path: plugins/panorama
   path: ^1.9.1
   pattern_lock: ^2.0.0
-  pdf: ^3.13.1
   percent_indicator:
     path: plugins/percent_indicator
   permission_handler: ^13.0.2
   pin_code_fields: ^10.1.2
-  printing: ^5.15.1
   proj4dart: ^3.0.0
   provider: ^6.1.5+1
   screen_brightness: ^2.1.12
-  shamsi_date: ^1.1.1
   shared_preferences: ^2.5.6
   shelf: ^1.4.3
   smooth_page_indicator: ^3.0.0
@@ -124,14 +110,10 @@ dependencies:
   streams_channel:
     path: plugins/streams_channel
   synchronized: ^3.6.1+1
-  url_launcher: ^6.3.3 # `vector_map_tiles` v10.0.0-beta API is unclear to provide sprites
-
-  vector_map_tiles: ^9.0.0-beta
+  url_launcher: ^6.3.3
   vector_math: ^2.4.4
-  vector_tile_renderer: ^6.1.0
   volume_controller: ^3.7.1
   xml: ^7.1.0
-
 
 dependency_overrides:
   media_kit_video:
@@ -146,9 +128,9 @@ dev_dependencies:
   shared_preferences_platform_interface: ^2.4.2
   test: ^1.32.0
 
-
 flutter:
   assets:
+  - .env
   - assets/
   - assets/images/flags/
   - assets/images/logo/

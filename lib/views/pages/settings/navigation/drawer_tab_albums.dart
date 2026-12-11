@@ -6,7 +6,7 @@ import 'package:gallery/views/components/common/extensions/build_context.dart';
 import 'package:gallery/views/components/common/identity/buttons/outlined_button.dart';
 import 'package:gallery/views/components/dialogs/pick_dialogs/album_pick_page.dart';
 import 'package:gallery/views/pages/filter_grids/common/enums.dart';
-import 'package:gallery/views/layouts/navigation/drawer/tile.dart';
+import 'package:gallery/views/components/navigation/drawer/tile.dart';
 import 'package:gallery/views/pages/settings/navigation/drawer_editor_banner.dart';
 import 'package:material_ui/material_ui.dart';
 

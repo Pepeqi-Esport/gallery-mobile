@@ -49,7 +49,6 @@ extension ExtraCalendarView on ACalendar {
       .hijriTbla => l10n.calendarHijriTabular,
       .hijriUmalqura => l10n.calendarHijriUmalqura,
       .persian => l10n.calendarPersian,
-      _ => name,
     };
   }
 }

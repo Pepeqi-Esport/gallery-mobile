@@ -48,7 +48,7 @@ import 'package:gallery/views/components/common/thumbnail/decorated.dart';
 import 'package:gallery/views/components/common/thumbnail/image.dart';
 import 'package:gallery/views/components/common/thumbnail/notifications.dart';
 import 'package:gallery/views/components/common/tile_extent_controller.dart';
-import 'package:gallery/views/layouts/navigation/nav_bar/nav_bar.dart';
+import 'package:gallery/views/components/navigation/nav_bar/nav_bar.dart';
 import 'package:gallery/views/pages/viewer/entry_viewer_page.dart';
 import 'package:model/model.dart';
 import 'package:collection/collection.dart';

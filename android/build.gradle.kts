@@ -19,7 +19,7 @@ plugins {
     alias(libs.plugins.reproducible.builds)
 }
 
-val javaCompilerArgs = listOf("-Xlint:unchecked", "-Xlint:deprecation")
+val javaCompilerArgs = listOf("-Xlint:unchecked", "-Xlint:deprecation", "-Xlint:-options")
 allprojects {
     apply(plugin = "org.gradlex.reproducible-builds")
 

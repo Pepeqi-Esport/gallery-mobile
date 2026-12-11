@@ -78,7 +78,7 @@ class const BugReportContent({super.key}) extends StatefulWidget {
 
 class _BugReportContentState extends State<BugReportContent> with FeedbackMixin {
   late Future<String> _infoLoader;
-  static const bugReportUrl = '${AppReference.docsBase}/issues/new?labels=type%3Abug&template=bug_report.yml';
+  static String get bugReportUrl => '${AppReference.docsBase}/issues/new?labels=type%3Abug&template=bug_report.yml';
 
   @override
   void initState() {

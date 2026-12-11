@@ -1,31 +1,25 @@
-import 'package:fluster/fluster.dart';
 import 'package:flutter/foundation.dart';
 
-class GeoEntry<T> extends Clusterable {
+class GeoEntry<T> {
   T? entry;
+  final double? latitude;
+  final double? longitude;
+  final bool? isCluster;
+  final int? clusterId;
+  final int? pointsSize;
+  final String? markerId;
+  final String? childMarkerId;
 
   new({
     this.entry,
-    super.latitude,
-    super.longitude,
-    super.isCluster = false,
-    super.clusterId,
-    super.pointsSize,
-    super.markerId,
-    super.childMarkerId,
+    this.latitude,
+    this.longitude,
+    this.isCluster = false,
+    this.clusterId,
+    this.pointsSize,
+    this.markerId,
+    this.childMarkerId,
   });
-
-  factory createCluster(BaseCluster cluster, double longitude, double latitude) {
-    return GeoEntry(
-      latitude: latitude,
-      longitude: longitude,
-      isCluster: cluster.isCluster,
-      clusterId: cluster.id,
-      pointsSize: cluster.pointsSize,
-      markerId: cluster.id.toString(),
-      childMarkerId: cluster.childMarkerId,
-    );
-  }
 
   @override
   String toString() => '$runtimeType#${shortHash(this)}{isCluster=$isCluster, lat=$latitude, lng=$longitude, clusterId=$clusterId, pointsSize=$pointsSize, markerId=$markerId, childMarkerId=$childMarkerId}';

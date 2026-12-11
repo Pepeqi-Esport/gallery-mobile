@@ -221,10 +221,7 @@ dependencies {
     implementation(libs.androidx.security.crypto)
     implementation(libs.androidx.work.runtime)
 
-    implementation(libs.bouncycastle.bcpg)
-    implementation(libs.bouncycastle.bcpkix)
     implementation(libs.commonsware.cwac)
-    implementation(libs.contentauth.c2pa)
     implementation(libs.metadata.extractor)
     implementation(libs.glide)
     implementation(libs.google.material)

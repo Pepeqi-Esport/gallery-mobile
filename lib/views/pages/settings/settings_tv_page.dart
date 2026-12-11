@@ -3,7 +3,7 @@ import 'package:gallery/views/components/common/basic/scaffold.dart';
 import 'package:gallery/views/components/common/behaviour/pop/scope.dart';
 import 'package:gallery/views/components/common/behaviour/pop/tv_navigation.dart';
 import 'package:gallery/views/components/common/extensions/build_context.dart';
-import 'package:gallery/views/layouts/navigation/tv_rail.dart';
+import 'package:gallery/views/components/navigation/tv_rail.dart';
 import 'package:gallery/views/pages/settings/settings_definition.dart';
 import 'package:gallery/views/pages/settings/settings_page.dart';
 import 'package:material_ui/material_ui.dart';

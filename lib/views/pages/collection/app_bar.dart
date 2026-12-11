@@ -13,6 +13,7 @@ import 'package:gallery/app/models/settings/enums/accessibility_animations.dart'
 import 'package:gallery/app/models/settings/settings.dart';
 import 'package:gallery/app/models/source/collection_lens.dart';
 import 'package:gallery/app/models/source/collection_source.dart';
+import 'package:gallery/app/services/app_update_service.dart';
 import 'package:gallery/config/theme/durations.dart';
 import 'package:gallery/config/theme/icons.dart';
 import 'package:gallery/app/helpers/view/view.dart';
@@ -261,12 +262,6 @@ class _CollectionAppBarState extends State<CollectionAppBar> with RouteAware, Si
                                   onRemove: onFilterTap,
                                 ),
                               ),
-                            if (layoutBarEnabled) const LayoutBar(),
-                            if (queryEnabled)
-                              EntryQueryBar(
-                                queryNotifier: context.select<Query, ValueNotifier<String>>((query) => query.queryNotifier),
-                                focusNode: _queryBarFocusNode,
-                              ),
                           ],
                         ),
                         transitionKey: isSelecting,
@@ -283,10 +278,10 @@ class _CollectionAppBarState extends State<CollectionAppBar> with RouteAware, Si
   }
 
   // `read` context because it can be called outside of Widget `build`
-  static bool _showLayoutBar(BuildContext context) => context.read<Settings>().showCollectionLayoutBar;
+  static bool _showLayoutBar(BuildContext context) => false;
 
   // `read` context because it can be called outside of Widget `build`
-  static bool _showQueryLine(BuildContext context) => context.read<Query?>()?.enabled ?? false;
+  static bool _showQueryLine(BuildContext context) => false;
 
   double _getAppBarContentHeight(BuildContext context) {
     final textScaler = MediaQuery.textScalerOf(context);
@@ -573,6 +568,16 @@ class _CollectionAppBarState extends State<CollectionAppBar> with RouteAware, Si
               const PopupMenuDivider(),
               ...contextualMenuItems,
             ],
+            const PopupMenuDivider(),
+            PopupMenuItem<EntrySetAction>(
+              onTap: () {
+                unawaited(AppUpdateService.checkForUpdate(context, silent: false));
+              },
+              child: const MenuRow(
+                text: 'Check for update',
+                icon: Icon(Icons.system_update_outlined),
+              ),
+            ),
           ];
         },
         onSelected: (action) async {

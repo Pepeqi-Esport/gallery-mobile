@@ -20,6 +20,8 @@ import 'package:gallery/app/models/source/media_store_source.dart';
 import 'package:gallery/config/ref/locale/usage.dart';
 import 'package:gallery/config/ref/mime_types.dart';
 import 'package:gallery/app/services/accessibility_service.dart';
+import 'package:gallery/app/services/app_update_service.dart';
+import 'package:gallery/config/env_config.dart';
 import 'package:gallery/app/services/common/services.dart';
 import 'package:gallery/config/theme/colors.dart';
 import 'package:gallery/config/theme/icons.dart';
@@ -41,8 +43,8 @@ import 'package:gallery/app/providers/media_query_data_provider.dart';
 import 'package:gallery/app/providers/viewer_entry_provider.dart';
 import 'package:gallery/views/components/dialogs/entry_editors/edit_location_dialog.dart';
 import 'package:gallery/views/pages/home/home_page.dart';
-import 'package:gallery/views/layouts/navigation/tv_page_transitions.dart';
-import 'package:gallery/views/layouts/navigation/tv_rail.dart';
+import 'package:gallery/views/components/navigation/tv_page_transitions.dart';
+import 'package:gallery/views/components/navigation/tv_rail.dart';
 import 'package:gallery/views/pages/settings/app_export/items.dart';
 import 'package:gallery/views/pages/settings/language/locales.dart';
 import 'package:gallery/views/pages/settings/settings_action_delegate.dart';
@@ -53,7 +55,6 @@ import 'package:dynamic_color/dynamic_color.dart';
 import 'package:event_bus/event_bus.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_localizations_plus/flutter_localizations_plus.dart';
 import 'package:intl/intl.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:material_ui/material_ui.dart';
@@ -139,12 +140,7 @@ class const GalleryApp({
     // prevents the canvas from drawing behind the nav bar on Android <10 (API <29),
     // so the nav bar is opaque, even when requesting `SystemUiMode.edgeToEdge` from Flutter
     // or setting `android:windowTranslucentNavigation` in Android themes.
-    final Color navBarColor;
-    if (device.supportEdgeToEdgeUIMode) {
-      navBarColor = Colors.transparent;
-    } else {
-      navBarColor = backgroundColor;
-    }
+    final navBarColor = backgroundColor;
 
     // on Android >=15 (API >=35), opaque nav-bar colors are ignored in edge-to-edge;
     // a contrast scrim (often white/light) appears unless contrast enforcement is off.
@@ -152,7 +148,6 @@ class const GalleryApp({
       systemNavigationBarColor: navBarColor,
       systemNavigationBarDividerColor: navBarColor,
       systemNavigationBarIconBrightness: barBrightness,
-      // keep transparent so the app theme (dark/light) shows through under the system nav bar
       systemNavigationBarContrastEnforced: false,
       statusBarColor: statusBarColor,
       statusBarBrightness: barBrightness,
@@ -217,6 +212,10 @@ class _GalleryAppState extends State<GalleryApp> with WidgetsBindingObserver {
     debugPrint('start listening to app lifecycle');
     WidgetsBinding.instance.addObserver(this);
     GalleryApp.lifecycleStateNotifier.value = WidgetsBinding.instance.lifecycleState ?? .detached;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      unawaited(EnvConfig.ensureLoaded());
+      unawaited(AppUpdateService.checkForUpdateOnStartup(navigatorKey));
+    });
   }
 
   @override
@@ -347,10 +346,6 @@ class _GalleryAppState extends State<GalleryApp> with WidgetsBindingObserver {
                                 themeMode: themeBrightness.appThemeMode,
                                 locale: settingsLocale,
                                 localizationsDelegates: const [
-                                  // order matters for resolution of sublocales (e.g. `en_Shaw` before `en`)
-                                  ...LocalizationsEnShaw.delegates,
-                                  ...LocalizationsKmr.delegates,
-                                  ...LocalizationsNn.delegates,
                                   ...AppLocalizations.localizationsDelegates,
                                   ...GlobalMaterialLocalizations.delegates,
                                 ],

@@ -9,7 +9,7 @@ import 'package:gallery/views/pages/explorer/page.dart';
 import 'package:gallery/views/pages/filter_grids/albums_page.dart';
 import 'package:gallery/views/pages/filter_grids/countries_page.dart';
 import 'package:gallery/views/pages/filter_grids/tags_page.dart';
-import 'package:gallery/views/layouts/navigation/nav_item.dart';
+import 'package:gallery/views/components/navigation/nav_item.dart';
 import 'package:model/model.dart';
 
 class SettingsDefaults {
