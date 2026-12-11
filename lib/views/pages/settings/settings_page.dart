@@ -5,6 +5,7 @@ import 'package:gallery/views/pages/settings/accessibility/accessibility.dart';
 import 'package:gallery/views/pages/settings/display/display.dart';
 import 'package:gallery/views/pages/settings/language/language.dart';
 import 'package:gallery/views/pages/settings/navigation/navigation.dart';
+import 'package:gallery/views/pages/settings/permissions/app_permissions.dart';
 import 'package:gallery/views/pages/settings/privacy/privacy.dart';
 import 'package:gallery/views/pages/settings/settings_definition.dart';
 import 'package:gallery/views/pages/settings/settings_mobile_page.dart';
@@ -26,6 +27,7 @@ class SettingsPage extends StatelessWidget {
     ViewerSection(),
     VideoSection(),
     PrivacySection(),
+    AppPermissionsSection(),
     AccessibilitySection(),
     DisplaySection(),
     LanguageSection(),

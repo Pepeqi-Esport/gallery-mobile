@@ -857,6 +857,19 @@ class AppLocalizations {
   String get panoramaEnableSensorControl => _raw('panoramaEnableSensorControl');
   String get panoramaDisableSensorControl => _raw('panoramaDisableSensorControl');
   String get sourceViewerPageTitle => _raw('sourceViewerPageTitle');
+  String get settingsAppPermissionsSectionTitle => _raw('settingsAppPermissionsSectionTitle');
+  String get settingsPermissionGranted => _raw('settingsPermissionGranted');
+  String get settingsPermissionDenied => _raw('settingsPermissionDenied');
+  String get settingsPermissionManageFilesTitle => _raw('settingsPermissionManageFilesTitle');
+  String get settingsPermissionManageFilesSubtitle => _raw('settingsPermissionManageFilesSubtitle');
+  String get settingsPermissionManageMediaTitle => _raw('settingsPermissionManageMediaTitle');
+  String get settingsPermissionManageMediaSubtitle => _raw('settingsPermissionManageMediaSubtitle');
+  String get settingsPermissionMediaAccessTitle => _raw('settingsPermissionMediaAccessTitle');
+  String get settingsPermissionMediaAccessSubtitle => _raw('settingsPermissionMediaAccessSubtitle');
+  String get settingsPermissionMediaLocationTitle => _raw('settingsPermissionMediaLocationTitle');
+  String get settingsPermissionMediaLocationSubtitle => _raw('settingsPermissionMediaLocationSubtitle');
+  String get settingsPermissionNotificationsTitle => _raw('settingsPermissionNotificationsTitle');
+  String get settingsPermissionNotificationsSubtitle => _raw('settingsPermissionNotificationsSubtitle');
 }
 
 class AppLocalizationsEn extends AppLocalizations {

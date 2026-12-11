@@ -749,5 +749,18 @@
   "tagPlaceholderPlace": "Place",
   "panoramaEnableSensorControl": "Enable sensor control",
   "panoramaDisableSensorControl": "Disable sensor control",
-  "sourceViewerPageTitle": "Source"
+  "sourceViewerPageTitle": "Source",
+  "settingsAppPermissionsSectionTitle": "App permissions",
+  "settingsPermissionGranted": "Granted",
+  "settingsPermissionDenied": "Not granted",
+  "settingsPermissionManageFilesTitle": "Manage all files",
+  "settingsPermissionManageFilesSubtitle": "Access and manage files across device storage",
+  "settingsPermissionManageMediaTitle": "Manage media",
+  "settingsPermissionManageMediaSubtitle": "Modify or delete media without confirmation prompts",
+  "settingsPermissionMediaAccessTitle": "Photos & videos",
+  "settingsPermissionMediaAccessSubtitle": "Read photos and videos stored on your device",
+  "settingsPermissionMediaLocationTitle": "Media location",
+  "settingsPermissionMediaLocationSubtitle": "Read GPS location metadata from media files",
+  "settingsPermissionNotificationsTitle": "Notifications",
+  "settingsPermissionNotificationsSubtitle": "Show progress and background task notifications"
 }

@@ -731,5 +731,18 @@
   "settingsPermissionsPageTitle": "Perizinan",
   "settingsCalendarTile": "Kalender",
   "mapShowItemTracks": "Tampilkan jalur",
-  "mapHideItemTracks": "Sembunyikan jalur"
+  "mapHideItemTracks": "Sembunyikan jalur",
+  "settingsAppPermissionsSectionTitle": "Perizinan aplikasi",
+  "settingsPermissionGranted": "Diizinkan",
+  "settingsPermissionDenied": "Belum diizinkan",
+  "settingsPermissionManageFilesTitle": "Kelola semua file",
+  "settingsPermissionManageFilesSubtitle": "Akses dan kelola file di seluruh penyimpanan perangkat",
+  "settingsPermissionManageMediaTitle": "Kelola media",
+  "settingsPermissionManageMediaSubtitle": "Ubah atau hapus media tanpa dialog konfirmasi",
+  "settingsPermissionMediaAccessTitle": "Foto & video",
+  "settingsPermissionMediaAccessSubtitle": "Baca foto dan video yang tersimpan di perangkat",
+  "settingsPermissionMediaLocationTitle": "Lokasi media",
+  "settingsPermissionMediaLocationSubtitle": "Baca metadata lokasi GPS dari file media",
+  "settingsPermissionNotificationsTitle": "Notifikasi",
+  "settingsPermissionNotificationsSubtitle": "Tampilkan notifikasi progres dan proses latar belakang"
 }
