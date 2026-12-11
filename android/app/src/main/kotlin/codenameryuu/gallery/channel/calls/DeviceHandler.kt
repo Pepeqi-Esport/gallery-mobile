@@ -196,6 +196,6 @@ class DeviceHandler(private val context: Context) : MethodCallHandler {
 
     companion object {
         private val LOG_TAG = LogUtils.createTag<DeviceHandler>()
-        const val CHANNEL = "deckers.thibault/aves/device"
+        const val CHANNEL = "codenameryuu.gallery/device"
     }
 }

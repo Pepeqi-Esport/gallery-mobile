@@ -1,4 +1,4 @@
-import 'package:aves/utils/time_utils.dart';
+import 'package:gallery/app/utils/time_utils.dart';
 import 'package:test/test.dart';
 
 void main() {

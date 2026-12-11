@@ -10,6 +10,21 @@ analyzer:
     - windows/**
     - macos/**
     - linux/**
+    - plugins/community_charts_common/**
+    - plugins/community_charts_flutter/**
+    - plugins/dlna_dart/**
+    - plugins/expansion_tile_card/**
+    - plugins/floating/**
+    - plugins/flutter_hijri_rrule/**
+    - plugins/flutter_localizations_plus/**
+    - plugins/flutter_staggered_animations/**
+    - plugins/kurd_localization/**
+    - plugins/media_kit_video/**
+    - plugins/motion_sensors/**
+    - plugins/overlay_support/**
+    - plugins/panorama/**
+    - plugins/percent_indicator/**
+    - plugins/streams_channel/**
 
 #  strong-mode:
 #    implicit-casts: false

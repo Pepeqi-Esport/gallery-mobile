@@ -1,17 +1,17 @@
-import 'package:aves/model/covers.dart';
-import 'package:aves/model/db/db.dart';
-import 'package:aves/model/dynamic_albums.dart';
-import 'package:aves/model/entry/entry.dart';
-import 'package:aves/model/favourites.dart';
-import 'package:aves/model/filters/filters.dart';
-import 'package:aves/model/metadata/address.dart';
-import 'package:aves/model/metadata/catalog.dart';
-import 'package:aves/model/metadata/trash.dart';
-import 'package:aves/model/vaults/details.dart';
+import 'package:gallery/app/models/covers.dart';
+import 'package:gallery/config/database/db.dart';
+import 'package:gallery/app/models/dynamic_albums.dart';
+import 'package:gallery/app/models/entry/entry.dart';
+import 'package:gallery/app/models/favourites.dart';
+import 'package:gallery/app/models/filters/filters.dart';
+import 'package:gallery/app/models/metadata/address.dart';
+import 'package:gallery/app/models/metadata/catalog.dart';
+import 'package:gallery/app/models/metadata/trash.dart';
+import 'package:gallery/app/models/vaults/details.dart';
 import 'package:flutter/foundation.dart';
 import 'package:test/fake.dart';
 
-class FakeAvesDb extends Fake implements LocalMediaDb {
+class FakeGalleryDb extends Fake implements LocalMediaDb {
   static int _lastId = 0;
 
   @override
@@ -26,16 +26,16 @@ class FakeAvesDb extends Fake implements LocalMediaDb {
   // entries
 
   @override
-  Future<Set<AvesEntry>> loadEntries({int? origin, String? directory}) => SynchronousFuture({});
+  Future<Set<GalleryEntry>> loadEntries({int? origin, String? directory}) => SynchronousFuture({});
 
   @override
-  Future<void> insertEntries(Set<AvesEntry> entries) => SynchronousFuture(null);
+  Future<void> insertEntries(Set<GalleryEntry> entries) => SynchronousFuture(null);
 
   @override
-  Future<void> updateEntry(int id, AvesEntry entry) => SynchronousFuture(null);
+  Future<void> updateEntry(int id, GalleryEntry entry) => SynchronousFuture(null);
 
   @override
-  Future<Set<AvesEntry>> searchLiveDuplicates(int origin, Set<AvesEntry>? entries) => SynchronousFuture({});
+  Future<Set<GalleryEntry>> searchLiveDuplicates(int origin, Set<GalleryEntry>? entries) => SynchronousFuture({});
 
   // date taken
 

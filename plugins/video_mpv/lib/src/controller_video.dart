@@ -17,7 +17,7 @@ class MpvVideoController(
   super.entry, {
   required super.playbackStateHandler,
   required super.settings,
-}) extends AvesVideoController {
+}) extends GalleryVideoController {
   late Player _mkPlayer;
   late PlaybackStatus _status;
   bool _firstFrameRendered = false, _abRepeatSeeking = false;
@@ -438,9 +438,9 @@ class MpvVideoController(
   @override
   List<MediaTrackSummary> get tracks {
     return {
-      ..._videoTracks.mapIndexed((i, v) => v.toAves(i)),
-      ..._audioTracks.mapIndexed((i, v) => v.toAves(i)),
-      ..._subtitleTracks.mapIndexed((i, v) => v.toAves(i)),
+      ..._videoTracks.mapIndexed((i, v) => v.toGallery(i)),
+      ..._audioTracks.mapIndexed((i, v) => v.toGallery(i)),
+      ..._subtitleTracks.mapIndexed((i, v) => v.toGallery(i)),
     }.toList();
   }
 
@@ -474,19 +474,19 @@ class MpvVideoController(
         final video = track.video;
         if (video != VideoTrack.no()) {
           final index = video == VideoTrack.auto() ? 0 : _videoTracks.indexOf(video);
-          return video.toAves(index);
+          return video.toGallery(index);
         }
       case .audio:
         final audio = track.audio;
         if (audio != AudioTrack.no()) {
           final index = audio == AudioTrack.auto() ? 0 : _audioTracks.indexOf(audio);
-          return audio.toAves(index);
+          return audio.toGallery(index);
         }
       case .text:
         final subtitle = track.subtitle;
         if (subtitle != SubtitleTrack.no()) {
           final index = subtitle == SubtitleTrack.auto() ? 0 : _subtitleTracks.indexOf(subtitle);
-          return subtitle.toAves(index);
+          return subtitle.toGallery(index);
         }
     }
     return null;

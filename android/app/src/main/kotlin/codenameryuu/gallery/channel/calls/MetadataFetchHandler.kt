@@ -1693,7 +1693,7 @@ class MetadataFetchHandler(private val context: Context) : MethodCallHandler {
 
     companion object {
         private val LOG_TAG = LogUtils.createTag<MetadataFetchHandler>()
-        const val CHANNEL = "deckers.thibault/aves/metadata_fetch"
+        const val CHANNEL = "codenameryuu.gallery/metadata_fetch"
 
         private const val SLOW_MOTION_MIN_CAPTURE_FRAME_RATE = 120
         private const val LARGE_HEAP_USAGE_THRESHOLD = 15 * (1 shl 20) // MiB

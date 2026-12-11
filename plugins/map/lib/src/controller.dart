@@ -5,13 +5,13 @@ import 'package:flutter/foundation.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:leak_tracker/leak_tracker.dart';
 
-class AvesMapController {
-  final StreamController<AvesMapEvent> _streamController = StreamController.broadcast();
+class GalleryMapController {
+  final StreamController<GalleryMapEvent> _streamController = StreamController.broadcast();
   ZoomedBounds? _idleBounds;
 
   ZoomedBounds? get idleBounds => _idleBounds;
 
-  Stream<AvesMapEvent> get _events => _streamController.stream;
+  Stream<GalleryMapEvent> get _events => _streamController.stream;
 
   Stream<MapControllerMoveEvent> get moveCommands => _events.where((event) => event is MapControllerMoveEvent).cast<MapControllerMoveEvent>();
 
@@ -26,8 +26,8 @@ class AvesMapController {
   new() {
     if (kFlutterMemoryAllocationsEnabled) {
       LeakTracking.dispatchObjectCreated(
-        library: 'aves',
-        className: '$AvesMapController',
+        library: 'gallery',
+        className: '$GalleryMapController',
         object: this,
       );
     }
@@ -54,14 +54,14 @@ class AvesMapController {
   void notifyMarkerLocationChange() => _streamController.add(MapMarkerLocationChangeEvent());
 }
 
-abstract class AvesMapEvent;
+abstract class GalleryMapEvent;
 
-class MapControllerMoveEvent(final LatLng latLng) extends AvesMapEvent;
+class MapControllerMoveEvent(final LatLng latLng) extends GalleryMapEvent;
 
-class MapControllerZoomEvent(final double delta) extends AvesMapEvent;
+class MapControllerZoomEvent(final double delta) extends GalleryMapEvent;
 
-class MapControllerRotationResetEvent extends AvesMapEvent;
+class MapControllerRotationResetEvent extends GalleryMapEvent;
 
-class MapIdleUpdate(final ZoomedBounds bounds) extends AvesMapEvent;
+class MapIdleUpdate(final ZoomedBounds bounds) extends GalleryMapEvent;
 
-class MapMarkerLocationChangeEvent extends AvesMapEvent;
+class MapMarkerLocationChangeEvent extends GalleryMapEvent;

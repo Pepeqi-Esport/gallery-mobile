@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 typedef ColorBuilder = Color Function(bool isDark);
 
-class const AvesDot({
+class const GalleryDot({
   super.key,
   final double diameter = 16,
   final double outerBorderWidth = 1.5,

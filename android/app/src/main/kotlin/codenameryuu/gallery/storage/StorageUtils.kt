@@ -81,17 +81,17 @@ object StorageUtils {
 
     fun isInVault(context: Context, anyPath: String) = anyPath.startsWith(getVaultRoot(context))
 
-    fun getAvesAppDirectories(context: Context): Set<String> {
+    fun getAppDirectories(context: Context): Set<String> {
         return hashSetOf<File>().apply {
-            // /storage/{volume}/Android/data/{aves_application_id}/files
+            // /storage/{volume}/Android/data/{gallery_application_id}/files
             addAll(context.getExternalFilesDirs(null).filterNotNull())
-            // /data/user/0/{aves_application_id}/files
+            // /data/user/0/{gallery_application_id}/files
             add(context.filesDir)
         }.map { ensureTrailingSeparator(it.path) }.toSet()
     }
 
-    fun isInAvesAppStorage(context: Context, anyPath: String): Boolean {
-        val dirs = getAvesAppDirectories(context)
+    fun isInAppStorage(context: Context, anyPath: String): Boolean {
+        val dirs = getAppDirectories(context)
         return dirs.any { anyPath.startsWith(it) }
     }
 
@@ -712,7 +712,7 @@ object StorageUtils {
         if (!directory.exists()) {
             throw IOException("failed to create directories at path=$directory")
         }
-        val tempFile = File.createTempFile("aves", null, directory)
+        val tempFile = File.createTempFile("gallery", null, directory)
         // `deleteOnExit` is unreliable, but it does not hurt
         tempFile.deleteOnExit()
         return tempFile

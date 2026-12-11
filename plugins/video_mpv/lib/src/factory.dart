@@ -4,21 +4,21 @@ import 'package:video_mpv/video_mpv.dart';
 import 'package:video_mpv/src/controller_audio.dart';
 import 'package:media_kit/media_kit.dart';
 
-class MpvAudioControllerFactory extends AvesAudioControllerFactory {
+class MpvAudioControllerFactory extends GalleryAudioControllerFactory {
   @override
   void init() => MediaKit.ensureInitialized();
 
   @override
-  AvesAudioController buildController(AvesEntryBase entry) => MpvAudioController(entry);
+  GalleryAudioController buildController(GalleryEntryBase entry) => MpvAudioController(entry);
 }
 
-class MpvVideoControllerFactory extends AvesVideoControllerFactory {
+class MpvVideoControllerFactory extends GalleryVideoControllerFactory {
   @override
   void init() => MediaKit.ensureInitialized();
 
   @override
-  AvesVideoController buildController(
-    AvesEntryBase entry, {
+  GalleryVideoController buildController(
+    GalleryEntryBase entry, {
     required PlaybackStateHandler playbackStateHandler,
     required VideoSettings settings,
   }) => MpvVideoController(

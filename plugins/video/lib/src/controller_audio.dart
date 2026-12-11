@@ -6,20 +6,20 @@ import 'package:video/video.dart';
 import 'package:flutter/foundation.dart';
 import 'package:leak_tracker/leak_tracker.dart';
 
-abstract class AvesAudioControllerFactory {
+abstract class GalleryAudioControllerFactory {
   void init();
 
-  AvesAudioController buildController(AvesEntryBase entry);
+  GalleryAudioController buildController(GalleryEntryBase entry);
 }
 
-abstract class AvesAudioController(final AvesEntryBase entry) extends Disposer {
+abstract class GalleryAudioController(final GalleryEntryBase entry) extends Disposer {
   bool _disposed = false;
 
   this {
     if (kFlutterMemoryAllocationsEnabled) {
       LeakTracking.dispatchObjectCreated(
-        library: 'aves',
-        className: '$AvesAudioController',
+        library: 'gallery',
+        className: '$GalleryAudioController',
         object: this,
       );
     }

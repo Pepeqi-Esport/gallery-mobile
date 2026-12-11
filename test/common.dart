@@ -1,18 +1,18 @@
-import 'package:aves/model/availability.dart';
-import 'package:aves/model/db/db.dart';
-import 'package:aves/model/device.dart';
-import 'package:aves/model/dynamic_albums.dart';
-import 'package:aves/model/grouping/common.dart';
-import 'package:aves/model/settings/settings.dart';
-import 'package:aves/services/app_service.dart';
-import 'package:aves/services/common/services.dart';
-import 'package:aves/services/device_service.dart';
-import 'package:aves/services/media/media_fetch_service.dart';
-import 'package:aves/services/media/media_store_service.dart';
-import 'package:aves/services/metadata/metadata_fetch_service.dart';
-import 'package:aves/services/storage_service.dart';
-import 'package:aves/services/window_service.dart';
-import 'package:aves/utils/android_file_utils.dart';
+import 'package:gallery/app/models/availability.dart';
+import 'package:gallery/config/database/db.dart';
+import 'package:gallery/app/models/device.dart';
+import 'package:gallery/app/models/dynamic_albums.dart';
+import 'package:gallery/app/models/grouping/common.dart';
+import 'package:gallery/app/models/settings/settings.dart';
+import 'package:gallery/app/services/app_service.dart';
+import 'package:gallery/app/services/common/services.dart';
+import 'package:gallery/app/services/device_service.dart';
+import 'package:gallery/app/services/media/media_fetch_service.dart';
+import 'package:gallery/app/services/media/media_store_service.dart';
+import 'package:gallery/app/services/metadata/metadata_fetch_service.dart';
+import 'package:gallery/app/services/storage_service.dart';
+import 'package:gallery/app/services/window_service.dart';
+import 'package:gallery/app/utils/android_file_utils.dart';
 import 'package:report/report.dart';
 import 'package:path/path.dart' as p;
 import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
@@ -31,8 +31,8 @@ import 'fake/window_service.dart';
 Future<void> setUpAllServices() async {
   // specify Posix style path context for consistent behaviour when running tests on Windows
   getIt.registerLazySingleton<p.Context>(() => p.Context(style: p.Style.posix));
-  getIt.registerLazySingleton<AvesAvailability>(FakeAvesAvailability.new);
-  getIt.registerLazySingleton<LocalMediaDb>(FakeAvesDb.new);
+  getIt.registerLazySingleton<GalleryAvailability>(FakeGalleryAvailability.new);
+  getIt.registerLazySingleton<LocalMediaDb>(FakeGalleryDb.new);
 
   getIt.registerLazySingleton<AppService>(FakeAppService.new);
   getIt.registerLazySingleton<DeviceService>(FakeDeviceService.new);

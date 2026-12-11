@@ -33,17 +33,17 @@ object C2paSigning {
     private const val ANDROID_KEY_STORE_TYPE = "AndroidKeyStore"
     private const val ASSERTION_C2PA_METADATA = "c2pa.metadata"
 
-    private const val SOFTWARE_SIGNER_KEY_ALIAS = "aves_self_signed_software_key"
-    private const val HARDWARE_SIGNER_KEY_ALIAS = "aves_self_signed_hardware_key"
+    private const val SOFTWARE_SIGNER_KEY_ALIAS = "gallery_self_signed_software_key"
+    private const val HARDWARE_SIGNER_KEY_ALIAS = "gallery_self_signed_hardware_key"
 
     // URI friendly name (i.e. no space)
-    private const val MANIFEST_VENDOR = "aves_gallery"
+    private const val MANIFEST_VENDOR = "gallery"
     private const val COUNTRY = "FR"
 
     // to apply new config, remove/rename associated signer key alias
     private val LEAF_CERTIFICATE_CONFIG = CertificateManager.CertificateConfig(
-        commonName = "Aves Gallery",
-        organization = "Aves Self-Signed",
+        commonName = "Gallery",
+        organization = "Gallery Self-Signed",
         organizationalUnit = "Mobile",
         country = COUNTRY,
     )

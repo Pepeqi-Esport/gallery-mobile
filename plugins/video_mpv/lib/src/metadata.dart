@@ -8,7 +8,7 @@ import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart';
 import 'package:media_kit/media_kit.dart';
 
-class MpvVideoMetadataFetcher extends AvesVideoMetadataFetcher {
+class MpvVideoMetadataFetcher extends GalleryVideoMetadataFetcher {
   static const mpvTypeAudio = 'audio';
   static const mpvTypeVideo = 'video';
   static const mpvTypeSub = 'sub';

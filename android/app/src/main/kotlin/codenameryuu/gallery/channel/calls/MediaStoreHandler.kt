@@ -87,6 +87,6 @@ class MediaStoreHandler(private val context: Context) : MethodCallHandler {
 
     companion object {
         private val LOG_TAG = LogUtils.createTag<MediaStoreHandler>()
-        const val CHANNEL = "deckers.thibault/aves/media_store"
+        const val CHANNEL = "codenameryuu.gallery/media_store"
     }
 }

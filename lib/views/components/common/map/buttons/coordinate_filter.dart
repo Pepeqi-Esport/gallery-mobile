@@ -1,0 +1,109 @@
+import 'package:gallery/app/models/filters/coordinate.dart';
+import 'package:gallery/app/models/settings/settings.dart';
+import 'package:gallery/config/theme/durations.dart';
+import 'package:gallery/config/theme/themes.dart';
+import 'package:gallery/app/utils/debouncer.dart';
+import 'package:gallery/views/components/common/fx/blurred.dart';
+import 'package:gallery/views/components/common/identity/filter_chip.dart';
+import 'package:gallery/views/pages/viewer/controls/notifications.dart';
+import 'package:map/map.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
+
+class OverlayCoordinateFilterChip extends StatefulWidget {
+  final ValueNotifier<ZoomedBounds> boundsNotifier;
+  final double padding;
+
+  const new({
+    super.key,
+    required this.boundsNotifier,
+    required this.padding,
+  });
+
+  @override
+  State<OverlayCoordinateFilterChip> createState() => _OverlayCoordinateFilterChipState();
+}
+
+class _OverlayCoordinateFilterChipState extends State<OverlayCoordinateFilterChip> {
+  final Debouncer _debouncer = Debouncer(delay: ADurations.mapInfoDebounceDelay);
+  final ValueNotifier<ZoomedBounds?> _idleBoundsNotifier = ValueNotifier(null);
+
+  @override
+  void initState() {
+    super.initState();
+    _registerWidget(widget);
+  }
+
+  @override
+  void didUpdateWidget(covariant OverlayCoordinateFilterChip oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    _unregisterWidget(oldWidget);
+    _registerWidget(widget);
+  }
+
+  @override
+  void dispose() {
+    _unregisterWidget(widget);
+    _idleBoundsNotifier.dispose();
+    super.dispose();
+  }
+
+  void _registerWidget(OverlayCoordinateFilterChip widget) {
+    widget.boundsNotifier.addListener(_onBoundsChanged);
+  }
+
+  void _unregisterWidget(OverlayCoordinateFilterChip widget) {
+    widget.boundsNotifier.removeListener(_onBoundsChanged);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final blurred = settings.enableBlurEffect;
+    final theme = Theme.of(context);
+    return Align(
+      alignment: .topLeft,
+      child: Selector<MapThemeData, Animation<double>>(
+        selector: (context, v) => v.scale,
+        builder: (context, scale, child) => SizeTransition(
+          axis: Axis.vertical,
+          sizeFactor: scale,
+          alignment: const Alignment(-1, 1),
+          child: FadeTransition(
+            opacity: scale,
+            child: child,
+          ),
+        ),
+        child: ValueListenableBuilder<ZoomedBounds?>(
+          valueListenable: _idleBoundsNotifier,
+          builder: (context, bounds, child) {
+            if (bounds == null) return const SizedBox();
+            final filter = CoordinateFilter(
+              bounds.sw,
+              bounds.ne,
+              // more stable format when bounds change
+              minuteSecondPadding: true,
+            );
+            return Padding(
+              padding: EdgeInsets.all(widget.padding),
+              child: BlurredRRect.all(
+                enabled: blurred,
+                borderRadius: GalleryFilterChip.defaultRadius,
+                child: GalleryFilterChip(
+                  filter: filter,
+                  useFilterColor: false,
+                  background: Themes.overlayBackgroundColor(brightness: theme.brightness, blurred: blurred),
+                  maxWidth: double.infinity,
+                  onTap: (filter) => SelectFilterNotification(CoordinateFilter(bounds.sw, bounds.ne)).dispatch(context),
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+
+  void _onBoundsChanged() {
+    _debouncer(() => _idleBoundsNotifier.value = widget.boundsNotifier.value);
+  }
+}

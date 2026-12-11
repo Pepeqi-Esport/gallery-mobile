@@ -120,7 +120,7 @@ class MediaSessionHandler(private val context: Context, private val mediaCommand
                 if (session == null) {
                     val mbrIntent = MediaButtonReceiver.buildMediaButtonPendingIntent(context, PlaybackStateCompat.ACTION_PLAY_PAUSE)
                     val mbrName = ComponentName(context, MediaButtonReceiver::class.java)
-                    session = MediaSessionCompat(context, "aves", mbrName, mbrIntent).apply {
+                    session = MediaSessionCompat(context, "gallery", mbrName, mbrIntent).apply {
                         setCallback(mediaCommandHandler.callback)
                     }
                 }
@@ -162,7 +162,7 @@ class MediaSessionHandler(private val context: Context, private val mediaCommand
     }
 
     companion object {
-        const val CHANNEL = "deckers.thibault/aves/media_session"
+        const val CHANNEL = "codenameryuu.gallery/media_session"
 
         const val STATE_STOPPED = "stopped"
         const val STATE_PAUSED = "paused"

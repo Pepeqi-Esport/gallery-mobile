@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:aves/model/viewer/view_state.dart';
+import 'package:gallery/app/models/viewer/view_state.dart';
 import 'package:utils/utils.dart';
 import 'package:test/test.dart';
 import 'package:vector_math/vector_math_64.dart';

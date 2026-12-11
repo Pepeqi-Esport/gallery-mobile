@@ -1,17 +1,17 @@
 import 'dart:async';
 
-import 'package:aves/model/dynamic_albums.dart';
-import 'package:aves/model/filters/container/album_group.dart';
-import 'package:aves/model/filters/container/dynamic_album.dart';
-import 'package:aves/model/filters/container/set_or.dart';
-import 'package:aves/model/filters/container/tag_group.dart';
-import 'package:aves/model/filters/covered/stored_album.dart';
-import 'package:aves/model/filters/covered/tag.dart';
-import 'package:aves/model/grouping/common.dart';
-import 'package:aves/model/grouping/convert.dart';
-import 'package:aves/model/source/collection_source.dart';
-import 'package:aves/model/source/media_store_source.dart';
-import 'package:aves/services/common/services.dart';
+import 'package:gallery/app/models/dynamic_albums.dart';
+import 'package:gallery/app/models/filters/container/album_group.dart';
+import 'package:gallery/app/models/filters/container/dynamic_album.dart';
+import 'package:gallery/app/models/filters/container/set_or.dart';
+import 'package:gallery/app/models/filters/container/tag_group.dart';
+import 'package:gallery/app/models/filters/covered/stored_album.dart';
+import 'package:gallery/app/models/filters/covered/tag.dart';
+import 'package:gallery/app/models/grouping/common.dart';
+import 'package:gallery/app/models/grouping/convert.dart';
+import 'package:gallery/app/models/source/collection_source.dart';
+import 'package:gallery/app/models/source/media_store_source.dart';
+import 'package:gallery/app/services/common/services.dart';
 import 'package:test/test.dart';
 
 import '../../common.dart';

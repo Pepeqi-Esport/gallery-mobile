@@ -249,7 +249,7 @@ class MetadataEditHandler(private val context: Context) : MethodCallHandler {
     }
 
     companion object {
-        const val CHANNEL = "deckers.thibault/aves/metadata_edit"
+        const val CHANNEL = "codenameryuu.gallery/metadata_edit"
     }
 }
 

@@ -33,11 +33,11 @@ if (keystorePropertiesFile.exists()) {
             keystoreProperties[propKey] = env[envKey]
         }
     }
-    getEnv("storeFile", "AVES_STORE_FILE")
-    getEnv("storePassword", "AVES_STORE_PASSWORD")
-    getEnv("keyAlias", "AVES_KEY_ALIAS")
-    getEnv("keyPassword", "AVES_KEY_PASSWORD")
-    getEnv("googleApiKey", "AVES_GOOGLE_API_KEY")
+    getEnv("storeFile", "GALLERY_STORE_FILE")
+    getEnv("storePassword", "GALLERY_STORE_PASSWORD")
+    getEnv("keyAlias", "GALLERY_KEY_ALIAS")
+    getEnv("keyPassword", "GALLERY_KEY_PASSWORD")
+    getEnv("googleApiKey", "GALLERY_GOOGLE_API_KEY")
 }
 
 android {
@@ -250,7 +250,7 @@ dependencies {
     compileOnly(rootProject.findProject(":streams_channel")!!)
 }
 
-if (rootProject.extra["aves_useCrashlytics"] as Boolean) {
+if (rootProject.extra["gallery_useCrashlytics"] as Boolean) {
     println("Building flavor with Crashlytics plugin")
     apply(plugin = "com.google.gms.google-services")
     apply(plugin = "com.google.firebase.crashlytics")

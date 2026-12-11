@@ -8,7 +8,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:leak_tracker/leak_tracker.dart';
 
-class AvesMagnifierController {
+class GalleryMagnifierController {
   final StreamController<MagnifierState> _stateStreamController = StreamController.broadcast();
   final StreamController<ScaleBoundaries> _scaleBoundariesStreamController = StreamController.broadcast();
   final StreamController<ScaleStateChange> _scaleStateChangeStreamController = StreamController.broadcast();
@@ -23,8 +23,8 @@ class AvesMagnifierController {
   }) : super() {
     if (kFlutterMemoryAllocationsEnabled) {
       LeakTracking.dispatchObjectCreated(
-        library: 'aves',
-        className: '$AvesMagnifierController',
+        library: 'gallery',
+        className: '$GalleryMagnifierController',
         object: this,
       );
     }

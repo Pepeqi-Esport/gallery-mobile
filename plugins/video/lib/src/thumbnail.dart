@@ -4,7 +4,7 @@ import 'dart:ui' as ui;
 
 import 'package:model/model.dart';
 
-abstract class AvesVideoThumbnailFetcher {
+abstract class GalleryVideoThumbnailFetcher {
   void init();
 
   // to size thumbnail descriptor when out of window context

@@ -1,6 +1,6 @@
 import 'dart:async';
 
-abstract class AvesVideoMetadataFetcher {
+abstract class GalleryVideoMetadataFetcher {
   void init();
 
   Future<Map<String, Object?>> getMetadata({required String uri, required String mimeType});

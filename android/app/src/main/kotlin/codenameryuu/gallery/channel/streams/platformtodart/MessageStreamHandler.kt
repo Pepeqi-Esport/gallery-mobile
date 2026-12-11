@@ -21,7 +21,7 @@ class MessageStreamHandler : BaseStreamHandler() {
 
     companion object {
         private val LOG_TAG = LogUtils.createTag<MessageStreamHandler>()
-        const val CHANNEL = "deckers.thibault/aves/platform_messages"
+        const val CHANNEL = "codenameryuu.gallery/platform_messages"
         private const val LEVEL_DEBUG = "DEBUG"
         private const val LEVEL_ERROR = "ERROR"
     }

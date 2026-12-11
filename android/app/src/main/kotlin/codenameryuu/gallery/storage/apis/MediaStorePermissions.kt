@@ -140,7 +140,7 @@ object MediaStorePermissions : StoragePermissions {
 
     override fun canEditWithUserInteraction(context: Context, dirPath: String, insertion: Boolean): Boolean {
         if (!canRequestBulkAccess()) return false
-        if (StorageUtils.isInAvesAppStorage(context, dirPath)) return false
+        if (StorageUtils.isInAppStorage(context, dirPath)) return false
 
         // App media dirs (`Android/media/{package}/…`, e.g. WhatsApp) can be edited/deleted via
         // MediaStore `createWriteRequest` (system sheet). Prefer that over SAF tree picking.

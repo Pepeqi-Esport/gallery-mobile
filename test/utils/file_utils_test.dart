@@ -1,10 +1,10 @@
-import 'package:aves/locale/app_locale.dart';
-import 'package:aves/utils/file_utils.dart';
+import 'package:gallery/app/utils/locale/app_locale.dart';
+import 'package:gallery/app/utils/file_utils.dart';
 import 'package:test/test.dart';
 
 void main() {
   test('format file size', () {
-    final locale = AvesLocale.ascii;
+    final locale = GalleryLocale.ascii;
     expect(formatFileSize(locale, 1024), '1.00 KB');
     expect(formatFileSize(locale, 1536), '1.50 KB');
     expect(formatFileSize(locale, 1073741824), '1.00 GB');

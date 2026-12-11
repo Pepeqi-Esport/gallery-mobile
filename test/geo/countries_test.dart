@@ -1,5 +1,5 @@
-import 'package:aves/geo/countries.dart';
-import 'package:aves/geo/topojson.dart';
+import 'package:gallery/app/helpers/geo/countries.dart';
+import 'package:gallery/app/helpers/geo/topojson.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:latlong2/latlong.dart';
 

@@ -1,6 +1,6 @@
-import 'package:aves/services/common/services.dart';
-import 'package:aves/services/storage_service.dart';
-import 'package:aves/utils/android_file_utils.dart';
+import 'package:gallery/app/services/common/services.dart';
+import 'package:gallery/app/services/storage_service.dart';
+import 'package:gallery/app/utils/android_file_utils.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
 

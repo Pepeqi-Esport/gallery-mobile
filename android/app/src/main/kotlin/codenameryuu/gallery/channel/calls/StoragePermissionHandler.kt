@@ -84,6 +84,6 @@ class StoragePermissionHandler(private val context: Context) : MethodCallHandler
     }
 
     companion object {
-        const val CHANNEL = "deckers.thibault/aves/storage_permission"
+        const val CHANNEL = "codenameryuu.gallery/storage_permission"
     }
 }

@@ -1,12 +1,12 @@
 buildscript {
     // Always on: app ships as the former Google Play variant only.
-    extra["aves_useCrashlytics"] = true
+    extra["gallery_useCrashlytics"] = true
 
     println("Tasks=${gradle.startParameter.taskNames}")
     println("Extra=\n${extra.properties.entries.map { kv -> "  ${kv.key}=${kv.value}" }.sorted().joinToString("\n")}")
 
     // conditional dependencies cannot be moved to the static `plugins` block
-    if (rootProject.extra["aves_useCrashlytics"] as Boolean) {
+    if (rootProject.extra["gallery_useCrashlytics"] as Boolean) {
         dependencies {
             // GMS & Firebase Crashlytics (used by some flavors only)
             classpath(libs.google.gms)

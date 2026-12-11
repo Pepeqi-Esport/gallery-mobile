@@ -1,4 +1,4 @@
-import 'package:aves/services/window_service.dart';
+import 'package:gallery/app/services/window_service.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:test/fake.dart';

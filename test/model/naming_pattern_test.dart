@@ -1,5 +1,5 @@
-import 'package:aves/locale/intl.dart';
-import 'package:aves/model/naming_pattern.dart';
+import 'package:gallery/app/utils/locale/intl.dart';
+import 'package:gallery/app/models/naming_pattern.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:test/test.dart';
 

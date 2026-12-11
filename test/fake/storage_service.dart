@@ -1,4 +1,4 @@
-import 'package:aves/services/storage_service.dart';
+import 'package:gallery/app/services/storage_service.dart';
 import 'package:model/model.dart';
 import 'package:flutter/foundation.dart';
 import 'package:test/fake.dart';

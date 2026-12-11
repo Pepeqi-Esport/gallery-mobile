@@ -1,4 +1,4 @@
-import 'package:aves/geo/topojson.dart';
+import 'package:gallery/app/helpers/geo/topojson.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

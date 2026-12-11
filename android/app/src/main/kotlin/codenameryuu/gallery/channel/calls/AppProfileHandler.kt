@@ -114,6 +114,6 @@ class AppProfileHandler(private val activity: Activity) : MethodCallHandler {
     }
 
     companion object {
-        const val CHANNEL = "deckers.thibault/aves/app_profile"
+        const val CHANNEL = "codenameryuu.gallery/app_profile"
     }
 }

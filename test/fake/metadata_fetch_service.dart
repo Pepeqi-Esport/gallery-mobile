@@ -1,14 +1,14 @@
-import 'package:aves/model/entry/entry.dart';
-import 'package:aves/model/metadata/catalog.dart';
-import 'package:aves/services/metadata/metadata_fetch_service.dart';
+import 'package:gallery/app/models/entry/entry.dart';
+import 'package:gallery/app/models/metadata/catalog.dart';
+import 'package:gallery/app/services/metadata/metadata_fetch_service.dart';
 import 'package:flutter/foundation.dart';
 import 'package:test/fake.dart';
 
 class FakeMetadataFetchService extends Fake implements MetadataFetchService {
-  final Map<AvesEntry, Map> _metaMap = {};
+  final Map<GalleryEntry, Map> _metaMap = {};
 
-  void setUp(AvesEntry entry, CatalogMetadata metadata) => _metaMap[entry] = metadata.toMap();
+  void setUp(GalleryEntry entry, CatalogMetadata metadata) => _metaMap[entry] = metadata.toMap();
 
   @override
-  Future<Map?> getCatalogMetadata(AvesEntry entry, {bool background = false}) => SynchronousFuture(_metaMap[entry]);
+  Future<Map?> getCatalogMetadata(GalleryEntry entry, {bool background = false}) => SynchronousFuture(_metaMap[entry]);
 }

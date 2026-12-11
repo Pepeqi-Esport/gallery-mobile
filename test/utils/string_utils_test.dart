@@ -1,4 +1,4 @@
-import 'package:aves/utils/string_utils.dart';
+import 'package:gallery/app/utils/string_utils.dart';
 import 'package:test/test.dart';
 
 void main() {

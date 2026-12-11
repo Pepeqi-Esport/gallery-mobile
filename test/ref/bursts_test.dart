@@ -1,4 +1,4 @@
-import 'package:aves/ref/bursts.dart';
+import 'package:gallery/config/ref/bursts.dart';
 import 'package:test/test.dart';
 
 void main() {

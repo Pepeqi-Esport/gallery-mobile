@@ -84,7 +84,7 @@ class const ScaleBoundaries({
 
   Offset get _contentCenter => contentSize.center(Offset.zero);
 
-  Offset viewportToContentPosition(AvesMagnifierController controller, Offset viewportPosition) {
+  Offset viewportToContentPosition(GalleryMagnifierController controller, Offset viewportPosition) {
     return (viewportPosition - viewportCenter - controller.position) / controller.scale! + _contentCenter;
   }
 

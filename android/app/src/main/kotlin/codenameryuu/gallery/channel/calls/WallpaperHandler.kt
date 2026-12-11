@@ -51,6 +51,6 @@ class WallpaperHandler(private val context: Context) : MethodCallHandler {
     }
 
     companion object {
-        const val CHANNEL = "deckers.thibault/aves/wallpaper"
+        const val CHANNEL = "codenameryuu.gallery/wallpaper"
     }
 }

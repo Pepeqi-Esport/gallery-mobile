@@ -84,6 +84,6 @@ class MediaFetchObjectHandler(private val context: Context) : MethodCallHandler 
     }
 
     companion object {
-        const val CHANNEL = "deckers.thibault/aves/media_fetch_object"
+        const val CHANNEL = "codenameryuu.gallery/media_fetch_object"
     }
 }

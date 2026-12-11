@@ -48,8 +48,8 @@ object BouncyHelper {
 
     private const val COUNTRY = "FR"
     private const val KEYSTORE_X500_NAME = "CN=Android User, O=Self-Signed, C=$COUNTRY"
-    private const val ROOT_CA_X500_NAME = "CN=Aves C2PA Root CA, O=C2PA Signing Server, OU=Certificate Authority, C=${COUNTRY}"
-    private const val INTERMEDIATE_CA_X500_NAME = "CN=Aves C2PA Intermediate CA, O=C2PA Signing Server, OU=Certificate Authority, C=${COUNTRY}"
+    private const val ROOT_CA_X500_NAME = "CN=Gallery C2PA Root CA, O=C2PA Signing Server, OU=Certificate Authority, C=${COUNTRY}"
+    private const val INTERMEDIATE_CA_X500_NAME = "CN=Gallery C2PA Intermediate CA, O=C2PA Signing Server, OU=Certificate Authority, C=${COUNTRY}"
 
     fun createKeystoreKey(alias: String, useHardware: Boolean) {
         val keyGenSpec = KeyGenParameterSpec.Builder(

@@ -1,6 +1,6 @@
-import 'package:aves/model/entry/extensions/metadata_edition.dart';
-import 'package:aves/ref/metadata/xmp.dart';
-import 'package:aves/utils/xmp_utils.dart';
+import 'package:gallery/app/models/entry/extensions/metadata_edition.dart';
+import 'package:gallery/config/ref/metadata/xmp.dart';
+import 'package:gallery/app/utils/xmp_utils.dart';
 import 'package:test/test.dart';
 import 'package:xml/xml.dart';
 
@@ -148,7 +148,7 @@ void main() {
         await XMP.edit(
           null,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editTagsXmp(descriptions, {'one', 'two'}),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editTagsXmp(descriptions, {'one', 'two'}),
           modifyDate: modifyDate,
         ),
       ),
@@ -182,7 +182,7 @@ void main() {
         await XMP.edit(
           inMultiDescriptionRatings,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editTagsXmp(descriptions, {'one', 'two'}),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editTagsXmp(descriptions, {'one', 'two'}),
           modifyDate: modifyDate,
         ),
       ),
@@ -220,7 +220,7 @@ void main() {
         await XMP.edit(
           inSubjects,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editTagsXmp(descriptions, {'one', 'two'}),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editTagsXmp(descriptions, {'one', 'two'}),
           modifyDate: modifyDate,
         ),
       ),
@@ -251,7 +251,7 @@ void main() {
         await XMP.edit(
           inSubjects,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editTagsXmp(descriptions, {}),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editTagsXmp(descriptions, {}),
         ),
       ),
       _toExpect(null),
@@ -267,7 +267,7 @@ void main() {
         await XMP.edit(
           inSubjectsCreator,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editTagsXmp(descriptions, {}),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editTagsXmp(descriptions, {}),
           modifyDate: modifyDate,
         ),
       ),
@@ -300,7 +300,7 @@ void main() {
         await XMP.edit(
           null,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editRatingXmp(descriptions, 3),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editRatingXmp(descriptions, 3),
           modifyDate: modifyDate,
         ),
       ),
@@ -327,7 +327,7 @@ void main() {
         await XMP.edit(
           inMultiDescriptionRatings,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editRatingXmp(descriptions, 3),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editRatingXmp(descriptions, 3),
           modifyDate: modifyDate,
         ),
       ),
@@ -356,7 +356,7 @@ void main() {
         await XMP.edit(
           inRatingAttribute,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editRatingXmp(descriptions, 3),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editRatingXmp(descriptions, 3),
           modifyDate: modifyDate,
         ),
       ),
@@ -383,7 +383,7 @@ void main() {
         await XMP.edit(
           inRatingElement,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editRatingXmp(descriptions, 3),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editRatingXmp(descriptions, 3),
           modifyDate: modifyDate,
         ),
       ),
@@ -410,7 +410,7 @@ void main() {
         await XMP.edit(
           inSubjects,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editRatingXmp(descriptions, 3),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editRatingXmp(descriptions, 3),
           modifyDate: modifyDate,
         ),
       ),
@@ -443,7 +443,7 @@ void main() {
         await XMP.edit(
           inSubjects,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editRatingXmp(descriptions, null),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editRatingXmp(descriptions, null),
           modifyDate: modifyDate,
         ),
       ),
@@ -459,7 +459,7 @@ void main() {
         await XMP.edit(
           inMotionPhotoMicroVideo,
           toolkit,
-          ExtraAvesEntryMetadataEdition.removeContainerXmp,
+          ExtraGalleryEntryMetadataEdition.removeContainerXmp,
           modifyDate: modifyDate,
         ),
       ),
@@ -475,7 +475,7 @@ void main() {
         await XMP.edit(
           inMotionPhotoContainer,
           toolkit,
-          ExtraAvesEntryMetadataEdition.removeContainerXmp,
+          ExtraGalleryEntryMetadataEdition.removeContainerXmp,
           modifyDate: modifyDate,
         ),
       ),
@@ -491,7 +491,7 @@ void main() {
         await XMP.edit(
           inSubjects,
           toolkit,
-          ExtraAvesEntryMetadataEdition.removeContainerXmp,
+          ExtraGalleryEntryMetadataEdition.removeContainerXmp,
           modifyDate: modifyDate,
         ),
       ),
@@ -507,7 +507,7 @@ void main() {
         await XMP.edit(
           inMultiDescriptionRatings,
           toolkit,
-          (descriptions) => ExtraAvesEntryMetadataEdition.editRatingXmp(descriptions, null),
+          (descriptions) => ExtraGalleryEntryMetadataEdition.editRatingXmp(descriptions, null),
           modifyDate: modifyDate,
         ),
       ),

@@ -16,7 +16,7 @@ import pixy.meta.string.XMLUtils
 import java.io.File
 import java.io.InputStream
 import java.io.OutputStream
-import codenameryuu.gallery.metadata.Metadata as AvesMetadata
+import codenameryuu.gallery.metadata.Metadata as GalleryMetadata
 import pixy.meta.meta.Metadata as PixyMetadata
 
 object PixyMetaHelper {
@@ -150,16 +150,16 @@ object PixyMetaHelper {
     }
 
     private fun toMetadataType(typeString: String): MetadataType? = when (typeString) {
-        AvesMetadata.TYPE_C2PA -> MetadataType.JPG_JUMBF
-        AvesMetadata.TYPE_COMMENT -> MetadataType.COMMENT
-        AvesMetadata.TYPE_EXIF -> MetadataType.EXIF
-        AvesMetadata.TYPE_ICC_PROFILE -> MetadataType.ICC_PROFILE
-        AvesMetadata.TYPE_IPTC -> MetadataType.IPTC
-        AvesMetadata.TYPE_JFIF -> MetadataType.JPG_JFIF
-        AvesMetadata.TYPE_JPEG_ADOBE -> MetadataType.JPG_ADOBE
-        AvesMetadata.TYPE_JPEG_DUCKY -> MetadataType.JPG_DUCKY
-        AvesMetadata.TYPE_PHOTOSHOP_IRB -> MetadataType.PHOTOSHOP_IRB
-        AvesMetadata.TYPE_XMP -> MetadataType.XMP
+        GalleryMetadata.TYPE_C2PA -> MetadataType.JPG_JUMBF
+        GalleryMetadata.TYPE_COMMENT -> MetadataType.COMMENT
+        GalleryMetadata.TYPE_EXIF -> MetadataType.EXIF
+        GalleryMetadata.TYPE_ICC_PROFILE -> MetadataType.ICC_PROFILE
+        GalleryMetadata.TYPE_IPTC -> MetadataType.IPTC
+        GalleryMetadata.TYPE_JFIF -> MetadataType.JPG_JFIF
+        GalleryMetadata.TYPE_JPEG_ADOBE -> MetadataType.JPG_ADOBE
+        GalleryMetadata.TYPE_JPEG_DUCKY -> MetadataType.JPG_DUCKY
+        GalleryMetadata.TYPE_PHOTOSHOP_IRB -> MetadataType.PHOTOSHOP_IRB
+        GalleryMetadata.TYPE_XMP -> MetadataType.XMP
         else -> null
     }
 }

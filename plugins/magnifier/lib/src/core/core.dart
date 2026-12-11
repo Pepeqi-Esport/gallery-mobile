@@ -25,9 +25,9 @@ import 'package:flutter/widgets.dart';
   - added single & double tap position feedback
   - fixed focus when scaling by double-tap/pinch
  */
-class const AvesMagnifier({
+class const GalleryMagnifier({
   super.key,
-  required final AvesMagnifierController controller,
+  required final GalleryMagnifierController controller,
   // The size of the custom [child]. This value is used to compute the relation between the child and the container's size to calculate the scale value.
   required final Size contentSize,
   final EdgeInsets viewportPadding = EdgeInsets.zero,
@@ -55,10 +55,10 @@ class const AvesMagnifier({
   static const double defaultPanInertia = .2;
 
   @override
-  State<StatefulWidget> createState() => _AvesMagnifierState();
+  State<StatefulWidget> createState() => _GalleryMagnifierState();
 }
 
-class _AvesMagnifierState extends State<AvesMagnifier> with TickerProviderStateMixin, AvesMagnifierControllerDelegate, EdgeHitDetector {
+class _GalleryMagnifierState extends State<GalleryMagnifier> with TickerProviderStateMixin, GalleryMagnifierControllerDelegate, EdgeHitDetector {
   Offset? _startFocalPoint, _lastViewportFocalPosition;
   double? _startScale, _quickScaleLastY, _quickScaleLastDistance;
   late bool _dropped, _doubleTap, _quickScaleMoved;
@@ -89,7 +89,7 @@ class _AvesMagnifierState extends State<AvesMagnifier> with TickerProviderStateM
   }
 
   @override
-  void didUpdateWidget(covariant AvesMagnifier oldWidget) {
+  void didUpdateWidget(covariant GalleryMagnifier oldWidget) {
     super.didUpdateWidget(oldWidget);
 
     if (oldWidget.controller != widget.controller) {
@@ -123,12 +123,12 @@ class _AvesMagnifierState extends State<AvesMagnifier> with TickerProviderStateM
     super.dispose();
   }
 
-  void _registerWidget(AvesMagnifier widget) {
+  void _registerWidget(GalleryMagnifier widget) {
     registerDelegate(widget);
     setScaleStateUpdateAnimation(animateOnScaleStateUpdate);
   }
 
-  void _unregisterWidget(AvesMagnifier oldWidget) {
+  void _unregisterWidget(GalleryMagnifier oldWidget) {
     unregisterDelegate(oldWidget);
   }
 

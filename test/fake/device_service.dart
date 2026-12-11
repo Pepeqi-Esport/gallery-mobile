@@ -1,4 +1,4 @@
-import 'package:aves/services/device_service.dart';
+import 'package:gallery/app/services/device_service.dart';
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter/foundation.dart';
 import 'package:package_info_plus/package_info_plus.dart';

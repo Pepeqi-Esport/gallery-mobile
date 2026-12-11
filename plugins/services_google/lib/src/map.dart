@@ -10,7 +10,7 @@ import 'package:provider/provider.dart';
 
 class const EntryGoogleMap<T>({
   super.key,
-  required final AvesMapController controller,
+  required final GalleryMapController controller,
   required final Listenable clusterListenable,
   required final ValueNotifier<ZoomedBounds> boundsNotifier,
   final double? minZoom,
@@ -73,10 +73,10 @@ class _EntryGoogleMapState<T> extends State<EntryGoogleMap<T>> {
   }
 
   void _registerWidget(EntryGoogleMap<T> widget) {
-    final avesMapController = widget.controller;
-    _subscriptions.add(avesMapController.moveCommands.listen((event) => _moveTo(_toServiceLatLng(event.latLng))));
-    _subscriptions.add(avesMapController.zoomCommands.listen((event) => _zoomBy(event.delta)));
-    _subscriptions.add(avesMapController.rotationResetCommands.listen((_) => _resetRotation()));
+    final galleryMapController = widget.controller;
+    _subscriptions.add(galleryMapController.moveCommands.listen((event) => _moveTo(_toServiceLatLng(event.latLng))));
+    _subscriptions.add(galleryMapController.zoomCommands.listen((event) => _zoomBy(event.delta)));
+    _subscriptions.add(galleryMapController.rotationResetCommands.listen((_) => _resetRotation()));
     widget.clusterListenable.addListener(_updateMarkers);
   }
 

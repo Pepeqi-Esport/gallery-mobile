@@ -9,7 +9,7 @@ import 'package:flutter/foundation.dart';
 import 'package:image/image.dart' as img;
 import 'package:media_kit/media_kit.dart';
 
-class MpvVideoThumbnailFetcher extends AvesVideoThumbnailFetcher {
+class MpvVideoThumbnailFetcher extends GalleryVideoThumbnailFetcher {
   @override
   void init() => MediaKit.ensureInitialized();
 

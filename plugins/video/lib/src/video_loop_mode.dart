@@ -3,7 +3,7 @@ import 'package:model/model.dart';
 extension ExtraVideoLoopMode on VideoLoopMode {
   static const shortVideoThreshold = Duration(seconds: 30);
 
-  bool shouldLoop(AvesEntryBase entry) {
+  bool shouldLoop(GalleryEntryBase entry) {
     if (entry.isAnimated) return true;
 
     switch (this) {

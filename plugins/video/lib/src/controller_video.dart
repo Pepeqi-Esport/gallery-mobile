@@ -7,18 +7,18 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:leak_tracker/leak_tracker.dart';
 
-abstract class AvesVideoControllerFactory {
+abstract class GalleryVideoControllerFactory {
   void init();
 
-  AvesVideoController buildController(
-    AvesEntryBase entry, {
+  GalleryVideoController buildController(
+    GalleryEntryBase entry, {
     required PlaybackStateHandler playbackStateHandler,
     required VideoSettings settings,
   });
 }
 
-abstract class AvesVideoController(
-  final AvesEntryBase entry, {
+abstract class GalleryVideoController(
+  final GalleryEntryBase entry, {
   required final PlaybackStateHandler playbackStateHandler,
   required final VideoSettings settings,
 }) extends Disposer with ABRepeatMixin, SlowMotionMixin {
@@ -29,8 +29,8 @@ abstract class AvesVideoController(
   this {
     if (kFlutterMemoryAllocationsEnabled) {
       LeakTracking.dispatchObjectCreated(
-        library: 'aves',
-        className: '$AvesVideoController',
+        library: 'gallery',
+        className: '$GalleryVideoController',
         object: this,
       );
     }
